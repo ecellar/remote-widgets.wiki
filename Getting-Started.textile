@@ -12,7 +12,7 @@ Add a @<link>@ tag to load our default theme:
 
 bc. <link rel="stylesheet" type="text/css" href="<path to our theme>" lazyload />
 
-Add a @<script>@ tag containing the options that will be used to instantiate the SPA for your page:
+Add a @<script>@ tag containing the [[initialization options]] that will be used to instantiate the SPA for your page:
 
 bc. <script>
 	epubOptions = {
