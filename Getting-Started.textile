@@ -41,7 +41,7 @@ bc. <script src="<path to our loader>"></script>
 
 h2. Check the results
 
-You should now be able to load the page and see one of [[the views]] from the SPA. For example:
+You should now be able to load the page and see one of the [[views]] from the SPA. For example:
 
 @https://<your site>/<your SPA page>/?view=<a view name>@
 
