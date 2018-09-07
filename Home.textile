@@ -1,6 +1,6 @@
-h2. Getting Started
+h2. Using Remote Widgets
 
-[[Using Remote Widgets]]
+[[Getting Started]]
 
 [[Using Squarespace]]
 
