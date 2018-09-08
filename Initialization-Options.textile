@@ -1,5 +1,3 @@
-h2. Overview
-
 The options object is a variable named epubOptions in the global namespace.
 
 There is one required option, one recommended option and many optional settings that can be configured.
