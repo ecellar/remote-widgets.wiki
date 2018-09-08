@@ -1,0 +1,104 @@
+h2. Overview
+
+The options object is a variable named epubOptions in the global namespace.
+
+There is one required option, one recommended option and many optional settings that can be configured.
+
+h3. Required settings
+
+*APIKey: 'string'*
+
+This is a UUID string used to authorize API calls for a specific brand.
+
+Example: 
+
+bc. APIKey: '8D0F7483-25BA-43B7-87BB-82815FC1ADDC'
+   
+h3. Recommended settings
+
+*pathRoot: 'string'*
+
+Used to dynamically create deep links in rendered markup and the browser address bar.
+
+Example: 
+
+bc. pathRoot: '/spa/'
+   
+Default: @/@
+
+h3. Optional settings
+
+- initQueryString: <boolean>
+   Example: false
+   Default true, directs the SPA to operate in Query String mode.
+
+- initLocationPath: <boolean>
+   Example: true
+   Default false, directs the SPA to operate in URL Rewrite mode. Forces initQueryString to false.
+
+- initView: <string>
+   Example: 'categories'
+   No Default, directs the SPA to load a specific view if one was not parsed from query string or path data.
+
+- initData: <object>
+   Example: {slug: 'Current Releases'}
+   No Default, data to be passed to the initView when called.
+
+- assertViewState: <boolean>
+   Example: false
+   Default true, directs the SPA to update the browser history state (including address bar).
+
+- traverseHistory: <boolean>
+   Example: false
+   Default true, directs the SPA to use the history.back when there are no views to display.
+
+- addLocales: <array>[<string>]
+   Example: ['es','fr','de','il']
+   No Default, directs the SPA load specified locale data for localization. English ('en') is automatically loaded.
+
+- setLocale: <string>
+   Example: 'fr'
+   Default 'en', directs the SPA to set localization to the specified locale on start up.
+
+- addMessages: <array>[<string><object>]
+   Example: ['/wp-content/uploads/2018/08/message-overrides.json']
+   No Default, directs the SPA to load custom message strings from URL(s) or javascript object(s).
+
+- addTemplates: <array>[<object>]
+   Example: [
+       {
+        "cart": {
+         "en": {
+          "MiniCart": {
+           "url": "/wp-content/uploads/2018/08/MiniCart__FontAwesome.html"
+             }
+           }
+         }
+       }
+   ]
+   No Default, directs the SPA to set locale specific custom html template(s).
+
+- viewAliases: <object>
+   Example: {
+       "categories": {alias: "regions", forcePageLoad:"all", pathRoot:'/shopping/'},
+       "products": {forcePageLoad:"viewChange", pathRoot:'/shopping/'},
+       "account": {alias:"home", forcePageLoad:"viewChange", pathRoot:'/profile/'}
+   }
+   No Default, directs the SPA to use custom words in place of the default view names. Directs the SPA to force browser page loads.
+
+
+
+
+Development settings:
+
+- disableCache: <boolean>
+   Example: true
+   Default false, directs the SPA to ignore settings in the API definition and expire all DAL cache after 2 seconds.
+
+- templateBaseURL: <string>
+   Example: '/wp-content/uploads/2018/08/'
+   No Default, directs the SPA to replace the path to eCellar html templates. This requires replicating EVERY default template file in the new location.
+
+- localeBaseURL: <string>
+   Example: '/wp-content/uploads/2018/08/'
+   No Default, directs the SPA to load localization data (CLDR) from another source.
