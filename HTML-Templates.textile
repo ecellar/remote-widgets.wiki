@@ -1,8 +1,6 @@
 Each view rendered by the SPA has a main HTML template. 
 
-Some views also have sub-templates. Sub-templates are usually used to render an array of items inside the main template. 
-
-Sometimes sub-templates are used to break a very large main HTML template into separate parts that are easier to digest.
+Some views also have sub-templates. Sub-templates are usually used to render an array of items inside the main template. Sometimes sub-templates are used to break a very large main HTML template into smaller parts.
 
 h2. An example
 
@@ -26,7 +24,7 @@ and ends with:
 
 bc. </div>
 
-*2.* Don't worry about the CSS class names in the example above: they are NOT used for anything other than styling.
+*2.* CSS class names are NOT used for anything other than styling. You could remove them all and the template would still work.
 
 bq. See our [[Themes]] page for information about styling.
 
