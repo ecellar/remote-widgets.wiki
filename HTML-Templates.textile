@@ -60,9 +60,11 @@ You'll probably notice that more is going on in the sub-template. In general, th
 
 *6.* Sub-templates can also use other sub-templates. For example, that sub-template uses this one:
 
-bq. <!-- | CategoryWithProducts_option | -->
+bq. <!-- | CategoryWithProducts_Option | -->
 
-Which is used to render an array of HTML @option@s inside a @select@.
+Which is used to render an array of HTML @option@ elements inside a @select@ element.
+
+bq. Take a look at the "CategoryWithProducts__Option":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryWithProducts__Option.html template
 
 For what it's worth, there are many views that have a main HTML template and no sub-templates. We covered a more complicated scenario here, so that you know what's possible.
 
