@@ -1,4 +1,3 @@
-
 h2. Overview
 
 The Remote Widget system is comprised of:
@@ -9,40 +8,33 @@ The Remote Widget system is comprised of:
 
 3. A default CSS theme for styling the HTML templates. The way each view looks is controlled by a combination of the HTML templates, CSS styling automatically inherited from your site and CSS from our default theme. More on this.. magic.. unicorns...
 
+h2. Step 1
 
-h2. Using Remote Widgets
+Create a page on your site to load the SPA.
 
+bq. Tip: In general, you will probably want to use a page that has all of the usual stuff that any page in your site has, and plan on displaying the RW's in the main content area of the page.
 
+So, first, create your page. Ideally, it should be at a URL that is not linked to from anywhere else in your site, until you are ready to link it up. If you have a "development version" of your site, then great: use that! then you won't have to worry about the Remote Widgets showing up anywhere until you're ready.
 
-[[Using Squarespace]]
+h2. Step 2
 
-[[Using WordPress]]
+You will now need to add some things to the page that you have created. This will probably be pretty simple for you, but it's worth knowing that if you are using a CMS (like Squarespace or WordPress), you may have to jump through a few hoops to get things setup if you are going to do so entirely through their admin user interface.
 
-h2. Customization
+We have some special sections to help you out if you are using Squarespace or WordPress....
 
-[[Custom wording]]
+For now, let's go over the basics, assuming that you know how to add something to the HEAD and BODY areas of your new page....
 
-[[Custom styling]]
+h2. Blarg...
 
-[[Custom markup]]
+h3. In the HEAD area of your page (between the html @<head>@ and @</head>@ tags):
 
-
-
-h2. The SPA
-
-Single page application info...
-
-h2. Required Items
-
-This is the stuff that you have to add to a page in your site:
-
-h3. In the @<head>@ section
-
-Add a @<link>@ tag to load our default theme:
+1. Add a link to our default CSS theme:
 
 bc. <link rel="stylesheet" type="text/css" href="<path to our theme>" lazyload />
 
-Add a @<script>@ tag containing the [[initialization options]] that will be used to instantiate the SPA for your page:
+2. Add a script tag containing the [[initialization options]] that will be used to load the SPA.
+
+bq. We recommend starting with the default options shown in our example here. You can do more advanced things later if you find the need.
 
 bc. <script>
 	epubOptions = {
@@ -52,20 +44,31 @@ bc. <script>
 	}
 </script>
 
-h3. In the @<body>@ section
+h3. In the BODY area of your page:
 
-Add some empty @<div>@ tags that will hold the "omnipresent" components:
+1. Add some empty @<div>@ containers that will hold the "always present" views that are rendered by the SPA:
+
+a) add a div for the "minicart" view:
 
 bc. <div data-ecp-minicart></div>
+
+bq. splainer...
+
+b) add a div for the login "presence" view:
+
+bq. splainer...
+
 <div data-ecp-presence></div>
 
-Add an empty @<div>@ tag that will hold the main components of the SPA:
+2. Add a div for the main views:
 
-<div data-ecp-wrapper="true" class="ecp-wrapper"></div>
+bq. This usually goes in the main content area of a site.
 
-h3. At the end of the @<body>@ section
+bc. <div data-ecp-wrapper="true" class="ecp-wrapper"></div>
 
-Add a @<script>@ tag that will be used to load the SPA:
+3. Add a @<script>@ tag at the end of the BODY section:
+
+bq. Note: if you can't get this positioned at the very end of the body section, be sure to at least position it after all of the Remote Widget divs that you have added.
 
 bc. <script src="<path to our loader>"></script>
 
@@ -79,4 +82,17 @@ So something like:
 
 @https://www.yoursite.com/yourpage/?view=joinlist@
 
+h2. Learn More
+
+[[Using Squarespace]]
+
+[[Using WordPress]]
+
+h2. Customization
+
+[[Custom wording]]
+
+[[Custom styling]]
+
+[[Custom markup]]
 
