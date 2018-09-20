@@ -24,9 +24,7 @@ We have some special sections to help you out if you are using Squarespace or Wo
 
 For now, let's go over the basics, assuming that you know how to add something to the HEAD and BODY areas of your new page....
 
-h2. Blarg...
-
-h3. In the HEAD area of your page (between the html @<head>@ and @</head>@ tags):
+*In the HEAD area of your page (between the html @<head>@ and @</head>@ tags):*
 
 1. Add a link to our default CSS theme:
 
@@ -44,7 +42,7 @@ bc. <script>
 	}
 </script>
 
-h3. In the BODY area of your page:
+*In the BODY area of your page:*
 
 1. Add some empty @<div>@ containers that will hold the "always present" views that are rendered by the SPA:
 
@@ -76,11 +74,11 @@ h2. Check the results
 
 You should now be able to load the page and see one of the [[views]] from the SPA. For example:
 
-@https://<your site>/<your SPA page>/?view=<a view name>@
+bc. @https://<your site>/<your SPA page>/?view=<a view name>@
 
 So something like:
 
-@https://www.yoursite.com/yourpage/?view=joinlist@
+bc. @https://www.yoursite.com/yourpage/?view=joinlist@
 
 h2. Learn More
 
