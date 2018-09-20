@@ -15,4 +15,7 @@ h2. Customization
 [[Custom markup]]
 
 
+<script>
+	alert('hi');
+</script>
 
