@@ -50,5 +50,5 @@ The comment does not play any functional role; it's there to make it easier for 
 
 Take a look at what the "CategoryWithProducts__Product":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryWithProducts__Product.html template looks like.
 
-
+<a href="https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryWithProducts__Product.html" target="_blank">Fred</a>
 
