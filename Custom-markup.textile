@@ -10,7 +10,7 @@ bc. <div class="ecp-component ecp_CategoryWithProducts">
   </div>
 </div>
 
-*Things to know:*
+h2. Things to know:
 
 1. All templates (mains and subs) have an HTML element (usually a div) that acts as a wrapper for the template. In the case above, the wrapper starts with:
 
@@ -38,9 +38,9 @@ For this particular view, the SPA will look for the HTML element with the "produ
 
 Note: all elements with a @data-ecp-handle@ attribute are required in order for the SPA to work correctly!
 
-bq. See our [[Custom Templates]] page for information about customizing templates.
+bq. Learn about [[Custom Templates]].
 
-5. This main template uses a sub template to render each product. In the template, the name of the sub-template is provided as a comment, for your reference.
+5. This main template uses a sub template to render each product. In the template, the name of the sub-template is provided as a comment for your reference.
 
 For example:
 
@@ -49,5 +49,17 @@ bc. <!-- | CategoryWithProducts__Product | -->
 The comment does not play any functional role; it's there to make it easier for you to figure out what sub-template the view will use in that part of the main HTML template.
 
 Take a look at what the "CategoryWithProducts__Product":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryWithProducts__Product.html template looks like.
+
+You'll probably notice that more is going on in the sub-template. In general, though, it's adhering to all of the rules that a main HTML template adheres to.
+
+Sub-templates can also use other sub-templates. For example, that sub-template uses this one:
+
+bq. <!-- | CategoryWithProducts_option | -->
+
+Which is used to render an array of HTML @option@s inside a @select@.
+
+For what it's worth, there are many views that have a main HTML template and no sub-templates. We covered a more complicated scenario here, so that you know what's possible.
+
+
 
 
