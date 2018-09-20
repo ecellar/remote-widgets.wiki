@@ -1,3 +1,33 @@
+
+h2. Overview
+
+The Remote Widget system is comprised of:
+
+1. A Javascript-based Single Page Application (SPA). You will use a few lines of javascript to initialize the SPA on a page in your site. Once loaded, the full range of Remote Widget views will load on-demand as your users use your site.
+
+2. HTML templates for rendering views in the SPA. The layout of a view comes from the HTML template... ugh, maybe talk about views first... ?
+
+3. A default CSS theme for styling the HTML templates. The way each view looks is controlled by a combination of the HTML templates, CSS styling automatically inherited from your site and CSS from our default theme. More on this.. magic.. unicorns...
+
+
+h2. Using Remote Widgets
+
+
+
+[[Using Squarespace]]
+
+[[Using WordPress]]
+
+h2. Customization
+
+[[Custom wording]]
+
+[[Custom styling]]
+
+[[Custom markup]]
+
+
+
 h2. The SPA
 
 Single page application info...
