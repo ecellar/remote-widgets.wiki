@@ -28,14 +28,28 @@ See our [[Themes]] page for information about styling.
 
 See our [[Content]] page for information about content.
 
-4. Items with a @data-ecp-handle@ attribute are used by the SPA to "get a handle" on the item in the template.
+4. Items with a @data-ecp-handle@ attribute are used by the SPA to "get a handle" on an HTML element that will then be used for something by the SPA.
+
+For example, in the case above, we have this:
+
+bq. <div data-ecp-handle="products">
+
+For this particular view, the SPA will look for the HTML element with the "products" handle and then it will render an array of products inside of it.
+
+5. This main template uses a sub template to render each product. In the template, the name of the sub-template is provided as a comment, for your reference.
 
 For example:
 
-bq. data-ecp-handle="products"
+bc. <!-- | CategoryWithProducts__Product | -->
 
-will be found by the SPA and then used to insert an array of products inside of it.
+The comment does not play any functional role; it's there to make it easier for you to figure out what sub-template the view will use in that part of the main HTML template.
 
-5. 
+The @CategoryWithProducts__Product@ template looks like this:
+
+[LINKY]
+
+If you click the link above, you will see that the sub-template handles most of the rendering for this view. It's responsible for laying out a somewhat detailed view for each product.
+
+
 
 
