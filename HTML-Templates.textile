@@ -44,7 +44,7 @@ For this particular view, the SPA will look for the HTML element with the "produ
 
 Note: all elements with a @data-ecp-handle@ attribute are required in order for the SPA to work correctly!
 
-bq. Learn about [[Custom Templates]].
+bq. Learn about creating [[Custom Templates]].
 
 *5.* This main template uses a sub template to render each product. In the template, the name of the sub-template is provided as a comment for your reference.
 
@@ -54,11 +54,11 @@ bc. <!-- | CategoryWithProducts__Product | -->
 
 The comment does not play any functional role; it's there to make it easier for you to figure out what sub-template the view will use in that part of the main HTML template.
 
-Take a look at what the "CategoryWithProducts__Product":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryWithProducts__Product.html template looks like.
+bq. Take a look at what the "CategoryWithProducts__Product":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryWithProducts__Product.html template looks like.
 
 You'll probably notice that more is going on in the sub-template. In general, though, it's adhering to all of the rules that a main HTML template adheres to.
 
-Sub-templates can also use other sub-templates. For example, that sub-template uses this one:
+*6.* Sub-templates can also use other sub-templates. For example, that sub-template uses this one:
 
 bq. <!-- | CategoryWithProducts_option | -->
 
