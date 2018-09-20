@@ -1,3 +1,13 @@
+eCellar Remote Widgets can be used to easily and quickly add eCellar functionality to your site. You may then further customize their styling, layout and wording.
+
+The Remote Widget system is comprised of these primary components:
+
+1. A Javascript-based Single Page Application (SPA)
+
+2. HTML templates for rendering views in the SPA
+
+3. A default CSS theme for styling the HTML templates
+
 h2. Using Remote Widgets
 
 [[Getting Started]]
