@@ -10,7 +10,7 @@ bc. <div class="ecp-component ecp_CategoryWithProducts">
   </div>
 </div>
 
-Things to know:
+*Things to know:*
 
 1. All templates (mains and subs) have an HTML element (usually a div) that acts as a wrapper for the template. In the case above, the wrapper starts with:
 
@@ -22,19 +22,23 @@ bc. </div>
 
 2. Don't worry about the CSS class names in the example above: they are NOT used for anything other than styling.
 
-See our [[Themes]] page for information about styling.
+bq. See our [[Themes]] page for information about styling.
 
 3. Items with curly braces, like this: @<h2>{message:category_name}</h2>@ are used by the SPA to insert data or words when the template is rendered.
 
-See our [[Content]] page for information about content.
+bq. See our [[Content]] page for information about content.
 
-4. Items with a @data-ecp-handle@ attribute are used by the SPA to "get a handle" on an HTML element that will then be used for something by the SPA.
+4. Items with a @data-ecp-handle@ attribute are used by the SPA to "get a handle" on an HTML element that will then be used for something.
 
 For example, in the case above, we have this:
 
-bq. <div data-ecp-handle="products">
+bc. <div data-ecp-handle="products">
 
 For this particular view, the SPA will look for the HTML element with the "products" handle and then it will render an array of products inside of it.
+
+Note: all elements with a @data-ecp-handle@ attribute are required in order for the SPA to work correctly!
+
+bq. See our [[Custom Templates]] page for information about customizing templates.
 
 5. This main template uses a sub template to render each product. In the template, the name of the sub-template is provided as a comment, for your reference.
 
@@ -44,12 +48,7 @@ bc. <!-- | CategoryWithProducts__Product | -->
 
 The comment does not play any functional role; it's there to make it easier for you to figure out what sub-template the view will use in that part of the main HTML template.
 
-The @CategoryWithProducts__Product@ template looks like this:
-
-[LINKY]
-
-If you click the link above, you will see that the sub-template handles most of the rendering for this view. It's responsible for laying out a somewhat detailed view for each product.
-
+Take a look at what the "CategoryWithProducts__Product":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryWithProducts__Product.html template looks like.
 
 
 
