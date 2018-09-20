@@ -1,3 +1,13 @@
 The eCellar Remote Widget system gives you a way to add a broad set of eCellar functionality to your web site. To sign up for access, please contact us at [somewhere].
 
+To use eCellar Remote Widgets, you will need some basic jav.. ugh.... 
+
+With a few lines of javascript and markup, you should be able to get up and running with the full set of functionality very quickly.
+
+All of these things are hosted as services by eCellar. 
+
+We have designed the remote 
+
+then you can further customize yadda ya...
+
 To learn more about how to implement Remote Widgets on your site, see our [[Getting Started]] page.
