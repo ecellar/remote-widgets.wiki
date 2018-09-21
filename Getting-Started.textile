@@ -121,9 +121,17 @@ Note: if you use the Mini Cart, you may not want to have a separate Cart link in
 [TODO] - add list of available deep link view names
 [TODO] - add a page for pre-launch prep (including products/slugs)
 
-h2. Discover More
+h2. What Next?
 
-Learn more about eCellar Remote Widgets.
+Completing your Remote Widgets setup requires some coordinated effort between:
+
+*a)* The person managing the web site
+*b)* An eCellar customer services rep
+*c)* A contact person at the eCellar client
+
+Go to our [[Pre-Launch]] page to learn more.
+
+h2. You May Also Be Interested In...
 
 [[Initialization Options]]
 [[Custom Templates]]
