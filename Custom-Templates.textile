@@ -1,10 +1,10 @@
 The SPA uses [[HTML Templates]] to render views that are seen by your customers. If there are any views that you would like to change, you have two choices:
 
-1. Add CSS to your site to enhance or override our default theme.
+1. Add CSS to your site to adjust the styling of the view.
 
 or
 
-2. Create a new template to replace one of our templates.
+2. Create a new HTML template to replace one of ours.
 
 Typically, a lot can be done with the CSS approach. Simple changes can be made to modify the look/feel for all views or you can modify the styling for specific views. If this is of interest to you, learn about how our [[Themes]] work.
 
