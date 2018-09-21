@@ -8,7 +8,7 @@ The eCellar Remote Widget system provides a way for you to easily add a broad ra
 - Customer Account Management
 - and more...
 
-Remote Widgets are designed to fit nicely into any site, taking on the look and feel of the site's own styling. They have been tested with Squarespace, WordPress and other CMS systems, and also work great on 100% custom sites.
+Remote Widgets are designed to fit nicely into any site, inheriting the site's styling. They have been tested with Squarespace, WordPress and other CMS systems, and also work great on 100% custom sites.
 
 Remote Widgets are very customizable! You may change the default styling, default HTML markup and default wording for every component. We've tried to make it as simple as possible for you to get something that you love.
 
