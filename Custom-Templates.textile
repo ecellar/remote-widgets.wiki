@@ -109,9 +109,9 @@ bc. <script>
 
 The relevant @addTemplates@ bits are:
 
-bq. "cart": the name of the widget that contains the template.
+bq. "cart": the name of the widget that contains the template, in lower case.
 
-You can find the widget name in the [[Template Directory]].
+You can find the widget name in the [[Template Directory]]. Be sure to use the widget's name in lower case here. IE: "cart", not "Cart".
 
 bq. "en": the language that will use your custom template.
 
