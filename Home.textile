@@ -1,4 +1,4 @@
-The eCellar Remote Widget system provides a way for you to easily add a full range of eCellar functionality to your web site, including:
+The eCellar Remote Widget system provides a way for you to easily add a full range of eCellar functionality to your winery web site, including:
 
 - Product and Category Browsing
 - Shopping Cart
