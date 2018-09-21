@@ -10,7 +10,7 @@ Typically, a lot can be done with the CSS approach. Simple changes can be made t
 
 If a pure-CSS approach does not look like the way to go, you can create custom templates with your own HTML.
 
-h2. How To Create a Custom Template
+h2. To Create a Custom Template
 
 The process for creating a custom template is:
 
