@@ -20,7 +20,35 @@ h2. To Create a Custom Template
 
 Keep these requirements in mind:
 
+a) All markup in the template must be wrapped by an HTML element (usually a div). For example, this is correct:
 
+bc. <div>
+	<!-- some HTML -->
+</div>
+
+and this is not:
+
+bc. <div>
+	<!-- some HTML -->
+</div>
+<div>
+	<!-- some more HTML -->
+</div>
+
+b) Items in curly braces (like {message:first_name}) should be included in your custom template. These are data points that are replaced by the SPA when the template is rendered. If you do not include them, they will not appear.
+
+c) CSS classes from our default theme (such as ecp-component, ecp-summary, etc) are not required in order for the template to function. You may leave any of them out and/or add your own. For more information, see our [[Themes]] page.
+
+d) If an HTML @<form>@ element is present in the default template, you must include it and all of the form elements (input, select, button, etc) inside of it in your custom template. The name attribute of all form fields must be kept as-is.
+
+e) Elements with a data attribute name starting with "data-ecp-" must be included in your custom template. These are all required for the template to work correctly.
+
+Examples are:
+
+bc. data-ecp-id
+data-ecp-key
+data-ecp-handle
+data-ecp-action
 
 *4.* Make your changes and then test them by... 
 
