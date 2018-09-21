@@ -80,10 +80,13 @@ So something like:
 
 bc. @https://www.yoursite.com/yourpage/?view=joinlist@
 
-h2. Learn More
+h2. Using Remote Widgets in a CMS
 
 [[Using Squarespace]]
 [[Using WordPress]]
+
+h2. Customization
+
 [[HTML Templates]]
 [[Content]]
 [[Themes]]
