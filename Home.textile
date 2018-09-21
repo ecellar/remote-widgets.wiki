@@ -5,7 +5,6 @@ The eCellar Remote Widget system provides a way for you to easily add a broad ra
 - Checkout
 - Club Signups
 - Mailing List Signups
-- Customer Account Login
 - Customer Account Management
 - and more...
 
