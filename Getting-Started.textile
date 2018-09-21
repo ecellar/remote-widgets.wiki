@@ -8,7 +8,7 @@ The eCellar Remote Widget system is comprised of:
 
 3. A CSS theme to style the HTML templates. The theme inherits the styling of your site. You may override any style or completely replace the theme.
 
-h2. You Will Need
+h2. What You Need
 
 To get started, you will first need to contact eCellar to obtain access to Remote Widgets. You will be provided with some basic information that you can then use to load Remote Widgets on your site.
 
