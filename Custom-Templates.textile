@@ -14,7 +14,7 @@ h2. To Create a Custom Template
 
 *1.* Determine which template you want to customize. See the [[Template Directory]] for a list of templates.
 
-*2.* Make a copy of our template to somewhere that you can edit.
+*2.* Save a copy of our template to somewhere that you can edit.
 
 *3.* Review the contents of the template and decide what to change. Keep in mind these basic rules:
 
