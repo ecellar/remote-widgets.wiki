@@ -80,3 +80,7 @@ h2. Checkout Widget
 "SelectPickupLocation__Location":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/SelectPickupLocation__Location.html
 "SelectShippingAddress":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/SelectShippingAddress.html
 "SelectShippingAddress__Address":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/SelectShippingAddress__Address.html
+
+h2. Core Template
+
+"OEPayform":https://spa-cdn-test.ecellar-api.com/1/docs/core/OEPayform.html
