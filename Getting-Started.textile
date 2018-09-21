@@ -92,24 +92,24 @@ If those work, great! You now have the SPA initialized and are able to use the q
 
 [TODO] list available view= values, so that user can start making menu items.
  
-Note: if you are using Squarespace or another CMS you may not need to include the file name part of your url. For example, for Squarespace, if your page slug is "/store", your test urls should look like this:
+Note: if your site does not need to include the file name in the url your test urls should look like this:
 
 bc. https://<www.yoursite.com>/store/?view=signup
 https://<www.yoursite.com>/store/?view=joinlist
 https://<www.yoursite.com>/store/?view=signin
 
-If you are using Squarespace or WordPress, please see our pages about those:
+If you are using Squarespace or WordPress and are not sure how to do all of this, we have additional information available for you:
 
 [[Using Squarespace]]
 [[Using WordPress]]
 
-h2. Learn More
+h2. Discover More
 
-To learn more about how Remote Widgets work, yadda ... 
+To learn more about how Remote Widgets work, take a look at some of our additional documentation:
 
-[[Initialization Options]]
-[[Content]]
-[[Themes]]
 [[HTML Templates]]
+[[Themes]]
 [[Custom Templates]]
+[[Content]]
+[[Initialization Options]]
 
