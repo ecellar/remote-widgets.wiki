@@ -50,7 +50,7 @@ bq. Take a look at what the "CategoryWithProducts__Product":https://spa-cdn-test
 
 You'll probably notice that more is going on in that sub-template, compared to our main template. In general, though, it's adhering to the same rules that the main template adheres to.
 
-*6.* Sub-templates can also use other sub-templates. For example, that sub-template above uses this sub-template:
+*6.* Sub-templates can also use other sub-templates. For example, the sub-template above uses this sub-template:
 
 bc. <!-- | CategoryWithProducts_Option | -->
 
