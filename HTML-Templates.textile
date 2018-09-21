@@ -46,7 +46,7 @@ bc. <!-- | CategoryWithProducts__Product | -->
 
 The comment does not play any functional role; it's there to make it easier for you to figure out what sub-template will be used in that part of the main HTML template.
 
-bq. Take a look at what the "CategoryWithProducts__Product":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryWithProducts__Product.html template looks like.
+bq. See the "CategoryWithProducts__Product":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryWithProducts__Product.html template.
 
 You'll probably notice that more is going on in that sub-template, compared to our main template. In general, though, it's adhering to the same rules that the main template adheres to.
 
@@ -56,7 +56,7 @@ bc. <!-- | CategoryWithProducts_Option | -->
 
 to render an array of HTML @option@ elements inside a @select@ element.
 
-bq. Take a look at the "CategoryWithProducts__Option":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryWithProducts__Option.html template
+bq. See the "CategoryWithProducts__Option":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryWithProducts__Option.html template
 
 h2. Want to know more about templates?
 
