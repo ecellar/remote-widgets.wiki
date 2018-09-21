@@ -16,7 +16,7 @@ bc. <div class="ecp-component ecp_CategoryWithProducts">
 
 *Things to know:*
 
-*1.* All templates (mains and subs) have an HTML element (usually a div) that acts as a wrapper for the contents of the template. In the case above, the wrapper starts with:
+*1.* All templates (mains and subs) have an HTML element (usually a div) that acts as a wrapper for the contents of the template. In the case above, the wrapper begins with:
 
 bc. <div class="ecp-component ecp_CategoryWithProducts">
 
