@@ -2,9 +2,9 @@ The options object is a variable named epubOptions in the global namespace.
 
 There is one required option, one recommended option and many optional settings that can be configured.
 
-h3. Required settings
+h2. Required settings
 
-*APIKey: 'string'*
+*APIKey: <string>*
 
 This is a UUID string used to authorize API calls for a specific brand.
 
@@ -14,7 +14,7 @@ bc. APIKey: '8D0F7483-25BA-43B7-87BB-82815FC1ADDC'
    
 h3. Recommended settings
 
-*pathRoot: 'string'*
+*pathRoot: <string>*
 
 Used to dynamically create deep links in rendered markup and the browser address bar.
 
@@ -24,79 +24,133 @@ bc. pathRoot: '/spa/'
    
 Default: @/@
 
-h3. Optional settings
+h2. Optional settings
 
-- initQueryString: <boolean>
-   Example: false
-   Default true, directs the SPA to operate in Query String mode.
+*initQueryString: <boolean>*
 
-- initLocationPath: <boolean>
-   Example: true
-   Default false, directs the SPA to operate in URL Rewrite mode. Forces initQueryString to false.
+Example:
 
-- initView: <string>
-   Example: 'categories'
-   No Default, directs the SPA to load a specific view if one was not parsed from query string or path data.
+bc. false
 
-- initData: <object>
-   Example: {slug: 'Current Releases'}
-   No Default, data to be passed to the initView when called.
+Default: @true@, directs the SPA to operate in Query String mode.
 
-- assertViewState: <boolean>
-   Example: false
-   Default true, directs the SPA to update the browser history state (including address bar).
+*initLocationPath: <boolean>*
 
-- traverseHistory: <boolean>
-   Example: false
-   Default true, directs the SPA to use the history.back when there are no views to display.
+Example:
 
-- addLocales: <array>[<string>]
-   Example: ['es','fr','de','il']
-   No Default, directs the SPA load specified locale data for localization. English ('en') is automatically loaded.
+bc. true
 
-- setLocale: <string>
-   Example: 'fr'
-   Default 'en', directs the SPA to set localization to the specified locale on start up.
+Default: @false@, directs the SPA to operate in URL Rewrite mode. Forces initQueryString to false.
 
-- addMessages: <array>[<string><object>]
-   Example: ['/wp-content/uploads/2018/08/message-overrides.json']
-   No Default, directs the SPA to load custom message strings from URL(s) or javascript object(s).
+*initView: <string>*
+   
+Example: 
 
-- addTemplates: <array>[<object>]
-   Example: [
-       {
-        "cart": {
-         "en": {
-          "MiniCart": {
-           "url": "/wp-content/uploads/2018/08/MiniCart__FontAwesome.html"
-             }
-           }
-         }
-       }
-   ]
-   No Default, directs the SPA to set locale specific custom html template(s).
+bc. 'categories'
 
-- viewAliases: <object>
-   Example: {
-       "categories": {alias: "regions", forcePageLoad:"all", pathRoot:'/shopping/'},
-       "products": {forcePageLoad:"viewChange", pathRoot:'/shopping/'},
-       "account": {alias:"home", forcePageLoad:"viewChange", pathRoot:'/profile/'}
+No Default, directs the SPA to load a specific view if one was not parsed from query string or path data.
+
+*initData: <object>*
+   
+Example: 
+
+bc. {slug: 'Current Releases'}
+
+No Default, data to be passed to the initView when called.
+
+*assertViewState: <boolean>*
+
+Example: 
+
+bc. false
+
+Default: @true@, directs the SPA to update the browser history state (including address bar).
+
+*traverseHistory: <boolean>*
+
+Example:
+
+bc. false
+
+Default: @true@, directs the SPA to use the history.back when there are no views to display.
+
+*addLocales: <array>[<string>]*
+
+Example:
+
+bc. ['es','fr','de','il']
+
+No Default, directs the SPA load specified locale data for localization. English ('en') is automatically loaded.
+
+*setLocale: <string>*
+
+Example:
+
+bc. 'fr'
+
+Default: @'en'@, directs the SPA to set localization to the specified locale on start up.
+
+*addMessages: <array>[<string><object>]*
+
+Example:
+
+bc. ['/wp-content/uploads/2018/08/message-overrides.json']
+
+No Default, directs the SPA to load custom message strings from URL(s) or javascript object(s).
+
+*addTemplates: <array>[<object>]*
+
+Example:
+
+bc. [
+  {
+    "cart": {
+      "en": {
+        "MiniCart": {
+          "url": "/wp-content/uploads/2018/08/MiniCart__FontAwesome.html"
+        }
+      }
+    }
    }
-   No Default, directs the SPA to use custom words in place of the default view names. Directs the SPA to force browser page loads.
+]
 
+No Default, directs the SPA to set locale specific custom html template(s).
 
+*viewAliases: <object>*
 
+Example:
 
-Development settings:
+bc. {
+  "categories": {alias: 'regions', forcePageLoad: 'all', pathRoot: '/shopping/'},
+  "products": {forcePageLoad: 'viewChange', pathRoot:'/shopping/'},
+  "account": {alias: 'home', forcePageLoad: 'viewChange', pathRoot:'/profile/'}
+}
 
-- disableCache: <boolean>
-   Example: true
-   Default false, directs the SPA to ignore settings in the API definition and expire all DAL cache after 2 seconds.
+No Default, directs the SPA to use custom words in place of the default view names. Directs the SPA to force browser page loads.
 
-- templateBaseURL: <string>
-   Example: '/wp-content/uploads/2018/08/'
-   No Default, directs the SPA to replace the path to eCellar html templates. This requires replicating EVERY default template file in the new location.
+h2. Development settings
 
-- localeBaseURL: <string>
-   Example: '/wp-content/uploads/2018/08/'
-   No Default, directs the SPA to load localization data (CLDR) from another source.
+*disableCache: <boolean>*
+
+Example: 
+
+bc. true
+
+Default: @false@, directs the SPA to ignore settings in the API definition and expire all DAL cache after 2 seconds.
+
+*templateBaseURL: <string>*
+
+Example: 
+
+bc. '/wp-content/uploads/2018/08/'
+
+No Default, directs the SPA to replace the path to eCellar html templates. This requires replicating EVERY default template file in the new location.
+
+*localeBaseURL: <string>*
+   
+Example: 
+
+bc. '/wp-content/uploads/2018/08/'
+
+No Default, directs the SPA to load localization data (CLDR) from another source.
+
