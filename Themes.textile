@@ -14,16 +14,16 @@ h2. About our Theme
 
 Classes used in our theme all start with "ecp", which is short for "e-cellar-public". As long as you are not also using the same class names that we are, our html and styling should:
 
-a) allow your site's own styles to "flow down" nicely, via inheritance.
-b) add additional styling for our components only (not affecting anything in your site).
+*a)* allow your site's own styles to "flow down" nicely, via inheritance.
+*b)* add additional styling for our components only (not affecting anything in your site).
 
 *Core and Components*
 
 Our CSS classes are split into two logical "categories":
 
-1. "core" styles: these are styles used throughout the templates
+*1.* "core" styles: these are styles used throughout the templates
 
-2. "component" styles: these are component-specific styles
+*2.* "component" styles: these are component-specific styles
 
 In general, the core styles cover most of the styling across all templates. For cases where it made sense for us to create component-specific styles, we did so, but usually they are minor overrides of some core styles.
 
@@ -35,7 +35,7 @@ bc. <div class="ecp-component ecp_CategoryWithProducts">
 
 There we have two classes from our theme:
 
-.ecp-component
+bc. .ecp-component
 .ecp_CategoryWithProducts
 
 The @.ecp-component@ class is a core class. The @.ecp_CategoryWithProducts@ class is a component class.
