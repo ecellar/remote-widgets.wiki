@@ -86,8 +86,6 @@ h2. Learn More
 
 [[Using WordPress]]
 
-h2. Customization
-
 [[Content]]
 
 [[Themes]]
