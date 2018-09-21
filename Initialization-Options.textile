@@ -1,6 +1,8 @@
-The options object is a variable named epubOptions in the global namespace.
+The eCellar Remote Widgets SPA provides a set of options for initializing the SPA in your site.
 
-There is one required option, one recommended option and many optional settings that can be configured.
+The options are all contained in a variable named @epubOptions@ in the global namespace.
+
+There is one required option, one recommended option and many other options that can be used.
 
 h2. Required settings
 
