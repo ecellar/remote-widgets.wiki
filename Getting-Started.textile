@@ -123,7 +123,7 @@ Note: if you use the Mini Cart, you may not want to have a separate Cart link in
 
 h2. Discover More
 
-Visit any of these pages to learn more... 
+Learn more about eCellar Remote Widgets.
 
 [[HTML Templates]]
 [[Themes]]
