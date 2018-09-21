@@ -38,9 +38,9 @@ For example, in the case above, we have this:
 
 bc. <div data-ecp-handle="products">
 
-For this particular view, the SPA will look for the HTML element with the "products" handle and then it will render an array of products inside of it.
+In the code that uses this template, the SPA will look for the HTML element with the "products" handle and then it will render an array of products inside of it.
 
-Note: all elements with a @data-ecp-handle@ attribute are required in order for the SPA to work correctly!
+Elements with a @data-ecp-handle@ attribute are required in order for the SPA to work correctly!
 
 bq. Learn about creating [[Custom Templates]].
 
