@@ -65,9 +65,19 @@ Note: we use @rem@ for all spacing and sizing. We do not use @em@ nor @px@ unles
 
 bq. See [[Getting Started]] for information about loading our theme.
 
-h2. Viewing our Theme
+h2. Theme Files
 
-We minify our CSS theme file for use by your site. You can view the minified version at the link that you use to load the theme (see [[Getting Started]] for link information).
+We minify our CSS theme file for use by your site. For example: 
+
+"ecp-theme.css":https://spa-cdn-test.ecellar-api.com/1/css/ecp-theme.css
+
+If you want to, you can run that through a "CSS beautifier" to view a more readable version of the CSS. However, the minify process also strips out all comments from our original .css files. Because of that, we have also made our original files available here:
+
+[TODO] add links to core.css and components.css
+
+
+
+
 
 
 
