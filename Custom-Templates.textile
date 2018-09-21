@@ -121,4 +121,4 @@ b) Change your production SPA initialization options so that your custom templat
 
 c) Verify that the changes appear and operate correctly.
 
-If your custom template doesn't work after you deploy it to production, you can remove it from your SPA initialization options and troubleshoot the issue.
+If your custom template doesn't work after you deploy it to production, you can remove it from your SPA initialization options, then troubleshoot the issue.
