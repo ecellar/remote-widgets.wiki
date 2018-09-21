@@ -14,5 +14,5 @@ You may optionally change the styling, HTML markup and wording for every compone
 
 To sign up for Remote Widgets access, contact us at [somewhere].
 
-To start using Remote Widgets, see our [[Getting Started]] page.
+To learn more about Remote Widgets, see our [[Getting Started]] page.
 
