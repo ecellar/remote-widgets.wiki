@@ -24,7 +24,28 @@ Our CSS classes are split into two logical "categories":
 
 In general, the core styles cover most of the styling across all templates. For cases where it made sense for us to create component-specific styles, we did so, but usually they are minor overrides of some core styles.
 
-Component names are used in all main HTML template wrappers, like this:
+A component name is used in the outermost HTML element in all main HTML templates.
+
+For example:
+
+bc. <div class="ecp-component ecp_CategoryWithProducts">
+
+There we have two classes from our theme:
+
+.ecp-component
+.ecp_CategoryWithProducts
+
+The @.ecp-component@ class is a core class. The @.ecp_CategoryWithProducts@ class is a component class.
+
+Component classes are prefixed with @ecp_@, followed by the name of the template that they are styling. For example, this template:
+
+"CategoryWithProducts":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryWithProducts.html
+
+Has the @ecp_CategoryWithProducts@ class in it's outermost HTML element and no other templates do. Because of this arrangement, we can use the @.ecp_CategoryWithProducts@ class to provide component-specific styling.
+
+
+
+
 
 
 
