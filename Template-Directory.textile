@@ -42,3 +42,10 @@ h2. Base Widget
 "Address__CountryOption":https://spa-cdn-test.ecellar-api.com/1/docs/base/Address__CountryOption.html
 "Address__StateOption":https://spa-cdn-test.ecellar-api.com/1/docs/base/Address__StateOption.html
 "wrapper":https://spa-cdn-test.ecellar-api.com/1/docs/base/wrapper.html
+
+h2. Campaign Widget
+
+"Unsubscribe":https://spa-cdn-test.ecellar-api.com/1/docs/campaign/Unsubscribe.html
+"UnsubscribeThankYou":https://spa-cdn-test.ecellar-api.com/1/docs/campaign/UnsubscribeThankYou.html
+"WebView":https://spa-cdn-test.ecellar-api.com/1/docs/campaign/WebView.html
+
