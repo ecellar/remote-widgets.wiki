@@ -1,4 +1,4 @@
-The SPA uses [[HTML Templates]] to render all views seen by end users. If there are any views that you would like to customize, you have two choices:
+The SPA uses [[HTML Templates]] to render all views seen by end users. If there are any views that you would like to change the look of, you have two choices:
 
 1. Create CSS that will change the way the HTML looks.
 
