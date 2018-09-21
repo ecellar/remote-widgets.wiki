@@ -83,12 +83,9 @@ bc. @https://www.yoursite.com/yourpage/?view=joinlist@
 h2. Learn More
 
 [[Using Squarespace]]
-
 [[Using WordPress]]
-
+[[HTML Templates]]
 [[Content]]
-
 [[Themes]]
-
 [[Custom Templates]]
 
