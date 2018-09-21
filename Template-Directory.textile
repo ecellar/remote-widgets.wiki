@@ -1,6 +1,6 @@
 OMG it's the template directory...
 
-h2. Account Widget
+h2. Account
 
 "ChangePassword":https://spa-cdn-test.ecellar-api.com/1/docs/account/ChangePassword.html
 "ChangePasswordComplete":https://spa-cdn-test.ecellar-api.com/1/docs/account/ChangePasswordComplete.html
@@ -37,19 +37,19 @@ h2. Account Widget
 "ShippingAddresses":https://spa-cdn-test.ecellar-api.com/1/docs/account/ShippingAddresses.html
 "ShippingAddresses__Address":https://spa-cdn-test.ecellar-api.com/1/docs/account/ShippingAddresses__Address.html
 
-h2. Base Widget
+h2. Base
 
 "Address__CountryOption":https://spa-cdn-test.ecellar-api.com/1/docs/base/Address__CountryOption.html
 "Address__StateOption":https://spa-cdn-test.ecellar-api.com/1/docs/base/Address__StateOption.html
 "wrapper":https://spa-cdn-test.ecellar-api.com/1/docs/base/wrapper.html
 
-h2. Campaign Widget
+h2. Campaign
 
 "Unsubscribe":https://spa-cdn-test.ecellar-api.com/1/docs/campaign/Unsubscribe.html
 "UnsubscribeThankYou":https://spa-cdn-test.ecellar-api.com/1/docs/campaign/UnsubscribeThankYou.html
 "WebView":https://spa-cdn-test.ecellar-api.com/1/docs/campaign/WebView.html
 
-h2. Cart Widget
+h2. Cart
 
 "GeneralCart":https://spa-cdn-test.ecellar-api.com/1/docs/cart/GeneralCart.html
 "GeneralCart__Product__Option":https://spa-cdn-test.ecellar-api.com/1/docs/cart/GeneralCart__Product__Option.html
@@ -59,7 +59,7 @@ h2. Cart Widget
 "GeneralCartRemove":https://spa-cdn-test.ecellar-api.com/1/docs/cart/GeneralCartRemove.html
 "MiniCart":https://spa-cdn-test.ecellar-api.com/1/docs/cart/MiniCart.html
 
-h2. Checkout Widget
+h2. Checkout
 
 "Checkout__ProgressBar":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/Checkout__ProgressBar.html
 "CheckoutThankYou":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/CheckoutThankYou.html
@@ -81,11 +81,11 @@ h2. Checkout Widget
 "SelectShippingAddress":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/SelectShippingAddress.html
 "SelectShippingAddress__Address":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/SelectShippingAddress__Address.html
 
-h2. Core Template
+h2. Core
 
 "OEPayform":https://spa-cdn-test.ecellar-api.com/1/docs/core/OEPayform.html
 
-h2. Login Widget
+h2. Login
 
 "AccountFound":https://spa-cdn-test.ecellar-api.com/1/docs/login/AccountFound.html
 "CreateAccount":https://spa-cdn-test.ecellar-api.com/1/docs/login/CreateAccount.html
@@ -97,13 +97,13 @@ h2. Login Widget
 "ResetPassword":https://spa-cdn-test.ecellar-api.com/1/docs/login/ResetPassword.html
 "ResetPasswordComplete":https://spa-cdn-test.ecellar-api.com/1/docs/login/ResetPasswordComplete.html
 
-h2. Notification Widget
+h2. Notification
 
 "drawer":https://spa-cdn-test.ecellar-api.com/1/docs/notify/drawer.html
 "drawer_item":https://spa-cdn-test.ecellar-api.com/1/docs/notify/drawer_item.html
 "inform":https://spa-cdn-test.ecellar-api.com/1/docs/notify/inform.html
 
-h2. Products Widget
+h2. Products
 
 "CategoryDetailList":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryDetailList.html
 "CategoryDetailList__Category":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryDetailList__Category.html
@@ -119,7 +119,7 @@ h2. Products Widget
 "ProductDetail":https://spa-cdn-test.ecellar-api.com/1/docs/products/ProductDetail.html
 "ProductDetail__Option":https://spa-cdn-test.ecellar-api.com/1/docs/products/ProductDetail__Option.html
 
-h2. Signup Widget
+h2. Signup
 
 "CreateCustomer":https://spa-cdn-test.ecellar-api.com/1/docs/signup/CreateCustomer.html
 "CreateCustomerThankYou":https://spa-cdn-test.ecellar-api.com/1/docs/signup/CreateCustomerThankYou.html
