@@ -1,0 +1,48 @@
+h2. Overview
+
+The eCellar Remote Widgets system provides a separation of "markup" (HTML) and "content" (data and wording).
+
+[[HTML Templates]] are used for markup.
+
+Content can come from database data or from language-specific content files that come with the SPA.
+
+h2. An Example
+
+Let's take a look at a relatively large template:
+
+bq. "ProductDetail":https://spa-cdn-test.ecellar-api.com/1/docs/products/ProductDetail.html
+
+In that template, you will see items that are wrapped in curly braces, like this:
+
+bc. {message:product_name}
+
+Items with curly braces are placeholders for data or content. When the SPA renders a view, it replaces those with the data or content specified.
+
+This particular placeholder will be replaced with the rendered product's @product_name@ data point, resulting in something like @2015 Cabernet Sauvignon@.
+
+h2. More Examples
+
+This is another placeholder in the ProductDetail template:
+
+bc. {message:ProductDetail/AddToCartButton}
+
+This one is different than the first example. It will not use product data, it will use content from one of our content files.
+
+Content files are organized by "Widget", then template name. The SPA automatically knows which widget is being used, so it can the look for the content using the keys provided in the placeholder:
+
+bq. ProductDetail/AddToCartButton
+
+
+
+
+bc. <div data-ecp-id="{message:product_id}">
+
+bc. <img src="{message:header_image}">
+
+bc. <h2>{message:product_name}</h2>
+
+bc. <span class="ecp-price-regular">{currency:cart_regular_price}</span>
+
+bc. <button data-ecp-action="add-to-cart" data-ecp-handle="add_to_cart">{message:ProductDetail/AddToCartButton}</button>
+
+bc. {message:ProductDetail/CartCount_template}
