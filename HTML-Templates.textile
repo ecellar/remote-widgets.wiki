@@ -40,10 +40,6 @@ bc. <div data-ecp-handle="products">
 
 In the code that uses this template, the SPA will look for the HTML element with the "products" handle and then it will render an array of products inside of it.
 
-Note: elements with a @data-ecp-handle@ attribute are required in order for the SPA to work correctly!
-
-bq. Learn about creating [[Custom Templates]].
-
 *5.* The main template in our example uses a sub-template to render each product. The name of the sub-template is provided in an HTML comment for your reference.
 
 For example:
