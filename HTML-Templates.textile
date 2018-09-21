@@ -66,7 +66,7 @@ bq. Take a look at the "CategoryWithProducts__Option":https://spa-cdn-test.ecell
 
 h2. Want to know more about templates?
 
-If you are interested in customizing the markup of a template, visit our page about creating [[Custom Templates]].
+If you are interested in customizing the markup of a template, go to our [[Custom Templates]] page.
 
-For a list of all of the templates used by the SPA, visit our [[Template Directory]].
+For a list of all of the templates used by the SPA, see the [[Template Directory]].
 
