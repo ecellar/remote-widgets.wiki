@@ -12,7 +12,7 @@ Remote Widgets are designed to fit nicely into your site, inheriting the site's 
 
 You may optionally change the styling, HTML markup and wording for every component. We've tried to make it as simple as possible for you to create something that you love.
 
-To start using Remote Widgets, contact us at [somewhere] to get setup with access.
+To sign up for Remote Widgets, contact us at [somewhere].
 
-To learn how to use Remote Widgets, go to our [[Getting Started]] page.
+To get started using Remote Widgets, see our [[Getting Started]] page.
 
