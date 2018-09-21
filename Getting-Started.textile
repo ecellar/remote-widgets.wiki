@@ -4,90 +4,106 @@ The eCellar Remote Widget system is comprised of:
 
 1. A javascript-based Single Page Application (SPA). It takes a few lines of javascript to initialize the SPA. No advanced javascript skills are required.
 
-2. An HTML template system. The SPA uses templates to render everything that you see. Templates are loaded on-demand as your user interacts with the SPA. You may fully customize any HTML template.
+2. An HTML template system. The SPA uses templates to render everything it displays. Templates are loaded on-demand as your user interacts with the SPA. You may fully customize any HTML template.
 
 3. A CSS theme to style the HTML templates. The theme inherits the styling of your site. You may override any style or completely replace the theme.
 
-h2. To Start Using Remote Widgets
+h2. You Will Need
 
-PLEASE CLEAN ME UP... ! :-) :-0 .... 
+To get started, you will first need to contact eCellar to obtain access to Remote Widgets. You will be provided with some basic information that you can then use to load Remote Widgets on your site.
 
-Create a page on your site to load the SPA.
+You can contact us at 866-575-4500.
 
-bq. Tip: In general, you will probably want to use a page that has all of the usual stuff that any page in your site has, and plan on displaying the RW's in the main content area of the page.
+You will also need certain permissions to modify your web site. If you are using a CMS, like Squarespace or WordPress, you will need admin access. If you are working with a 100% custom site, you will need rights to add and modify files.
 
-So, first, create your page. Ideally, it should be at a URL that is not linked to from anywhere else in your site, until you are ready to link it up. If you have a "development version" of your site, then great: use that! then you won't have to worry about the Remote Widgets showing up anywhere until you're ready.
+h2. To Add Remote Widgets
 
-h2. Step 2
+*1.* Create a page that you will use for the SPA. Ideally, this should be either:
 
-You will now need to add some things to the page that you have created. This will probably be pretty simple for you, but it's worth knowing that if you are using a CMS (like Squarespace or WordPress), you may have to jump through a few hoops to get things setup if you are going to do so entirely through their admin user interface.
+*a)* A page on a development version of your site (preferred).
 
-We have some special sections to help you out if you are using Squarespace or WordPress....
+or
 
-For now, let's go over the basics, assuming that you know how to add something to the HEAD and BODY areas of your new page....
+*b)* A hidden (not publicly linked to) page on your production site.
 
-*In the HEAD area of your page (between the html @<head>@ and @</head>@ tags):*
+Your page should include the typical trimmings of your site: page header, footer, any sidebars that you use, etc. You are going to be adding some things to the @<head>@ and @<body>@ sections of the page.
 
-1. Add a link to our default CSS theme:
+*2.* In the head area of your page:
 
-bc. <link rel="stylesheet" type="text/css" href="<path to our theme>" lazyload />
+Add a link to our default CSS theme:
 
-2. Add a script tag containing the [[Initialization Options]] that will be used to load the SPA.
+bc. <link rel="stylesheet" type="text/css" href="https://spa-cdn-test.ecellar-api.com/1/css/ecp-theme.css" lazyload />
 
-bq. We recommend starting with the default options shown in our example here. You can do more advanced options later if you need to.
+Add a script tag containing the [[Initialization Options]] that will be used to load the SPA. We recommend starting with the default options shown in the example below. You can use more advanced options later.
 
 bc. <script>
-	epubOptions = {
-		APIKey: '<key that we give you>',
-		initQueryString: true,
-		pathRoot: '/<your page location>/'
-	}
+  epubOptions = {
+    APIKey: '<provided by eCellar>',
+    initQueryString: true,
+    pathRoot: '/<url path for your page>/'
+  }
 </script>
 
-*In the BODY area of your page:*
+*3.* In the body of your page:
 
-1. Add some empty @<div>@ containers that will hold the "always present" views that are rendered by the SPA:
-
-a) add a div for the "minicart" view:
+Add a @div@ where you want the "Mini Cart" to appear. Usually this goes somewhere in the header area of a site's page template. It will display "always present" cart information (number of items in cart, cart item subtotal):
 
 bc. <div data-ecp-minicart></div>
 
-bq. splainer...
+Add a @<div>@ where you want the "Sign In Presence" to appear. Usually this goes somewhere near the Mini Cart. It will display a link to "Sign In" or "Sign Out", depending on the current user's sign in status.
 
-b) add a div for the login "presence" view:
+bc. <div data-ecp-presence></div>
 
-bq. splainer...
-
-<div data-ecp-presence></div>
-
-2. Add a div for the main views:
-
-bq. This usually goes in the main content area of a site.
+Add a div where you want the main SPA content to appear. Typically this is where the "main content area" is in a site's page template.
 
 bc. <div data-ecp-wrapper="true" class="ecp-wrapper"></div>
 
-3. Add a @<script>@ tag at the end of the BODY section:
+*4.* At the end of the body section of your page:
 
-bq. Note: if you can't get this positioned at the very end of the body section, be sure to at least position it after all of the Remote Widget divs that you have added.
+Add a script tag with the path to our SPA loader file:
 
-bc. <script src="<path to our loader>"></script>
+bc. <script src="https://spa-cdn-test.ecellar-api.com/js/loader.js"></script>
 
-h2. Check the results
+Save your changes.
 
-You should now be able to load the page and see one of the views from the SPA. For example:
+*5.* Test the page:
 
-bc. @https://<your site>/<your SPA page>/?view=<a view name>@
+Let's say that your page url is:
 
-So something like:
+bc. https://<www.yoursite.com>/store/index.html
 
-bc. @https://www.yoursite.com/yourpage/?view=joinlist@
+and your epubOptions look like this:
 
-h2. Using Remote Widgets in a CMS
+bc. initQueryString: true,
+pathRoot: '/store/'
+
+Try loading your page using the path to the page plus a query string key/value pair to load the "signup" view. For example:
+
+bc. https://<www.yoursite.com>/store/index.html?view=signup
+
+If that works, try loading some of the other views:
+
+bc. https://<www.yoursite.com>/store/index.html?view=joinlist
+https://<www.yoursite.com>/store/index.html?view=signin
+
+If those work, great! You now have the SPA initialized and are able to use the query string to dynamically load individual views.
+
+[TODO] list available view= values, so that user can start making menu items.
+ 
+Note: if you are using Squarespace or another CMS you may not need to include the file name part of your url. For example, for Squarespace, if your page slug is "/store", your test urls should look like this:
+
+bc. https://<www.yoursite.com>/store/?view=signup
+https://<www.yoursite.com>/store/?view=joinlist
+https://<www.yoursite.com>/store/?view=signin
+
+If you are using Squarespace or WordPress, please see our pages about those:
 
 [[Using Squarespace]]
 [[Using WordPress]]
 
 h2. Learn More
+
+To learn more about how Remote Widgets work, yadda ... 
 
 [[Initialization Options]]
 [[Content]]
