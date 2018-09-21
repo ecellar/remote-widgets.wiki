@@ -1,6 +1,6 @@
 h2. Overview
 
-The eCellar Remote Widget system consists of:
+The eCellar Remote Widget system is comprised of:
 
 1. A javascript-based Single Page Application (SPA). It takes a few lines of javascript to initialize the SPA. No advanced javascript skills are required.
 
