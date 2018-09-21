@@ -51,7 +51,7 @@ h2. Base
 
 These are used as sub-templates in more than one template. 
 
-bq. Note: typically there would be no reason to create custom versions of these.
+Note: typically there would be no reason to create custom versions of these.
 
 "Address__CountryOption":https://spa-cdn-test.ecellar-api.com/1/docs/base/Address__CountryOption.html
 "Address__StateOption":https://spa-cdn-test.ecellar-api.com/1/docs/base/Address__StateOption.html
@@ -79,7 +79,7 @@ These are used for shopping cart management.
 
 h2. Checkout
 
-These are used for the checkout process. If you customize any of these, be sure to fully test your changes before putting them into product. The checkout process is a workflow and all of these templates work in concert to provide steps of the workflow.
+These are used for the checkout process. If you customize any of these, be sure to fully test your changes before putting them into production. The checkout process is a workflow and all of these templates work in concert to provide steps of the workflow.
 
 "Checkout__ProgressBar":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/Checkout__ProgressBar.html
 "CheckoutThankYou":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/CheckoutThankYou.html
@@ -123,13 +123,15 @@ These are used for customer sign in, sign out and other authentication related f
 
 h2. Notification
 
-These are used by the SPA to render informative messages as needed, typically to notify a user if an error occurs.
+These are used by the SPA core to render informative messages as needed; typically to notify a user if an error or an unexpected condition occurs.
 
 "drawer":https://spa-cdn-test.ecellar-api.com/1/docs/notify/drawer.html
 "drawer_item":https://spa-cdn-test.ecellar-api.com/1/docs/notify/drawer_item.html
 "inform":https://spa-cdn-test.ecellar-api.com/1/docs/notify/inform.html
 
 h2. Products
+
+These are used to render products and categories.
 
 "CategoryDetailList":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryDetailList.html
 "CategoryDetailList__Category":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryDetailList__Category.html
@@ -146,6 +148,10 @@ h2. Products
 "ProductDetail__Option":https://spa-cdn-test.ecellar-api.com/1/docs/products/ProductDetail__Option.html
 
 h2. Signup
+
+These are used for various ways of creating a new customer account.
+
+Note: the templates used for joining a club are part of a workflow and work together to lead a user through the process. If you customize any of them, be sure to fully test the signup process.
 
 "CreateCustomer":https://spa-cdn-test.ecellar-api.com/1/docs/signup/CreateCustomer.html
 "CreateCustomerThankYou":https://spa-cdn-test.ecellar-api.com/1/docs/signup/CreateCustomerThankYou.html
