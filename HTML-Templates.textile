@@ -38,7 +38,7 @@ For example, in the case above, we have this:
 
 bc. <div data-ecp-handle="products">
 
-In the code that uses this template, the SPA will look for the HTML element with the "products" handle and then it will render an array of products inside of it.
+The SPA code that uses this template will look for the HTML element with the "products" handle and will render an array of products inside of it.
 
 *5.* The main template in our example uses a sub-template to render each product. The name of the sub-template is provided in an HTML comment for your reference.
 
