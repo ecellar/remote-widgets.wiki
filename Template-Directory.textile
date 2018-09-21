@@ -36,3 +36,9 @@ h2. Account Widget
 "Reservations__Reservation":https://spa-cdn-test.ecellar-api.com/1/docs/account/Reservations__Reservation.html
 "ShippingAddresses":https://spa-cdn-test.ecellar-api.com/1/docs/account/ShippingAddresses.html
 "ShippingAddresses__Address":https://spa-cdn-test.ecellar-api.com/1/docs/account/ShippingAddresses__Address.html
+
+h2. Base Widget
+
+"Address__CountryOption":https://spa-cdn-test.ecellar-api.com/1/docs/base/Address__CountryOption.html
+"Address__StateOption":https://spa-cdn-test.ecellar-api.com/1/docs/base/Address__StateOption.html
+"wrapper":https://spa-cdn-test.ecellar-api.com/1/docs/base/wrapper.html
