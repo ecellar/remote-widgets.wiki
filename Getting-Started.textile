@@ -44,6 +44,8 @@ bc. <script>
   }
 </script>
 
+For @pathRoot@, if your page is at /store/index.html, use '/store/'. If your page works at '/store/' without a filename after it, you would also use '/store/'.
+
 *3.* In the body of your page:
 
 Add a @div@ where you want the "Mini Cart" to appear. Usually this goes somewhere in the header area of a site's page template. It will display "always present" cart information (number of items in cart, cart item subtotal):
