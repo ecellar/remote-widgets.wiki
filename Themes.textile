@@ -99,7 +99,7 @@ If you decide that you would like to scrap our CSS theme and create your own, yo
 
 It's worth mentioning, though, that you would be taking on a lot of work and you might find that many of the templates are not ones worth messing with. For example, the Account templates cover a lot of ground. If you don't load our theme, you will need to review each template and make decisions on how to style them.
 
-For these reasons, we recommend approaching customizations on a one-by-one basis, first seeing what you can do with CSS overrides, and then considering creating some custom templates if you are not able to accomplish what you want via CSS.
+For these reasons, we recommend approaching customizations on a one-by-one basis: first see what you can do with CSS overrides, then consider custom templates.
 
 
 
