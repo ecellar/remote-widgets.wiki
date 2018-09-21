@@ -2,7 +2,7 @@ The Remote Widgets system includes a set of views that are rendered by the SPA u
 
 Some views also have sub-templates. Sub-templates are usually used to render an array of items inside the main template. Occassionally sub-templates are used to break a very large main HTML template into smaller parts.
 
-h2. An example
+h2. For example
 
 Here is an example of a main HTML template that has one sub-template:
 
