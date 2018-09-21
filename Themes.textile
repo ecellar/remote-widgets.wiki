@@ -8,13 +8,16 @@ You can learn about templates at our [[HTML Templates]] page.
 
 You can view a list of all templates at our [[Template Directory]] page. 
 
-h2. Our CSS Theme
+h2. About our Theme
+
+*Naming*
 
 Classes used in our theme all start with "ecp", which is short for "e-cellar-public". As long as you are not also using the same class names that we are, our html and styling should:
 
 a) allow your site's own styles to "flow down" nicely, via inheritance.
-
 b) add additional styling for our components only (not affecting anything in your site).
+
+*Core and Components*
 
 Our CSS classes are split into two logical "categories":
 
@@ -39,19 +42,25 @@ The @.ecp-component@ class is a core class. The @.ecp_CategoryWithProducts@ clas
 
 Component classes are prefixed with @ecp_@, followed by the name of the template that they are styling. For example, this template:
 
-"CategoryWithProducts":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryWithProducts.html
+bq. "CategoryWithProducts":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryWithProducts.html
 
-Has the @ecp_CategoryWithProducts@ class in it's outermost HTML element and no other templates do. Because of this arrangement, we can use the @.ecp_CategoryWithProducts@ class to provide component-specific styling.
+Has the @ecp_CategoryWithProducts@ class in it's outermost HTML element. Because of this, we can use the @.ecp_CategoryWithProducts@ class to provide component-specific styling.
 
+For example:
 
+bc. .ecp_CategoryWithProducts h3 { line-height: 1.4; margin-bottom: 0; }
+.ecp_CategoryWithProducts .ecp-list-item { margin-bottom: 2rem; }
 
+Note: we do not use any @#id@ selectors in our theme.
 
+*Overriding Styles*
 
+In general, if you want to alter any of the styling that comes from our theme, an easy and fast way to do so is by creating a separate CSS file of your own with overrides in it, then loading that after ours.
 
+For example, by default we do not provide any top margin or padding for the @.ecp-component@ class. All main templates have that class in their outermost HTML element. So if you want to add some top margin for all components, you could put something like this in your override file:
 
+bq. .ecp-component { margin-top: 1rem; }
 
+Note: we use @rem@ for all spacing and sizing. We do not use @em@ nor @px@ unless a very specific situation required it.
 
-
-
-
-We 
+bq. See [[Getting Started]] for information about loading our theme.
