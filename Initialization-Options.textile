@@ -94,9 +94,39 @@ Default: @'en'@, directs the SPA to set localization to the specified locale on 
 
 *addMessages: <array>[<string><object>]*
 
-Example:
+Example using a url for a JSON file:
 
-bc. ['/wp-content/uploads/2018/08/message-overrides.json']
+bc. ['https://<www.yoursite.com>/files/custom-messages.json']
+
+Example using a javascript object:
+
+bc. [
+  {
+    "en": {
+      "epub": {
+        "account": {
+          "Dashboard": {
+            "Summary": "Welcome!  Please select from the options below."
+          },
+          "EditProfile": {
+            "BirthDateTip": "Your birth date",
+            "PreferencesTip": "Change your preferences"
+          }
+        },
+        "cart": {
+          "GeneralCart": {
+            "Summary": "Your shopping cart currently contains:"
+          }
+        },
+        "signup": {
+          "CreateCustomerThankYou": {
+            "ThankYouHTML": "<p>Thank you. Your new account has been created.</p>"
+          }
+        }
+      }
+    }
+  }
+]
 
 No Default, directs the SPA to load custom message strings from URL(s) or javascript object(s).
 
@@ -109,7 +139,7 @@ bc. [
     "cart": {
       "en": {
         "MiniCart": {
-          "url": "/wp-content/uploads/2018/08/MiniCart__FontAwesome.html"
+          "url": "https://<www.yoursite.com>/files/MiniCart__FontAwesome.html"
         }
       }
     }
@@ -144,7 +174,7 @@ Default: @false@, directs the SPA to ignore settings in the API definition and e
 
 Example: 
 
-bc. '/wp-content/uploads/2018/08/'
+bc. '/wp-content/uploads/2018/08/' - TODO: change url
 
 No Default, directs the SPA to replace the path to eCellar html templates. This requires replicating EVERY default template file in the new location.
 
@@ -152,7 +182,7 @@ No Default, directs the SPA to replace the path to eCellar html templates. This 
    
 Example: 
 
-bc. '/wp-content/uploads/2018/08/'
+bc. '/wp-content/uploads/2018/08/' - TODO: change url
 
 No Default, directs the SPA to load localization data (CLDR) from another source.
 
