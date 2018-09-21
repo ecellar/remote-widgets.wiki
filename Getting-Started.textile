@@ -92,5 +92,5 @@ h2. Customization
 
 [[Custom styling]]
 
-[[Custom markup]]
+[[Custom Templates]]
 
