@@ -69,7 +69,7 @@ h2. Theme Files
 
 We minify our CSS theme file for use by your site. For example: 
 
-"ecp-theme.css":https://spa-cdn-test.ecellar-api.com/1/css/ecp-theme.css
+bq. "ecp-theme.css":https://spa-cdn-test.ecellar-api.com/1/css/ecp-theme.css
 
 If you want to, you can run that through a "CSS beautifier" to view a more readable version of the CSS. However, the minify process also strips out all comments from our original .css files. Because of that, we have also made our original files available here:
 
@@ -98,5 +98,8 @@ h2. Going it Alone
 If you decide that you would like to scrap our CSS theme and create your own, you may do that. You may also create your own set of custom templates, with or without our class names in them. You have the freedom to do all of that.
 
 It's worth mentioning, though, that you would be taking on a lot of work and you might find that many of the templates are not ones worth messing with. For example, the Account templates cover a lot of ground. If you don't load our theme, you will need to review each template and make decisions on how to style them.
+
+For these reasons, we recommend approaching customizations on a one-by-one basis, first seeing what you can do with CSS overrides, and then considering creating some custom templates if you are not able to accomplish what you want via CSS.
+
 
 
