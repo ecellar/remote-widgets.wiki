@@ -85,5 +85,18 @@ bc. .ecp-ui-block {
 
 "View the file":https://spa-cdn-test.ecellar-api.com/1/img/block_spinner_32.gif
 
+The theme does not have any other image files.
+
+2. There are no icons in the theme. If you would like to add icons to any of the templates, you can do so by customizing the templates and/or CSS and using your own images, Font Awesome, etc.
+
+A common first customization is to create a custom MiniCart template that includes a "cart" image or icon.
+
+Visit the [[Custom Templates]] page to learn about creating custom templates.
+
+h2. Going it Alone
+
+If you decide that you would like to scrap our CSS theme and create your own, you may do that. You may also create your own set of custom templates, with or without our class names in them. You have the freedom to do all of that.
+
+It's worth mentioning, though, that you would be taking on a lot of work and you might find that many of the templates are not ones worth messing with. For example, the Account templates cover a lot of ground. If you don't load our theme, you will need to review each template and make decisions on how to style them.
 
 
