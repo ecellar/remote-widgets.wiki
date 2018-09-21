@@ -16,7 +16,7 @@ h2. To Create a Custom Template
 
 *Second:* Make a copy of our template to somewhere that you can edit.
 
-*Third:* Decide what to change in the template. Keep in mind these requirements:
+*Third:* Decide what to change in the template. Keep in mind these basic rules:
 
 THE RULES
 
