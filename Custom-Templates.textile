@@ -10,6 +10,6 @@ Typically, a lot can be done with the CSS approach. Simple changes can be made t
 
 If a pure-CSS approach does not look like the way to go, you can create custom templates with your own HTML.
 
-h2. How to create a custom template
+h2. To create a custom template
 
 do stuff, and then bingo, magic and rainbows and rainbow unicorns...
