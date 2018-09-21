@@ -97,3 +97,9 @@ h2. Login Widget
 "ResetPassword":https://spa-cdn-test.ecellar-api.com/1/docs/login/ResetPassword.html
 "ResetPasswordComplete":https://spa-cdn-test.ecellar-api.com/1/docs/login/ResetPasswordComplete.html
 
+h2. Notification Widget
+
+"drawer":https://spa-cdn-test.ecellar-api.com/1/docs/notify/drawer.html
+"drawer_item":https://spa-cdn-test.ecellar-api.com/1/docs/notify/drawer_item.html
+"inform":https://spa-cdn-test.ecellar-api.com/1/docs/notify/inform.html
+
