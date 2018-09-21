@@ -32,7 +32,7 @@ bc. <link rel="stylesheet" type="text/css" href="<path to our theme>" lazyload /
 
 2. Add a script tag containing the [[initialization options]] that will be used to load the SPA.
 
-bq. We recommend starting with the default options shown in our example here. You can do more advanced things later if you find the need.
+bq. We recommend starting with the default options shown in our example here. You can do more advanced options later if you need to.
 
 bc. <script>
 	epubOptions = {
