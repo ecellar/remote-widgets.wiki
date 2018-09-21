@@ -16,13 +16,13 @@ h2. To Create a Custom Template
 
 *2.* Make a copy of our template to somewhere that you can edit.
 
-*3.* Decide what to change in the template. Keep in mind these basic rules:
+*3.* Review the contents of the template and decide what to change. Keep in mind these basic rules:
 
 THE RULES
 
-*4.* test your changes by .. yadda ya
+*4.* Make your changes and then test them by... 
 
-*5.* deploy your changes.. by doing yadda ya...
+*5.* Finalize your changes and deploy them to your site...
 
 
 
