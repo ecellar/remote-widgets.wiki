@@ -35,13 +35,19 @@ bc. <div>
 	<!-- some more HTML -->
 </div>
 
-b) Items in curly braces (like {message:first_name}) should be included in your custom template. These are data points that are replaced by the SPA when the template is rendered. If you do not include them, they will not appear.
+b) Items in curly braces, like @{message:first_name}@, should be included in your custom template. These are replaced by the SPA when the template is rendered. For more information, see our [[Content]] page.
 
-c) CSS classes from our default theme (such as ecp-component, ecp-summary, etc) are not required in order for the template to function. You may leave any of them out and/or add your own. For more information, see our [[Themes]] page.
+c) CSS classes from our theme, such as @ecp-component@, @ecp-summary@, etc., are not required for the template to function. You may leave them out and/or use your own. For more information, see our [[Themes]] page.
 
-d) If an HTML @<form>@ element is present in the default template, you must include it and all of the form elements (input, select, button, etc) inside of it in your custom template. The name attribute of all form fields must be kept as-is.
+d) If an HTML @<form>@ element is present in the default template, you must include it and all of the form elements (input, select, button, etc) that are inside of it in your custom template. The name attribute of all form fields must be kept as-is.
 
-e) Elements with a data attribute name starting with "data-ecp-" must be included in your custom template. These are all required for the template to work correctly.
+For example, if the template has:
+
+bc. <input type="text" name="username">
+
+You must include the input with it's name unchanged.
+
+e) Elements with a data attribute name starting with "data-ecp-" must be included in your custom template. These are required for the template to operate.
 
 Examples are:
 
@@ -49,6 +55,20 @@ bc. data-ecp-id
 data-ecp-key
 data-ecp-handle
 data-ecp-action
+
+Note: in most cases the type of HTML element with a "data-ecp-" attribute does not matter. For example, if the template has this div:
+
+bc. <div data-ecp-handle="products"> ... </div>
+
+And you would prefer to use a @<span>@, like this:
+
+bc. <span data-ecp-handle="products"> ... </span>
+
+You can usually do so, but be sure to test your changes. 
+
+If the element is a @select@ or input with @type="checkbox"@, you should not change the element type.
+
+If the element is an input with @type="password"@, you should not change the type.
 
 *4.* Make your changes and then test them by... 
 
