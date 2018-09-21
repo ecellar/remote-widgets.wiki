@@ -1,4 +1,4 @@
-The SPA uses [[HTML Templates]] to render views that are seen by your site's visiors. If there are any views that you would like to change, you have two choices:
+The SPA uses [[HTML Templates]] to render views that are seen by your site visitors. If there are any views that you would like to change, you have two choices:
 
 1. Add CSS to your site to adjust the styling of the views.
 
