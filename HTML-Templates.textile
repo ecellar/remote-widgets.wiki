@@ -1,4 +1,4 @@
-Each view rendered by the SPA has a main HTML template. 
+The Remote Widgets system includes a set of views that are rendered by the SPA using HTML templates. Each view has a main template.
 
 Some views also have sub-templates. Sub-templates are usually used to render an array of items inside the main template. Occassionally sub-templates are used to break a very large main HTML template into smaller parts.
 
