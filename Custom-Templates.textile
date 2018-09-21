@@ -12,11 +12,11 @@ If a pure-CSS approach does not look like the best solution for your situation, 
 
 h2. To Create a Custom Template
 
-*First:* figure out which template you want to replace. See our [[Template Directory]] for a list of templates.
+*First:* Determine which template you want to replace. See our [[Template Directory]] for a list of templates.
 
 *Second:* Make a copy of our template to somewhere that you can edit.
 
-*Third:* review the contents of the template, looking for what you would like to change. Keep in mind these basic rules:
+*Third:* Review the contents of the template, looking for what you would like to change. Keep in mind these basic rules:
 
 THE RULES
 
