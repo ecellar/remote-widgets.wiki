@@ -54,7 +54,7 @@ The comment does not play any functional role; it's there to make it easier for 
 
 bq. Take a look at what the "CategoryWithProducts__Product":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryWithProducts__Product.html template looks like.
 
-You'll probably notice that more is going on in the sub-template. In general, though, it's adhering to all of the rules that a main HTML template adheres to.
+You'll probably notice that more is going on in the sub-template. In general, though, it's adhering to the same rules that the main HTML template is adhering to.
 
 *6.* Sub-templates can also use other sub-templates. For example, that sub-template uses this sub-template:
 
