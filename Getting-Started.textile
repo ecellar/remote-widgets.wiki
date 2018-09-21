@@ -1,14 +1,14 @@
 h2. Overview
 
-The Remote Widget system is comprised of:
+The eCellar Remote Widget system consists of:
 
-1. A Javascript-based Single Page Application (SPA). You will use a few lines of javascript to initialize the SPA on a page in your site. Once loaded, the full range of Remote Widget views will load on-demand as your users use your site.
+1. A javascript-based Single Page Application (SPA). It takes a few lines of javascript to initialize the SPA. No advanced javascript skills required.
 
-2. HTML templates for rendering views in the SPA. The layout of a view comes from the HTML template... ugh, maybe talk about views first... ?
+2. An HTML template-based view system. The SPA uses views to render everything that you see. Views are loaded on-demand as your user interacts with the SPA. You may fully customize every HTML template, as you see fit.
 
-3. A default CSS theme for styling the HTML templates. The way each view looks is controlled by a combination of the HTML templates, CSS styling automatically inherited from your site and CSS from our default theme. More on this.. magic.. unicorns...
+3. A CSS theme to style the HTML templates. The theme inherits the styling of your site. You may override any style or completely replace the theme, it's up to you.
 
-h2. Step 1
+h2. To Start Using Remote Widgets
 
 Create a page on your site to load the SPA.
 
