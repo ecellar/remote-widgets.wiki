@@ -12,17 +12,17 @@ If a pure-CSS approach does not look like the best solution for your situation, 
 
 h2. To Create a Custom Template
 
-*First:* Determine which template you want to customize. See our [[Template Directory]] for a list of templates.
+*1.* Determine which template you want to customize. See our [[Template Directory]] for a list of templates.
 
-*Second:* Make a copy of our template to somewhere that you can edit.
+*2.* Make a copy of our template to somewhere that you can edit.
 
-*Third:* Decide what to change in the template. Keep in mind these basic rules:
+*3.* Decide what to change in the template. Keep in mind these basic rules:
 
 THE RULES
 
-*Fourth:* test your changes by .. yadda ya
+*4.* test your changes by .. yadda ya
 
-*Finally:* deploy your changes.. by doing yadda ya...
+*5.* deploy your changes.. by doing yadda ya...
 
 
 
