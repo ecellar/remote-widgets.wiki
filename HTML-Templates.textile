@@ -4,7 +4,7 @@ Some views also have sub-templates. Sub-templates are usually used to render an 
 
 h2. For example
 
-Here is an example of a main HTML template that has one sub-template:
+Here is a main HTML template that has one sub-template:
 
 bc. <div class="ecp-component ecp_CategoryWithProducts">
   <h2>{message:category_name}</h2>
