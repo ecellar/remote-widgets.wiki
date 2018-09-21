@@ -1,4 +1,4 @@
-The SPA uses [[HTML Templates]] to render what is seen by your site visitors. If there are any templates that you would like to change, you have two choices:
+The SPA uses [[HTML Templates]] to render what is seen by your site visitors. If there are any templates that you would like to change, you have two options:
 
 1. Add CSS to your site to adjust the styling of the template.
 
