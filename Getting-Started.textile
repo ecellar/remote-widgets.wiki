@@ -30,7 +30,7 @@ For now, let's go over the basics, assuming that you know how to add something t
 
 bc. <link rel="stylesheet" type="text/css" href="<path to our theme>" lazyload />
 
-2. Add a script tag containing the [[initialization options]] that will be used to load the SPA.
+2. Add a script tag containing the [[Initialization Options]] that will be used to load the SPA.
 
 bq. We recommend starting with the default options shown in our example here. You can do more advanced options later if you need to.
 
@@ -85,8 +85,9 @@ h2. Using Remote Widgets in a CMS
 [[Using Squarespace]]
 [[Using WordPress]]
 
-h2. Customization
+h2. Learn More
 
+[[Initialization Options]]
 [[HTML Templates]]
 [[Content]]
 [[Themes]]
