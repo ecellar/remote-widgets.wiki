@@ -125,11 +125,11 @@ h2. What Next?
 
 Completing your Remote Widgets setup requires some coordinated effort between:
 
-*a)* The person managing the web site
-*b)* An eCellar customer services rep
-*c)* A contact person at the eCellar client
+- The person managing the web site.
+- An eCellar customer services representative.
+- A contact person at the winery.
 
-Go to our [[Pre-Launch]] page to learn more.
+Visit our [[Pre-Launch]] page to learn more.
 
 h2. You May Also Be Interested In...
 
