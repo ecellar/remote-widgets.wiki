@@ -10,6 +10,8 @@ The eCellar Remote Widget system consists of:
 
 h2. To Start Using Remote Widgets
 
+PLEASE CLEAN ME UP... ! :-) :-0 .... 
+
 Create a page on your site to load the SPA.
 
 bq. Tip: In general, you will probably want to use a page that has all of the usual stuff that any page in your site has, and plan on displaying the RW's in the main content area of the page.
