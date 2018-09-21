@@ -6,7 +6,7 @@ or
 
 2. Create a custom template to replace the default template.
 
-Typically, a lot can be done with the CSS approach. Simple changes can be made to modify the look/feel for all views or you can just adjust the styling for specific views. If this is of interest to you, learn about how our [[Themes]] work.
+Typically, a lot can be done with the CSS approach. Simple changes can be made to modify the look/feel for all views or you can modify the styling for specific views. If this is of interest to you, learn about how our [[Themes]] work.
 
 If a pure-CSS approach does not look like the best approach for customizing what you want to, you can create custom templates with your own markup.
 
