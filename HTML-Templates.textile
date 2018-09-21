@@ -24,7 +24,7 @@ and closes with:
 
 bc. </div>
 
-*2.* CSS class names are NOT used for anything other than styling. You could remove them all and the template would still work.
+*2.* CSS class names are NOT used for anything other than styling. You could remove all of them and the template would still work.
 
 bq. See our [[Themes]] page for information about styling.
 
