@@ -75,9 +75,15 @@ If you want to, you can run that through a "CSS beautifier" to view a more reada
 
 [TODO] add links to core.css and components.css
 
+h2. Additional Notes
 
+1. Our theme includes one image that is used by our "UI blocker". It's an animated gif, referenced in our core CSS:
 
+bc. .ecp-ui-block {
+    background: url('../img/block_spinner_32.gif') 50% 50% no-repeat rgba(0,0,0,0.45);
+  }
 
+"View the file":https://spa-cdn-test.ecellar-api.com/1/img/block_spinner_32.gif
 
 
 
