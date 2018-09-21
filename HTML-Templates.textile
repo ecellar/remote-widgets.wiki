@@ -32,7 +32,7 @@ bq. See our [[Themes]] page for information about styling.
 
 bq. See our [[Content]] page for information about content.
 
-*4.* Items with a @data-ecp-handle@ attribute are used by the SPA to "get a handle" on an HTML element that will then be used for something.
+*4.* HTML elements with a @data-ecp-handle@ attribute are used by the SPA to "get a handle" on the element so that it can be used for something.
 
 For example, in the case above, we have this:
 
