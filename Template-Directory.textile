@@ -59,3 +59,24 @@ h2. Cart Widget
 "GeneralCartRemove":https://spa-cdn-test.ecellar-api.com/1/docs/cart/GeneralCartRemove.html
 "MiniCart":https://spa-cdn-test.ecellar-api.com/1/docs/cart/MiniCart.html
 
+h2. Checkout Widget
+
+"Checkout__ProgressBar":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/Checkout__ProgressBar.html
+"CheckoutThankYou":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/CheckoutThankYou.html
+"CreateBillingAddress":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/CreateBillingAddress.html
+"CreatePaymentMethod":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/CreatePaymentMethod.html
+"CreateShippingAddress":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/CreateShippingAddress.html
+"DeletePaymentMethod":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/DeletePaymentMethod.html
+"DeleteShippingAddress":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/DeleteShippingAddress.html
+"EditBillingAddress":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/EditBillingAddress.html
+"EditShippingAddress":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/EditShippingAddress.html
+"OrderReview":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/OrderReview.html
+"OrderReview__CartItem":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/OrderReview__CartItem.html
+"OrderReview__ShipMethodOption":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/OrderReview__ShipMethodOption.html
+"ReplacePaymentMethod":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/ReplacePaymentMethod.html
+"SelectPaymentMethod":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/SelectPaymentMethod.html
+"SelectPaymentMethod__PaymentMethod":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/SelectPaymentMethod__PaymentMethod.html
+"SelectPickupLocation":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/SelectPickupLocation.html
+"SelectPickupLocation__Location":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/SelectPickupLocation__Location.html
+"SelectShippingAddress":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/SelectShippingAddress.html
+"SelectShippingAddress__Address":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/SelectShippingAddress__Address.html
