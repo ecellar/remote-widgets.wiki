@@ -50,11 +50,9 @@ bq. See the "CategoryWithProducts__Product":https://spa-cdn-test.ecellar-api.com
 
 You'll probably notice that more is going on in that sub-template, compared to our main template. In general, though, it's adhering to the same rules that the main template adheres to.
 
-*6.* Sub-templates can also use other sub-templates. For example, the sub-template above uses this sub-template:
+*6.* Sub-templates can also use other sub-templates. For example, the sub-template above uses this sub-template to render an array of HTML @option@ elements inside a @select@ element.
 
 bc. <!-- | CategoryWithProducts_Option | -->
-
-to render an array of HTML @option@ elements inside a @select@ element.
 
 bq. See the "CategoryWithProducts__Option":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryWithProducts__Option.html template
 
