@@ -115,23 +115,23 @@ You can find the widget name in the [[Template Directory]].
 
 bq. "en": the language that will use your custom template.
 
-Learn more about language support at our [[Content]] page. In short: "en" stands for English and is our default, but must be declared here.
+Learn more about language support at our [[Content]] page. In short: "en" stands for English.
 
 bq. "MiniCart": the name of the template that you are replacing.
 
 bq. "url": the full URL to your custom template. 
 
-For example, if your site is at https://<www.yoursite.com> and your custom template is located in a subdirectory there, use the full path to the file. Something like this:
+For example, if your site is at @https://<www.yoursite.com>@ and your custom template is located in a subdirectory there, use the full path to the file. Something like this:
 
 bc. "url": "https://<www.yoursite.com>/files/MiniCart.html"
 
-To learn more about @addTemplates@, see our [[Initialization Options]] page.
+To learn more about the @addTemplates@ option, see our [[Initialization Options]] page.
 
 *5.* Finalize your changes.
 
 If you have been testing your changes using a development site or a hidden page on your production site, you should:
 
-a) Make sure that your custom template is hosted at a url that you want to use for production.
+a) Make sure that your custom template is located at a url that you want to use for production.
 
 b) Change your production SPA initialization options so that your custom template is used.
 
