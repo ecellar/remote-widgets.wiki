@@ -51,7 +51,6 @@ h2. Campaign Widget
 
 h2. Cart Widget
 
-"AddedToCart":https://spa-cdn-test.ecellar-api.com/1/docs/cart/AddedToCart.html
 "GeneralCart":https://spa-cdn-test.ecellar-api.com/1/docs/cart/GeneralCart.html
 "GeneralCart__Product__Option":https://spa-cdn-test.ecellar-api.com/1/docs/cart/GeneralCart__Product__Option.html
 "GeneralCart__Product_A":https://spa-cdn-test.ecellar-api.com/1/docs/cart/GeneralCart__Product_A.html
