@@ -12,23 +12,15 @@ If a pure-CSS approach does not look like the way to go, you can create custom t
 
 h2. To Create a Custom Template
 
-The process for creating a custom template is:
-
 1. Determine which template you want to replace. See our [[Template Directory]] for a full list of templates.
 
-2. Make a copy of our template; save it to somewhere that you can make changes to.
+2. Save a copy of your selected template (to somewhere that you can edit).
 
-3. Modify the file and test your changes.
+3. Modify the copy and test your changes.
 
 4. Finalize your changes.
 
-We'll cover each of these in more detail below.
-
-*Determine which template to replace:*
-
 Yadda ya... 
-
-
 
 
 
