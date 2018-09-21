@@ -12,7 +12,7 @@ If a pure-CSS approach will not work for you, you can replace any template with 
 
 h2. To Create a Custom Template
 
-*1.* Determine which template to customize. See the [[Template Directory]] for a list of templates.
+*1.* Select the template to customize. See the [[Template Directory]] for a list of templates.
 
 *2.* Save a copy of the template to somewhere that you can edit.
 
