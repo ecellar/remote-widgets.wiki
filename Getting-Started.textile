@@ -90,8 +90,6 @@ https://<www.yoursite.com>/store/index.html?view=signin
 
 If those work, great! You now have the SPA initialized and are able to use the query string to dynamically load individual views.
 
-[TODO] list available view= values, so that user can start making menu items.
- 
 Note: if your site does not need to include the file name in the url your test urls should look like this:
 
 bc. https://<www.yoursite.com>/store/?view=signup
@@ -103,9 +101,29 @@ If you are using Squarespace or WordPress and are not sure how to do all of this
 [[Using Squarespace]]
 [[Using WordPress]]
 
+h2. Use Deep Linking
+
+As shown above, you can create one instance of the SPA and then use query string key/values to load specific views on-demand. You will probably want to use SPA deep links somewhere in your site's navigation menus, footer, etc.
+
+Doing so is straight-forward, nothing fancy. All you need to do is create menu items or links using the deep links for different SPA views.
+
+For example, you may have a main menu with items like this:
+
+bq. Wines --> /store/?view=products&slug=Current%20Releases
+Wine Clubs --> /store/?view=joinclub
+Mailing List --> /store/?view=joinlist
+Cart --> /store/?view=cart
+Checkout --> /store/?view=checkout
+Account --> /store/?view=account
+
+Note: if you use the Mini Cart, you may not want to have a separate Cart link in your main menu, because the Mini Cart can be clicked on to view cart contents.
+
+[TODO] - add list of available deep link view names
+[TODO] - add a page for pre-launch prep (including products/slugs)
+
 h2. Discover More
 
-To learn more about how Remote Widgets work, take a look at some of our additional documentation:
+Visit any of these pages to learn more... 
 
 [[HTML Templates]]
 [[Themes]]
