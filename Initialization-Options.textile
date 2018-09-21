@@ -1,4 +1,4 @@
-The eCellar Remote Widgets SPA provides a set of options for initializing the SPA in your site.
+The eCellar Remote Widgets require a set of options when initializing the SPA in your site.
 
 The options are all contained in a variable named @epubOptions@ in the global namespace.
 
@@ -14,11 +14,11 @@ Example:
 
 bc. APIKey: '8D0F7483-25BA-43B7-87BB-82815FC1ADDC'
    
-h3. Recommended settings
+h2. Recommended settings
 
 *pathRoot: <string>*
 
-Used to dynamically create deep links in rendered markup and the browser address bar.
+Used to dynamically create deep links in rendered markup and the browser address bar. This should point to the location of the SPA. For example, @https://ecellar-rw.squarespace.com/store/?view=account@ the pathRoot for this page is @/store/@ and the pathRoot for this page @https://ecellar1.dream.press/rw/categories/Wine/@ is @/rw/@. When using query string mode be sure to include the page name if it's not a "default document" like index.php.
 
 Example: 
 
@@ -28,13 +28,25 @@ Default: @/@
 
 h2. Optional settings
 
+*cpv: <string>*
+
+Example:
+
+bc. 'v1'
+
+Default: @''@, directs the SPA to append this value to the query string when loading html templates. Set this to a unique value after deploying changes to custom html templates so that returning visitors download the new templates instead of using older cached versions.
+
+***
+
 *initQueryString: <boolean>*
 
 Example:
 
 bc. false
 
-Default: @true@, directs the SPA to operate in Query String mode.
+Default: @true@, directs the SPA to operate in Query String mode. Directs the SPA, on initial page load, to determine which view and view request data to display from the query string of the browser address bar.
+
+***
 
 *initLocationPath: <boolean>*
 
@@ -42,7 +54,9 @@ Example:
 
 bc. true
 
-Default: @false@, directs the SPA to operate in URL Rewrite mode. Forces initQueryString to false.
+Default: @false@, directs the SPA to operate in URL Rewrite mode. Forces initQueryString to false. Directs the SPA, on initial page load, to determine which view and view request data to display from the path of the browser address bar. This requires pathRoot to be set correctly.
+
+***
 
 *initView: <string>*
    
@@ -52,6 +66,8 @@ bc. 'categories'
 
 No Default, directs the SPA to load a specific view if one was not parsed from query string or path data.
 
+***
+
 *initData: <object>*
    
 Example: 
@@ -60,13 +76,17 @@ bc. {slug: 'Current Releases'}
 
 No Default, data to be passed to the initView when called.
 
+***
+
 *assertViewState: <boolean>*
 
 Example: 
 
 bc. false
 
-Default: @true@, directs the SPA to update the browser history state (including address bar).
+Default: @true@, directs the SPA to update the browser history state (including address bar). This enables browser forward/back navigation within the SPA, without actually refreshing the browser page. 
+
+***
 
 *traverseHistory: <boolean>*
 
@@ -76,13 +96,17 @@ bc. false
 
 Default: @true@, directs the SPA to use the history.back when there are no views to display.
 
+***
+
 *addLocales: <array>[<string>]*
 
 Example:
 
 bc. ['es','fr','de','il']
 
-No Default, directs the SPA load specified locale data for localization. English ('en') is automatically loaded.
+No Default, directs the SPA to load specified locale data for localization. English ('en') is automatically loaded. See @epub.API.getSupportedLocales()@ for the full list of supported locales.
+
+***
 
 *setLocale: <string>*
 
@@ -90,7 +114,9 @@ Example:
 
 bc. 'fr'
 
-Default: @'en'@, directs the SPA to set localization to the specified locale on start up.
+Default: @'en'@, directs the SPA to set localization to the specified locale on start up. The specified locale must be listed in @addLocales@.
+
+***
 
 *addMessages: <array>[<string><object>]*
 
@@ -130,6 +156,8 @@ bc. [
 
 No Default, directs the SPA to load custom message strings from URL(s) or javascript object(s).
 
+***
+
 *addTemplates: <array>[<object>]*
 
 Example:
@@ -148,6 +176,8 @@ bc. [
 
 No Default, directs the SPA to set locale specific custom html template(s).
 
+***
+
 *viewAliases: <object>*
 
 Example:
@@ -158,7 +188,7 @@ bc. {
   "account": {alias: 'home', forcePageLoad: 'viewChange', pathRoot:'/profile/'}
 }
 
-No Default, directs the SPA to use custom words in place of the default view names. Directs the SPA to force browser page loads.
+No Default, directs the SPA to use custom words in place of the default view names. Directs the SPA to force browser page loads with different pathRoot values. This enables a site to deploy multiple different SPA implementations and have them link together with browser page reloads. 
 
 h2. Development settings
 
@@ -168,7 +198,9 @@ Example:
 
 bc. true
 
-Default: @false@, directs the SPA to ignore settings in the API definition and expire all DAL cache after 2 seconds.
+Default: @false@, directs the SPA to ignore settings in the API definition and expire all DAL cache after 2 seconds. This is useful when trying to view changes from the Admin Control Panel in real-time. Do NOT use in production.
+
+***
 
 *templateBaseURL: <string>*
 
@@ -176,7 +208,9 @@ Example:
 
 bc. '/wp-content/uploads/2018/08/' - TODO: change url
 
-No Default, directs the SPA to replace the path to eCellar html templates. This requires replicating EVERY default template file in the new location.
+No Default, directs the SPA to replace the path to eCellar html templates. This requires replicating EVERY default template file in the new location using the same folder structure and file names.
+
+***
 
 *localeBaseURL: <string>*
    
