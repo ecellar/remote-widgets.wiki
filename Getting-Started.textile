@@ -125,9 +125,9 @@ h2. Discover More
 
 Learn more about eCellar Remote Widgets.
 
+[[Custom Templates]]
 [[HTML Templates]]
 [[Themes]]
-[[Custom Templates]]
 [[Content]]
 [[Initialization Options]]
 
