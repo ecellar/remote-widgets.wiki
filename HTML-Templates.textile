@@ -56,10 +56,10 @@ bc. <!-- | CategoryWithProducts_Option | -->
 
 bq. See the "CategoryWithProducts__Option":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryWithProducts__Option.html template
 
-h2. Want to know more about templates?
+h2. Learn more about templates
 
-For a list of all of the templates used by the SPA, see the [[Template Directory]].
+See the [[Template Directory]] for a list of all templates.
 
-To learn about customizing templates, go to our [[Custom Templates]] page.
+Go to the [[Custom Templates]] page to learn about customizing templates.
 
 
