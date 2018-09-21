@@ -4,7 +4,7 @@ The eCellar Remote Widget system consists of:
 
 1. A javascript-based Single Page Application (SPA). It takes a few lines of javascript to initialize the SPA. No advanced javascript skills required.
 
-2. An HTML template system. The SPA uses templates to render everything that you see. Templates are loaded on-demand as your user interacts with the SPA. You may fully customize every HTML template, as you see fit.
+2. An HTML template system. The SPA uses templates to render everything that you see. Templates are loaded on-demand as your user interacts with the SPA. You may fully customize any HTML template, if you wish.
 
 3. A CSS theme to style the HTML templates. The theme inherits the styling of your site. You may override any style or completely replace the theme, it's up to you.
 
