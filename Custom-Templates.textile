@@ -20,7 +20,7 @@ h2. To Create a Custom Template
 
 Keep these requirements in mind:
 
-a) All markup in the template must be wrapped by an HTML element (usually a div). For example, this is correct:
+*a)* All markup in the template must be wrapped by an HTML element (usually a div). For example, this is correct:
 
 bc. <div>
 	<!-- some HTML -->
@@ -35,11 +35,11 @@ bc. <div>
 	<!-- some more HTML -->
 </div>
 
-b) Items in curly braces, like @{message:first_name}@, should be included in your custom template. These are replaced by the SPA when the template is rendered. For more information, see our [[Content]] page.
+*b)* Items in curly braces, like @{message:first_name}@, should be included in your custom template. These are replaced by the SPA when the template is rendered. For more information, see our [[Content]] page.
 
-c) CSS classes from our theme, such as @ecp-component@, @ecp-summary@, etc., are not required for the template to function. You may leave them out and/or use your own. For more information, see our [[Themes]] page.
+*c)* CSS classes from our theme, such as @ecp-component@, @ecp-summary@, etc., are not required for the template to function. You may leave them out and/or use your own. For more information, see our [[Themes]] page.
 
-d) If an HTML @<form>@ element is present in the default template, you must include it and all of the form elements (input, select, button, etc) that are inside of it in your custom template. The name attribute of all form fields must be kept as-is.
+*d)* If an HTML @<form>@ element is present in the default template, you must include it and all of the form elements (input, select, button, etc) that are inside of it in your custom template. The name attribute of all form fields must be kept as-is.
 
 For example, if the template has:
 
@@ -47,7 +47,7 @@ bc. <input type="text" name="username">
 
 You must include the input with it's name unchanged.
 
-e) Elements with a data attribute name starting with "data-ecp-" must be included in your custom template. These are required for the template to operate.
+*e)* Elements with a data attribute name starting with "data-ecp-" must be included in your custom template. These are required for the template to operate.
 
 Examples are:
 
@@ -56,7 +56,7 @@ data-ecp-key
 data-ecp-handle
 data-ecp-action
 
-Note: in most cases the type of HTML element with a "data-ecp-" attribute does not matter. For example, if the template has this div:
+Note: in many cases the type of HTML element with a "data-ecp-" attribute does not matter. For example, if the template has this div:
 
 bc. <div data-ecp-handle="products"> ... </div>
 
@@ -64,15 +64,33 @@ And you would prefer to use a @<span>@, like this:
 
 bc. <span data-ecp-handle="products"> ... </span>
 
-You can usually do so, but be sure to test your changes. 
+You can usually do so, but be sure to test your changes.
 
-If the element is a @select@ or input with @type="checkbox"@, you should not change the element type.
+You should not change the element type of any form fields (input, select, textarea, etc).
 
-If the element is an input with @type="password"@, you should not change the type.
+Aside from the requirements above, you may reorganize/change the template as you see fit.
 
-*4.* Make your changes and then test them by... 
+*Important:*
 
-*5.* Finalize your changes and deploy them to your site...
+bq. If you want to change the wording that appears in a template, we highly recommend that you use content placeholders rather than putting wording directly into a template. See our [[Content]] page for more information.
+
+*4.* To test your changes, you will need to:
+
+a) upload your template file to a location that can be accessed through the web.
+
+b) use one of the Remote Widgets [[Initialization Options]] to tell the SPA to use your custom template.
+
+Ideally, you will be able to test your changes using a development version of your site. If that is not available, you could create a "hidden" page on your site (a page that only you know the url for), instantiate the SPA there and use that to review and test your changes.
+
+Note: some CMSes do not provide a way for an admin to upload a file, then use it. In particular, we have found that Squarespace does not offer that functionality via the admin UI. If you are using Squarespace or another CMS that does not offer functioning file uploads, you will have to upload your files to somewhere else, then link to them.
+
+To learn more about integration with Squarespace, see our [[Using Squarespace]] page.
+
+Here is an example for telling the SPA to use your custom template:
+
+bq. [TODO]
+
+*5.* When you are ready to deploy your changes, 
 
 
 
