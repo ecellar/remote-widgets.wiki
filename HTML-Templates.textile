@@ -44,7 +44,7 @@ Note: all elements with a @data-ecp-handle@ attribute are required in order for 
 
 bq. Learn about creating [[Custom Templates]].
 
-*5.* This main template uses a sub template to render each product. In the template, the name of the sub-template is provided as a comment for your reference.
+*5.* The main template in our example uses a sub template to render each product. In the template, the name of the sub-template is provided in an HTML comment for your reference.
 
 For example:
 
