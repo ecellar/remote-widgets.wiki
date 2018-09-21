@@ -64,3 +64,10 @@ bq. .ecp-component { margin-top: 1rem; }
 Note: we use @rem@ for all spacing and sizing. We do not use @em@ nor @px@ unless a very specific situation required it.
 
 bq. See [[Getting Started]] for information about loading our theme.
+
+h2. Viewing our Theme
+
+We minify our CSS theme file for use by your site. You can view the minified version at the link that you use to load the theme (see [[Getting Started]] for link information).
+
+
+
