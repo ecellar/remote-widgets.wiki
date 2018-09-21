@@ -103,3 +103,16 @@ h2. Notification Widget
 "drawer_item":https://spa-cdn-test.ecellar-api.com/1/docs/notify/drawer_item.html
 "inform":https://spa-cdn-test.ecellar-api.com/1/docs/notify/inform.html
 
+h2. "CategoryDetailList":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryDetailList.html
+"CategoryDetailList__Category":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryDetailList__Category.html
+"CategoryDetailList__Category_option1":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryDetailList__Category_option1.html
+"CategoryDetailList__Category_option2":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryDetailList__Category_option2.html
+"CategoryDetailList_option1":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryDetailList_option1.html
+"CategoryDetailList_option2":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryDetailList_option2.html
+"CategoryList":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryList.html
+"CategoryList__Category":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryList__Category.html
+"CategoryWithProducts":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryWithProducts.html
+"CategoryWithProducts__Option":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryWithProducts__Option.html
+"CategoryWithProducts__Product":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryWithProducts__Product.html
+"ProductDetail":https://spa-cdn-test.ecellar-api.com/1/docs/products/ProductDetail.html
+"ProductDetail__Option":https://spa-cdn-test.ecellar-api.com/1/docs/products/ProductDetail__Option.html
