@@ -82,16 +82,43 @@ b) use one of the Remote Widgets [[Initialization Options]] to tell the SPA to u
 
 Ideally, you will be able to test your changes using a development version of your site. If that is not available, you could create a "hidden" page on your site (a page that only you know the url for), instantiate the SPA there and use that to review and test your changes.
 
-Note: some CMSes do not provide a way for an admin to upload a file, then use it. In particular, we have found that Squarespace does not offer that functionality via the admin UI. If you are using Squarespace or another CMS that does not offer functioning file uploads, you will have to upload your files to somewhere else, then link to them.
+Note: some CMSes do not provide a way for an admin to upload an HTML file, then use it as HTML. In particular, we have found that Squarespace does not offer that functionality via the admin UI. If you are using Squarespace or another CMS that does not offer functioning file uploads, you will have to upload your files to somewhere else, then link to them in your SPA initialization options.
 
-To learn more about integration with Squarespace, see our [[Using Squarespace]] page.
+bq. To learn more about integration with Squarespace, see our [[Using Squarespace]] page.
 
 Here is an example for telling the SPA to use your custom template:
 
-bq. [TODO]
+bc. <script>
+  epubOptions = {
+    APIKey: '<key provided by eCellar>',
+    initQueryString: true,
+    pathRoot: '/store/',
+    addTemplates: [
+      { 
+        "cart": {
+          "en": {
+            "MiniCart": {
+              "url": "<full url for your custom template>"
+            }
+          }
+        }
+      }		
+    ]
+  };
+</script>
 
-*5.* When you are ready to deploy your changes, 
+In the example above, the @addTemplates@ section is where the SPA is being told which template to replace with your custom template.
 
+[TODO] - explain that more here or direct the user to the init options page... ?
 
+*5.* Finalize your changes.
 
+If you have been testing your changes using a development site or a hidden page on your production site, you should:
 
+a) Make sure that your custom template is hosted at a url that you want to use for production.
+
+b) Change your production SPA initialization options so that your custom template is used.
+
+c) Verify that the changes appear and operate correctly.
+
+If your custom template doesn't work after you deploy it to production, you can remove it from your SPA initialization options and troubleshoot the issue.
