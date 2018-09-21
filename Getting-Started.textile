@@ -88,9 +88,9 @@ h2. Learn More
 
 h2. Customization
 
-[[Custom wording]]
+[[Content]]
 
-[[Custom styling]]
+[[Themes]]
 
 [[Custom Templates]]
 
