@@ -8,7 +8,7 @@ or
 
 Typically, a lot can be done with the CSS approach. Simple changes can be made to modify the look/feel for all views or to modify the styling for specific views. If this is of interest to you, learn about how our [[Themes]] work.
 
-If a pure-CSS approach does not look like the best solution for your situation, you can create custom templates.
+If a pure-CSS approach does not look like the best solution for your situation, you can create one or more custom templates.
 
 h2. To Create a Custom Template
 
