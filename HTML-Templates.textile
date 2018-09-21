@@ -42,7 +42,7 @@ The SPA code that uses this template will look for the HTML element with the "pr
 
 *5.* Our example template uses a sub-template to render each product. The name of the sub-template is provided in an HTML comment for your reference.
 
-For example:
+In the example you will see:
 
 bc. <!-- | CategoryWithProducts__Product | -->
 
