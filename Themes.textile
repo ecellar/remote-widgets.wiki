@@ -1,0 +1,36 @@
+h2. Overview
+
+The eCellar Remote Widgets system comes with a CSS theme that styles all of the HTML templates used by the SPA. The theme is designed to inherit as much of your site's styling as possible, while also providing a nice, mobile-first, style for things that are specific to the Remote Widgets.
+
+To best understand our theme, it's good to know how the HTML templates work and to get a little bit familiar with how we use our CSS classes in the templates.
+
+You can learn about templates at our [[HTML Templates]] page.
+
+You can view a list of all templates at our [[Template Directory]] page. 
+
+h2. Our CSS Theme
+
+Classes used in our theme all start with "ecp", which is short for "e-cellar-public". As long as you are not also using the same class names that we are, our html and styling should:
+
+a) allow your site's own styles to "flow down" nicely, via inheritance.
+
+b) add additional styling for our components only (not affecting anything in your site).
+
+Our CSS classes are split into two logical "categories":
+
+1. "core" styles: these are styles used throughout the templates
+
+2. "component" styles: these are component-specific styles
+
+In general, the core styles cover most of the styling across all templates. For cases where it made sense for us to create component-specific styles, we did so, but usually they are minor overrides of some core styles.
+
+Component names are used in all main HTML template wrappers, like this:
+
+
+
+
+
+
+
+
+We 
