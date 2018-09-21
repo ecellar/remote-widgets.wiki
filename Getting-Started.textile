@@ -88,8 +88,8 @@ h2. Using Remote Widgets in a CMS
 h2. Learn More
 
 [[Initialization Options]]
-[[HTML Templates]]
 [[Content]]
 [[Themes]]
+[[HTML Templates]]
 [[Custom Templates]]
 
