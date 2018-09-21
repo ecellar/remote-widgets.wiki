@@ -84,3 +84,16 @@ h2. Checkout Widget
 h2. Core Template
 
 "OEPayform":https://spa-cdn-test.ecellar-api.com/1/docs/core/OEPayform.html
+
+h2. Login Widget
+
+"AccountFound":https://spa-cdn-test.ecellar-api.com/1/docs/login/AccountFound.html
+"CreateAccount":https://spa-cdn-test.ecellar-api.com/1/docs/login/CreateAccount.html
+"ForgotPassword":https://spa-cdn-test.ecellar-api.com/1/docs/login/ForgotPassword.html
+"ForgotPasswordComplete":https://spa-cdn-test.ecellar-api.com/1/docs/login/ForgotPasswordComplete.html
+"LocateAccount":https://spa-cdn-test.ecellar-api.com/1/docs/login/LocateAccount.html
+"Logout":https://spa-cdn-test.ecellar-api.com/1/docs/login/Logout.html
+"Presence":https://spa-cdn-test.ecellar-api.com/1/docs/login/Presence.html
+"ResetPassword":https://spa-cdn-test.ecellar-api.com/1/docs/login/ResetPassword.html
+"ResetPasswordComplete":https://spa-cdn-test.ecellar-api.com/1/docs/login/ResetPasswordComplete.html
+
