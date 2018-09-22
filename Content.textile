@@ -2,9 +2,7 @@ h2. Overview
 
 The eCellar Remote Widgets system provides a separation of "markup" (HTML) and "content" (data and wording). These are combined to render what your site visitor sees.
 
-The markup comes from HTML templates.
-
-bq. Learn about [[HTML Templates]]
+The markup comes from [[HTML Templates]].
 
 The content can come from either:
 
