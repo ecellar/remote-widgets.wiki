@@ -10,7 +10,7 @@ bc. <div class="ecp-component ecp_CategoryWithProducts">
   <h2>{message:category_name}</h2>
   <div class="ecp-html-content">{message:display_html}</div>
   <div data-ecp-handle="products">
-    <!-- | CategoryWithProducts__Product | -->
+    <!-- | CategoryWithProducts__Product template | -->
   </div>
 </div>
 
@@ -42,7 +42,7 @@ The SPA code that uses this template will look for the HTML element with the "pr
 
 *5.* Our example template uses a sub-template to render each product. The name of the sub-template is provided in an HTML comment for your reference, like this:
 
-bc. <!-- | CategoryWithProducts__Product | -->
+bc. <!-- | CategoryWithProducts__Product template | -->
 
 The comment does not play any functional role; it's there to make it easier for you to figure out what sub-template will be used in that part of the main HTML template.
 
@@ -52,7 +52,7 @@ You'll probably notice that more is going on in that sub-template, compared to o
 
 *6.* Sub-templates can also use other sub-templates. For example, the sub-template above uses this sub-template to render an array of HTML @option@ elements inside a @select@ element.
 
-bc. <!-- | CategoryWithProducts_Option | -->
+bc. <!-- | CategoryWithProducts_Option template | -->
 
 bq. See the "CategoryWithProducts__Option":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryWithProducts__Option.html template
 
