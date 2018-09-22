@@ -28,7 +28,7 @@ bc. </div>
 
 bq. See our [[Themes]] page for information about styling.
 
-*3.* Items with curly braces, like this: @<h2>{message:category_name}</h2>@ are used by the SPA to insert data or words when the template is rendered.
+*3.* Items with curly braces, like this: @{message:category_name}@ are used by the SPA to insert data or words when the template is rendered.
 
 bq. See our [[Content]] page for information about content.
 
