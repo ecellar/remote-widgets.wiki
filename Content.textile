@@ -1,24 +1,32 @@
 h2. Overview
 
-The eCellar Remote Widgets system provides a separation of "markup" (HTML) and "content" (data and wording). These are then combined to render what your site visitor sees.
+The eCellar Remote Widgets system provides a separation of "markup" (HTML) and "content" (data and wording). These are combined to render what your site visitor sees.
 
-[[HTML Templates]] are used for markup.
+The markup comes from HTML templates.
 
-Content can come from database data or from language-specific content files that come with the SPA.
+bq. Learn about [[HTML Templates]]
 
-h2. An Example
+The content can come from either:
 
-Let's take a look at a relatively large template:
+*a)* The winery's database 
+
+or 
+
+*b)* Messages managed by the SPA
+
+h2. An example
+
+Let's look at a relatively large template:
 
 bq. "ProductDetail":https://spa-cdn-test.ecellar-api.com/1/docs/products/ProductDetail.html
 
-In that template, you will see items that are wrapped in curly braces, like this:
+That template has various things that are wrapped in curly braces, like this:
 
 bc. {message:product_name}
 
-Items with curly braces are placeholders for data or content. When the SPA renders a view, it replaces those with the data or content specified.
+The curly braces tell the SPA to replace those items with either data or messages at runtime.
 
-This particular placeholder will be replaced with the rendered product's @product_name@ data point, resulting in something like @2015 Cabernet Sauvignon@.
+For this example, the placeholder would be replaced by the rendered product's @product_name@, resulting in something like `@2015 Cabernet Sauvignon@`.
 
 h2. More Examples
 
