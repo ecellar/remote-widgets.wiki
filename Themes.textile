@@ -71,9 +71,9 @@ We minify our CSS theme file for use by your site. For example:
 
 bq. "ecp-theme.css":https://spa-cdn-test.ecellar-api.com/1/css/ecp-theme.css
 
-If you want to, you can run that through a "CSS beautifier" to view a more readable version of the CSS. However, the minify process also strips out all comments from our original .css files. Because of that, we have also made our original files available here:
+If you want to, you can run that through a "CSS beautifier" to view a more readable version of the CSS. However, the minify process also strips out all comments from our original .css files. Because of that, we have also made our source CSS available here:
 
-[TODO] add links to core.css and components.css
+bq. "ecp-theme.css source":https://spa-cdn-test.ecellar-api.com/1/docs/css/ecp-theme.css
 
 h2. Additional Notes
 
