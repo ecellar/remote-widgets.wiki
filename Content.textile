@@ -109,15 +109,19 @@ For example:
 
 bc. <div data-ecp-id="{message:product_id}">
 
-In this case, the product_id is known to be a number, but we use the @message@ formatter just in case we start using string-based id's.
+In that case, the product_id is known to be a number, but we use the @message@ formatter just in case we start using string-based id's.
+
+***
 
 bc. <img src="{message:header_image}">
 
-In this case we are using a placeholder for the @src@ url of a product image. The data from the db comes to the SPA as a fully formed URL, so this works just fine.
+In that case we are using a placeholder for the @src@ url of a product image. The data from the db comes to the SPA as a fully formed URL, so this works just fine.
+
+***
 
 bc. {message:ProductDetail/CartCount_template}
 
-In this case, notice that the lookup key name has @_template@ tacked on the end of it. That does not serve any functional purpose. Instead, it's a standard that we use to indicate that the value found in that key has at least one placeholder inside of it.
+In that case, notice that the lookup key name has @_template@ tacked on the end of it. That does not serve any functional purpose. Instead, it's a standard that we use to indicate that the value found in that key has at least one placeholder inside of it.
 
 In the JSON, the key has this value:
 
