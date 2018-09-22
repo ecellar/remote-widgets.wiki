@@ -174,7 +174,7 @@ bc. [
    }
 ]
 
-No Default, directs the SPA to set locale specific custom html template(s).
+No Default, directs the SPA to set locale-specific custom html template(s).
 
 ***
 
