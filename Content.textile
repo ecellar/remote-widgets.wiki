@@ -103,31 +103,37 @@ bc. {currency:cart_regular_price}
 
 h2. Additional Uses
 
-Templates sometimes have placeholders that might seem a little odd at first.
+Templates sometimes have placeholders that might seem a little odd at first. Here are some examples:
 
-For example:
+***
+
+Looks like it should use a @number@ formatter, but it doesn't:
 
 bc. <div data-ecp-id="{message:product_id}">
 
-In that case, the product_id is known to be a number, but we use the @message@ formatter just in case we start using string-based id's.
+The product_id is known to be a number, but we use the @message@ formatter just in case we start using string-based id's.
 
 ***
+
+Message is a URL:
 
 bc. <img src="{message:header_image}">
 
-In that case we are using a placeholder for the @src@ url of a product image. The data from the db comes to the SPA as a fully formed URL, so this works just fine.
+We are using a placeholder for the @src@ url in an HTML @img@ element. The data from the db comes to the SPA as a fully formed URL, so this works just fine.
 
 ***
 
+Message that's a self-contained template:
+
 bc. {message:ProductDetail/CartCount_template}
 
-In that case, notice that the lookup key name has @_template@ tacked on the end of it. That does not serve any functional purpose. Instead, it's a standard that we use to indicate that the value found in that key has at least one placeholder inside of it.
+Notice that the lookup key name has @_template@ tacked on the end of it. That does not serve any functional purpose: it's a standard that we use to indicate that the value found in the key has at least one placeholder inside of it (it could have more than one).
 
 In the JSON, the key has this value:
 
 bc. "CartCount_template": "You have {cart_quantity}"
 
-The SPA will look for the CartCount_template and will replace the @{cart_quantity}@ placeholder with the current cart's @cart_quantity@ data, resulting in something like this:
+The SPA gets the CartCount_template and then replaces the @{cart_quantity}@ placeholder with the current cart's @cart_quantity@ data, resulting in something like this:
 
 bc. You have 12
 
