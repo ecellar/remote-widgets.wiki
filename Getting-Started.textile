@@ -34,7 +34,7 @@ Add a link to our default CSS theme:
 
 bc. <link rel="stylesheet" type="text/css" href="https://spa-cdn-test.ecellar-api.com/1/css/ecp-theme.css" lazyload />
 
-Add a script tag containing [[Initialization Options]] for loading the SPA. We recommend starting with the options shown below. You can use other options after you know that things are up and running.
+Add a script tag containing [[Initialization Options]] for loading the SPA. We recommend starting with the options shown below. You can use other options after things are up and running.
 
 bc. <script>
   epubOptions = {
