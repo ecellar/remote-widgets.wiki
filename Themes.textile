@@ -44,7 +44,7 @@ Component classes are prefixed with @ecp_@, followed by the name of the template
 
 bq. "CategoryWithProducts":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryWithProducts.html
 
-Has the @ecp_CategoryWithProducts@ class in it's outermost HTML element. Because of this, we can use the @.ecp_CategoryWithProducts@ class to provide component-specific styling.
+Has the @ecp_CategoryWithProducts@ class in it's outermost HTML element. We can use the @.ecp_CategoryWithProducts@ class to provide component-specific styling.
 
 For example:
 
