@@ -79,7 +79,7 @@ and your epubOptions look like this:
 bc. initQueryString: true,
 pathRoot: '/store/'
 
-Try loading your page using the url for your page plus a query string key/value pair to tell the SPA to load the "signup" view. For example:
+Try loading your page using the page url plus a query string key/value pair to tell the SPA to load the "signup" view. For example:
 
 bc. https://<www.yoursite.com>/store/index.html?view=signup
 
