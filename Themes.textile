@@ -15,7 +15,7 @@ h2. About our Theme
 Classes used in our theme all start with "ecp", which is short for "e-cellar-public". As long as you are not also using the same class names that we are, our html and styling should:
 
 a) Allow your site's own styles to "flow down" nicely, via inheritance.
-b) Add additional styling for our components only (not affecting anything in your site).
+b) Add additional styling for our components (not affecting anything in your site).
 
 *Core and Components*
 
