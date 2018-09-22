@@ -119,7 +119,6 @@ Account --> /store/?view=account
 Note: if you use the Mini Cart, you may not want to have a separate Cart link in your main menu, because the Mini Cart can be clicked on to view cart contents.
 
 [TODO] - add list of available deep link view names
-[TODO] - add a page for pre-launch prep (including products/slugs)
 
 h2. What Next?
 
