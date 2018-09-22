@@ -8,11 +8,11 @@ bq. Learn about [[HTML Templates]]
 
 The content can come from either:
 
-*a)* The winery's database 
+a) The winery's database 
 
 or 
 
-*b)* Messages managed by the SPA
+b) Messages managed by the SPA
 
 h2. A Data Example
 
@@ -20,11 +20,11 @@ Let's look at a relatively large template:
 
 bq. "ProductDetail":https://spa-cdn-test.ecellar-api.com/1/docs/products/ProductDetail.html
 
-The template has various things that are wrapped in curly braces, like this:
+This template has various things that are wrapped in curly braces, like this:
 
 bc. {message:product_name}
 
-The curly braces tell the SPA to replace the placeholder with specific data or a specific message at runtime.
+The curly braces act as a placeholder that the SPA will replace with the specified data or message at runtime.
 
 In this example, the placeholder will be replaced by a rendered product's @product_name@ data, resulting in something like "@2015 Cabernet Sauvignon@".
 
@@ -131,5 +131,7 @@ The SPA will look for the CartCount_template and will replace the @{cart_quantit
 
 bc. You have 12
 
+h2. Custom Messages
 
+... coming soon..
 
