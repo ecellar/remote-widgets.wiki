@@ -14,43 +14,118 @@ or
 
 *b)* Messages managed by the SPA
 
-h2. An example
+h2. A Data Example
 
 Let's look at a relatively large template:
 
 bq. "ProductDetail":https://spa-cdn-test.ecellar-api.com/1/docs/products/ProductDetail.html
 
-That template has various things that are wrapped in curly braces, like this:
+The template has various things that are wrapped in curly braces, like this:
 
 bc. {message:product_name}
 
-The curly braces tell the SPA to replace those items with either data or messages at runtime.
+The curly braces tell the SPA to replace the placeholder with specific data or a specific message at runtime.
 
-For this example, the placeholder would be replaced by the rendered product's @product_name@, resulting in something like `@2015 Cabernet Sauvignon@`.
+In this example, the placeholder will be replaced by a rendered product's @product_name@ data, resulting in something like "@2015 Cabernet Sauvignon@".
 
-h2. More Examples
+h2. A Message Example
 
 This is another placeholder in the ProductDetail template:
 
 bc. {message:ProductDetail/AddToCartButton}
 
-This one is different than the first example. It will not use product data, it will use content from one of our content files.
+This one specifies that the system's @ProductDetail/AddToCartButton@ message should be used to replace the placeholder. At runtime that might result in something like "Add To Cart".
 
-Content files are organized by "Widget", then template name. The SPA automatically knows which widget is being used, so it can the look for the content using the keys provided in the placeholder:
+h2. Location of Messages
 
-bq. ProductDetail/AddToCartButton
+Messages are stored as JSON-formatted data loaded as needed by the SPA. The SPA supports internationalization and messages can be provided in any language. We provide the English ("en") version.
 
+Each HTML template used by the SPA is grouped under a specific widget (Products, Cart, Checkout, Account, etc). Corresponding messages are grouped in the same way.
 
+This is part of the "en" JSON content used by the Products widget. It shows the messages for the ProductDetail template:
 
+bc. {
+  "root": {
+    "epub": {
+      "products": {
+        "ProductDetail": {
+          "AddToCartButton": "Add To Cart",
+          "AddMoreToCartButton": "Add More To Cart",
+          "CartCount_template": "You have {cart_quantity}",
+          "TechnicalNotesTitle": "Winemaker Notes",
+          "ReviewNotesTitle": "Reviews",
+          "ViewPDFLink": "View PDF Factsheet",
+          "SecondaryNotesTitle": "Additional notes",
+          "Status": {
+            "BackOrdered": "This item is back-ordered",
+            "Call": "Currently unavailable: please call",
+            "Discontinued": "This item has been discontinued",
+            "PreOrdered": "This item is pre-ordered",
+            "RestrictedAllocated": "This item is allocated",
+            "RestrictedWineClub": "This item is for club members",
+            "SoldOut": "This item is sold out",
+            "Unknown": "This item is unavailable"
+          }
+        }
+      }
+    }
+  }
+}
+
+If you refer back to our earlier example:
+
+bc. {message:ProductDetail/AddToCartButton}
+
+You will see the corresponding message in the JSON, here:
+
+bc. "AddToCartButton": "Add To Cart"
+
+The SPA locates that message by:
+
+a) looking for the JSON for the Products (as lowercase "products") widget
+b) looking for a key named "ProductDetail"
+c) looking for a key under that named "AddToCartButton"
+
+I then takes the message found there and replaces the template's placeholder with it. The template is then rendered, displaying "Add To Cart".
+
+h2. Formatters
+
+You may have noticed that the examples above all have @message:@ at the beginning of the placeholder. That is a formatting instruction. It means "treat the content as a string-based message".
+
+There are other formatters available:
+
+- @currency@ TODO: describe me
+- TODO: list the rest of them... 
+
+Examples:
+
+bc. {currency:cart_regular_price}
+
+h2. Additional Uses
+
+Templates sometimes have placeholders that might seem a little odd at first.
+
+For example:
 
 bc. <div data-ecp-id="{message:product_id}">
 
+In this case, the product_id is known to be a number, but we use the @message@ formatter just in case we start using string-based id's.
+
 bc. <img src="{message:header_image}">
 
-bc. <h2>{message:product_name}</h2>
-
-bc. <span class="ecp-price-regular">{currency:cart_regular_price}</span>
-
-bc. <button data-ecp-action="add-to-cart" data-ecp-handle="add_to_cart">{message:ProductDetail/AddToCartButton}</button>
+In this case we are using a placeholder for the @src@ url of a product image. The data from the db comes to the SPA as a fully formed URL, so this works just fine.
 
 bc. {message:ProductDetail/CartCount_template}
+
+In this case, notice that the lookup key name has @_template@ tacked on the end of it. That does not serve any functional purpose. Instead, it's a standard that we use to indicate that the value found in that key has at least one placeholder inside of it.
+
+In the JSON, the key has this value:
+
+bc. "CartCount_template": "You have {cart_quantity}"
+
+The SPA will look for the CartCount_template and will replace the @{cart_quantity}@ placeholder with the current cart's @cart_quantity@ data, resulting in something like this:
+
+bc. You have 12
+
+
+
