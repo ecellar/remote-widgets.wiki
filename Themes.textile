@@ -77,17 +77,19 @@ bq. "ecp-theme.css source":https://spa-cdn-test.ecellar-api.com/1/docs/css/ecp-t
 
 h2. Additional Notes
 
-1. Our theme includes one image that is used by our "UI blocker". It's an animated gif, referenced in our core CSS:
+Our theme includes one image that is used by our "UI blocker". It's an animated gif, referenced in our core CSS:
 
 bc. .ecp-ui-block {
     background: url('../img/block_spinner_32.gif') 50% 50% no-repeat rgba(0,0,0,0.45);
   }
 
-"View the file":https://spa-cdn-test.ecellar-api.com/1/img/block_spinner_32.gif
+bq. "View the file":https://spa-cdn-test.ecellar-api.com/1/img/block_spinner_32.gif
 
 The theme does not have any other image files.
 
-2. There are no icons in the theme. If you would like to add icons to any of the templates, you can do so by customizing the templates and/or CSS and using your own images, Font Awesome, etc.
+***
+
+There are no icons in our theme. If you would like to add icons to any of the templates, you can do so by customizing the templates and/or CSS and using your own images, Font Awesome, etc.
 
 A common first customization is to create a custom MiniCart template that includes a "cart" image or icon.
 
