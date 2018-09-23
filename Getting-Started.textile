@@ -155,7 +155,7 @@ You would be able to do this:
 
 bc. /store/products/current-releases/
 
-bq. To learn more, visit our [[Rewrites]] page.
+bq. To learn more, visit our [[URL Rewrites]] page.
 
 h2. Next Steps
 
