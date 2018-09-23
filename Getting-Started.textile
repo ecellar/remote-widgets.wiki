@@ -159,9 +159,11 @@ bq. To learn more, visit our [[URL Rewrites]] page.
 
 h2. Next Steps
 
-To complete your initial Remote Widgets setup, learn about our [[Pre-launch]] requirements.
+Your Remote Widgets setup requires some work in our eCellar ACP (Admin Control Panel).
 
-h2. You May Also Be Interested In...
+To find out more, visit our [[Pre-launch]] page.
+
+h2. You May Also Be Interested In
 
 [[Initialization Options]]
 [[Custom Templates]]
