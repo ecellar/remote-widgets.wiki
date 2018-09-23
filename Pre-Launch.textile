@@ -1,1 +1,24 @@
-Pre-launch info coming soon...
+h2. Overview
+
+h2. Products and Categories
+
+- images
+- slugs
+- product availability
+- assets
+
+h2. Site URLs
+
+- Allocation URL
+- Campaign Unsubscribe URL
+- Campaign Web View URL
+- OE Handler URL
+- Password Reset URL
+- Storefront URL
+
+h2. Open Edge
+
+- the OE Handler File
+
+
+
