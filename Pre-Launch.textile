@@ -50,7 +50,7 @@ bq. https://<www.yoursite.com/store/categories/red-wines/
 
 (the SPA expects what comes after /categories/ to be a category slug)
 
-Slugs can be edited as you see fit in the eCellar ACP. Typically a slug is the product or category's name, but it doesn't have to be.
+Typically a slug is the product or category's name, but it doesn't have to be. You can edit slugs in the ACP, but please note that if you change a slug the related product or category can no longer be loaded using the previous slug.
 
 - images
 - assets
