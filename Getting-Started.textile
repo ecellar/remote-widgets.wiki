@@ -151,7 +151,7 @@ For example, rather than this:
 
 bc. /store/?view=products&slug=current-releases
 
-With rewrite rules, you can do this:
+You would be able to do this:
 
 bc. /store/products/current-releases/
 
