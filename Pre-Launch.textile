@@ -44,7 +44,7 @@ Every product and category must have a "slug". A slug is a unique name used by t
 
 bq. https://<www.yoursite.com/store/?view=categories&slug=red-wines
 
-or, if your site is setup to use URL Rewrites:
+or, if your site is setup to use [[URL Rewrites]]:
 
 bq. https://<www.yoursite.com/store/categories/red-wines/
 
