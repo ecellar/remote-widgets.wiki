@@ -159,9 +159,11 @@ bq. To learn more, visit our [[URL Rewrites]] page.
 
 h2. Next Steps
 
-Your Remote Widgets setup requires some work in our eCellar ACP (Admin Control Panel).
+Every Remote Widgets installation requires some coordination between the site administrator, the winery and an eCellar support rep.
 
-To find out more, visit our [[Pre-launch]] page.
+Some of this work may have already be completed for you.
+
+See our [[Pre-launch]] page to learn more.
 
 h2. You May Also Be Interested In
 
