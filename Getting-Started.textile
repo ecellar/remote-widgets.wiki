@@ -163,7 +163,7 @@ Every Remote Widgets installation requires coordination between the web site adm
 
 Some of this work may have already be completed for you.
 
-See our [[Pre-launch]] page to learn more.
+See our [[Pre Launch]] page to learn more.
 
 h2. You May Also Be Interested In
 
