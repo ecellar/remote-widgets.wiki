@@ -1,6 +1,38 @@
 h2. Overview
 
-h2. Products and Categories
+An eCellar Remote Widgets launch requires you to:
+
+1) Obtain access rights from eCellar.
+2) Setup Remote Widgets in your web site.
+3) Prepare winery data in the eCellar ACP (Admin Control Panel).
+
+To obtain access rights, contact us at 866-575-4500.
+
+To setup Remote Widgets in your site, see our [[Getting Started]] page.
+
+h2. Preparing Product Data
+
+The Remote Widgets SPA (Single Page Application) supplies functionality for displaying products in your site. You will need to make some decisions about how products are displayed.
+
+In the eCellar ACP, clients manage all product-related data. Products are grouped by categories, which may be arranged hierarchically. For example:
+
+* Wine
+** Current Releases
+*** Red Wines
+**** Cabernet Sauvignon
+**** Merlot
+**** Pinot Noir
+**** Zinfandel
+*** White Wines
+**** Chardonnay
+**** Sauvignon Blanc
+* Merchandise
+
+A product may be assigned to one or more @bottom-level@ categories. For example, a @2017 Chardonnay@ may be assigned to the @Wine > Current Releases@ category and to the @Wine > White Wines > Chardonnay* category.
+
+A @bottom-level@ category is one that has no categories below it. In the example above, the @Red Wines@ category is not a bottom-level category, because it has categories below it (@Cabernet Sauvignon, Merlot, etc).
+
+
 
 - images
 - slugs
