@@ -40,7 +40,7 @@ bq. If a product is not appearing where you expect it to be in your site, check 
 
 h3. Slugs
 
-Every product and category must have a "slug". A slug is a unique name used in SPA URLs to fetch a product or category. For example:
+Every product and category must have a "slug". A slug is a unique name used by the SPA in URLs that fetch a product or category. For example:
 
 bq. https://<www.yoursite.com/store/?view=categories&slug=red-wines
 
