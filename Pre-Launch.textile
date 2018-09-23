@@ -36,7 +36,7 @@ A @bottom-level@ category is one that has no categories below it. In the example
 
 For the product-related features of the SPA to work correctly, product category assignments must adhere to this rule. 
 
-bq. If a product is not showing up where you expect it to, check it's category assignments.
+bq. If a product is not appearing where you expect it to be in your site, check it's category assignments.
 
 h3. Slugs
 
