@@ -44,7 +44,7 @@ bc. <script>
   }
 </script>
 
-For @pathRoot@, if your page is at /store/index.html, use '/store/'. If your page works at '/store/' without a filename after it, you would also use '/store/'.
+For @pathRoot@, if your page is at /store/index.html, use '/store/index.html'. If your page works at '/store/' without a filename after it, you can use '/store/'.
 
 *3.* In the body of your page:
 
@@ -79,7 +79,7 @@ and your epubOptions look like this:
 bc. initQueryString: true,
 pathRoot: '/store/'
 
-Try loading your page using the page url plus a query string key/value pair to tell the SPA to load the "signup" view. For example:
+Try loading your page using the page url plus a query string parameter to tell the SPA to load the "signup" view. For example:
 
 bc. https://<www.yoursite.com>/store/index.html?view=signup
 
@@ -103,7 +103,7 @@ If you are using Squarespace or WordPress and are not sure how to do all of this
 
 h2. Use Deep Linking
 
-As shown above, you can create one instance of the SPA and then use query string key/values to load specific views on-demand. You will probably want to use SPA deep links somewhere in your site's navigation menus, footer, etc.
+As shown above, you can create one instance of the SPA and then use query string parameters to load specific views on-demand. You will probably want to use SPA deep links somewhere in your site's navigation menus, footer, etc.
 
 Doing so is straight-forward, nothing fancy. All you need to do is create menu items or links using the deep links for different SPA views.
 
@@ -118,7 +118,28 @@ Account --> /store/?view=account
 
 Note: if you use the Mini Cart, you may not want to have a separate Cart link in your main menu, because the Mini Cart can be clicked on to view cart contents.
 
-[TODO] - add list of available deep link view names
+These values can be used with the @view@ parameter:
+
+|account|Loads the Account home page. Displays Sign In view if user is not signed in.|
+|cart|Load the cart editor|
+|categories|Loads a product category list. Must be used in conjunction with a product category slug parameter. For example: ?view=categories&slug=current-releases|
+|checkout|Loads the first step of the checkout process. Displays Sign In view if user is not signed in.|
+|joinclub||
+|joinlist||
+|signin||
+|signout||
+|orderdetail||
+|product||
+|products||
+|passwordreset||
+|signup||
+|unsubscribe||
+|webview||
+
+
+
+
+
 
 h2. What Next?
 
