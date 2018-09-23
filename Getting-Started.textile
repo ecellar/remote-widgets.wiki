@@ -133,6 +133,8 @@ These values can be used with the @view@ parameter:
 |products|Displays a list of products in a category. A category @slug@ parameter must also be used in the query string. For example: ?view=products&slug=current-releases|
 |signup|Displays a form for creating a new customer account.|
 
+h2. View Aliases
+
 You may use the SPA's @viewAliases@ initialization option to create aliases for any of these values.
 
 For example, to use @home@ instead of @account@:
@@ -141,9 +143,23 @@ bc. viewAliases: { "account": {alias: 'home'} }
 
 bq. See the [[Initialization Options]] page for more information.
 
-h2. What Next?
+h2. URL Rewrites
 
-Remote Widgets requires some specific setup on the winery side of things. Learn about the [[Pre-Launch]] requirements.
+Some web hosting systems provide a way to create "rewrite rules" for URLs. If your host allows rewrite rules, you may use them instead of query string parameters to create deep links into the SPA.
+
+For example, rather than this:
+
+bc. /store/?view=products&slug=current-releases
+
+With rewrite rules, you can do this:
+
+bc. /store/products/current-releases/
+
+bq. To learn more, visit our [[Rewrites]] page.
+
+h2. Next Steps
+
+To complete your initial Remote Widgets setup, learn about our [[Pre-launch]] requirements.
 
 h2. You May Also Be Interested In...
 
