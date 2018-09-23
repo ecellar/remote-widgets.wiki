@@ -159,7 +159,7 @@ bq. To learn more, visit our [[URL Rewrites]] page.
 
 h2. Next Steps
 
-Every Remote Widgets installation requires some coordination between the site administrator, the winery and an eCellar support rep.
+Every Remote Widgets installation requires coordination between the web site administrator, the winery and an eCellar support rep.
 
 Some of this work may have already be completed for you.
 
