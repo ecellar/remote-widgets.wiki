@@ -120,37 +120,30 @@ Note: if you use the Mini Cart, you may not want to have a separate Cart link in
 
 These values can be used with the @view@ parameter:
 
+|_. Value|_.Description|
 |account|Displays the customer Account dashboard. Displays the @signin@ view if the current user is not signed in.|
-|cart|Displays the cart editor|
-|categories|Displays a product category list. A category @slug@ parameter must also be used in the query string. For example: ?view=categories&slug=red-wines|
+|cart|Displays the cart editor.|
+|categories|Displays a product category list. A category @slug@ parameter must also be used in the query string. For example: @?view=categories&slug=red-wines@|
 |checkout|Displays the first step of the checkout process. Displays the @signin@ view if the current user is not signed in.|
 |joinclub|Displays the first step for joining a club.|
 |joinlist|Displays a form for joining the mailing list.|
 |signin|Displays a form for signing into a customer account.|
 |signout|Displays a form to confirm signing out of a customer account.|
-|product|Displays data for a single product. A product @slug@ parameter must also be used in the query string. For example: ?view=product&slug=2015-cabernet|
+|product|Displays data for a single product. A product @slug@ parameter must also be used in the query string. For example: @?view=product&slug=2015-cabernet@|
 |products|Displays a list of products in a category. A category @slug@ parameter must also be used in the query string. For example: ?view=products&slug=current-releases|
 |signup|Displays a form for creating a new customer account.|
 
-You may create your own aliases for any of these values when you initialize the SPA.
+You may use the SPA's @viewAliases@ initialization option to create aliases for any of these values.
 
-For example:
+For example, to use @home@ instead of @account@:
 
+bc. viewAliases: { "account": {alias: 'home'} }
 
-
-
-
-
+bq. See the [[Initialization Options]] page for more information.
 
 h2. What Next?
 
-Completing your Remote Widgets setup requires some coordinated effort between:
-
-- The person managing the web site.
-- An eCellar customer services representative.
-- A contact person at the winery.
-
-Visit our [[Pre-Launch]] page to learn more.
+Remote Widgets requires some specific setup on the winery side of things. Learn about the [[Pre-Launch]] requirements.
 
 h2. You May Also Be Interested In...
 
