@@ -52,8 +52,13 @@ bq. https://<www.yoursite.com/store/categories/red-wines/
 
 Typically a slug is the product or category's name, but it doesn't have to be. You can edit slugs in the ACP, but please note that if you change a slug the related product or category can no longer be loaded using the previous slug.
 
+h3. Images
+
 - images
 - assets
+
+h3. Availability
+
 - product availability
 
 h2. Site URLs
