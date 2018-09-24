@@ -40,9 +40,9 @@ A product may be assigned to one or more @bottom-level@ categories. A @bottom-le
 
 For example, a @2017 Chardonnay@ may be assigned to the @Wine > Current Releases@ category and to the @Wine > White Wines > Chardonnay@ category.
 
-In the example above the @Red Wines@ category is not a bottom-level category, because it has categories below it (Cabernet Sauvignon, Merlot, etc). Products assigned to that category will not appear in your site. They must be assigned to a category below it.
+In the example above the @Red Wines@ category is not a bottom-level category, because it has categories below it (Cabernet Sauvignon, Merlot, etc). Products assigned to that category would not appear in your site. They would have to be assigned to a bottom-level category.
 
-bq. If a product is not appearing where you expect it to be in your site, check it's category assignments.
+bq. TIP: If a product is not appearing where you expect it to be in your site, check it's category assignments.
 
 h3. Slugs
 
@@ -68,12 +68,12 @@ The ACP allows 5 different images per product. When images are uploaded, the fil
 
 The product image types are:
 
-|_.Name in ACP|_.Convention|_.Data Point|
-|Header Image|prod_header_[id].[ext]|header_image|
-|Image 1|prod_image1_[id].[ext]|image_1|
-|Image 2|prod_image2_[id].[ext]|image_2|
-|Image 3|prod_image3_[id].[ext]|image_3|
-|Thumbnail|prod_thumbnail_[id].[ext]|thumbnail|
+|_.Name in ACP|_.Naming Convention|_.Data Point|
+|Header Image|prod_header_[product_id].[ext]|header_image|
+|Image 1|prod_image1_[product_id].[ext]|image_1|
+|Image 2|prod_image2_[product_id].[ext]|image_2|
+|Image 3|prod_image3_[product_id].[ext]|image_3|
+|Thumbnail|prod_thumbnail_[product_id].[ext]|thumbnail|
 
 For Remote Widget integrations, typically:
 
@@ -92,12 +92,12 @@ The ACP allows 3 different images per category. Like product images, category im
 
 The category image types are:
 
-|_.Name in ACP|_.Convention|_.Data Point|
-|Header Image|prodcat_img2_[id].[ext]|header_image|
-|Image|prodcat_img1_[id].[ext]|image|
-|Thumbnail|prodcatthumb_[id].[ext]|thumbnail_image|
+|_.Name in ACP|_.Naming Convention|_.Data Point|
+|Header Image|prodcat_img2_[category_id].[ext]|header_image|
+|Image|prodcat_img1_[category_id].[ext]|image|
+|Thumbnail|prodcatthumb_[category_id].[ext]|thumbnail_image|
 
-Typically only the @header_image@ is used in a template.
+Typically only the @header_image@ is used in a template, but you may use any of them in custom templates.
 
 h3. Display Order
 
@@ -149,7 +149,7 @@ If it is not available they will see a message instead of being able to add it t
 
 The ACP also allows a product to be marked for no display at all, by customer type.
 
-bq. If a product is not appearing when you expect it to, check the product's availabilities.
+bq. TIP: If a product is not appearing when you expect it to, check the product's availabilities.
 
 h2. Site URLs
 
@@ -157,7 +157,7 @@ The eCellar system must know where certain SPA components are installed on your 
 
 We will need a full URL to the entry point for your storefront. Typically it will be the same as a menu item that you have created to go to the store part of your site.
 
-If you are using more than one instance of the SPA or are using the @viewAliases@ initialization option, we will also need to know the SPA @pathRoot@ and @viewAliases for each of following:
+If you are using more than one instance of the SPA or are using the @viewAliases@ initialization option, we will also need to know the SPA @pathRoot@ and @viewAliases@ alias for each of following:
 
 |_.Item|_.View Name|
 |Campaign Unsubscribe Form|unsubscribe|
