@@ -48,13 +48,15 @@ If your site is setup to use [[URL Rewrites]], the URL would look like this:
 
 bq. https://<www.yoursite.com/store/categories/red-wines/
 
-When using URL Rewrites, the SPA sees that path as:
+When using URL Rewrites, the SPA sees the parts of that path as:
 
-@/store/@: the location of your SPA
-@categories/@: the view name
-@red-wines/@: the slug name
+|/store/|The location of your SPA, as specified in your SPA's @pathRoot@ initialization option.|
+|categories/|The view name.|
+|red-wines/|The slug value.|
 
-bq. Note: if you change a slug that has already been in use by your site, the product or category will no longer be able to be loaded using the previous slug.
+bq. For information about @pathRoot@, see our [[Initializing Options\\ page.
+
+*Important:* if you change a slug that has already been in use by your site, the product or category will no longer be able to be loaded using the previous slug.
 
 h3. Images
 
