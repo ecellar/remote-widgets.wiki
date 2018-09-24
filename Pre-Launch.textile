@@ -134,9 +134,8 @@ For example:
 
 The customer type for your site visitor is determined by one of two things:
 
-1) If the visitor is not signed in, their customer type is the one specified in the ACP as the site's "New Customer Type". Often that is "General Consumer".
-
-2) If the visitor is signed in, their customer type is the one assigned to their account.
+# If the visitor is not signed in, their customer type is the one specified in the ACP as the site's "New Customer Type". Often that is "General Consumer".
+# If the visitor is signed in, their customer type is the one assigned to their customer account.
 
 If a product is @Available@ for the visitor's customer type they will be able to add it to their cart.
 
@@ -150,12 +149,19 @@ bq. If a product is not appearing when you expect it to, check the product's ava
 
 h2. Site URLs
 
-- Allocation URL
-- Campaign Unsubscribe URL
-- Campaign Web View URL
-- OE Handler URL
-- Password Reset URL
-- Storefront URL
+The eCellar system must know where certain SPA components are installed on your web site. You will need to supply this information to an eCellar support rep.
+
+If you have one instance of the SPA and have not used the @viewAliases@ initialization option, we will need a full URL to one working SPA page.
+
+If you are using more than one instance of the SPA or are using @viewAliases@, you will need let us know the location of your site and the SPA @pathRoot@ and view alias (if any) for the following:
+
+|_.Item|_.View Name|
+|Campaign Unsubscribe Form|unsubscribe|
+|Campaign Email Web View|webview|
+|Password Reset Form|passwordreset|
+|Storefront|
+
+bq. To learn about @pathRoot@ and @viewAliases@, visit our [[Getting Started]] page.
 
 h2. Open Edge
 
@@ -163,3 +169,4 @@ h2. Open Edge
 
 
 
+OE Handler URL
