@@ -12,7 +12,7 @@ To setup Remote Widgets in your site, see our [[Getting Started]] page.
 
 h2. Preparing Product Data
 
-The Remote Widgets SPA (Single Page Application) supplies functionality for displaying products in your site. You will need to make some decisions about how products are displayed.
+The Remote Widgets SPA (Single Page Application) provides functionality for displaying products in your site. You will need to make some decisions about how products are displayed.
 
 h3. Category Assignments
 
@@ -38,19 +38,25 @@ bq. If a product is not appearing where you expect it to be in your site, check 
 
 h3. Slugs
 
-A slug is a unique name for a product or category. The SPA uses slugs to fetch data from the database for display on your site. Typically, a slug is the same as a product or category's name, but it does not have to be. Slugs are visible in SPA URLs.
+In the ACP, every product and category must be given a "slug" for use by the SPA. A slug is a unique name. It's usually the name of the product or category, but it does not have to be. Slugs appear in SPA URLs and are used by the SPA to fetch data from the winery database.
 
-For example:
+For example, this URL uses the @red-wines@ category slug:
 
 bq. https://<www.yoursite.com/store/?view=categories&slug=red-wines
 
-or, if your site is setup to use [[URL Rewrites]]:
+If your site is setup to use [[URL Rewrites]], the URL would look like this:
 
 bq. https://<www.yoursite.com/store/categories/red-wines/
 
-(the SPA expects what comes after /categories/ to be a category slug)
+When using URL Rewrites, the SPA sees that path as:
 
-You can edit slugs in the ACP, but please note that if you change a slug the related product or category can no longer be loaded using the previous slug.
+@/store/@: the location of your SPA
+@categories/@: the SPA view to load
+@red-wines/@: the "data" to pass to the view
+
+In this case, the "data" is the slug.
+
+Note: if you change a slug that has already been in use at your site, the product or category will no longer be able to be loaded using the previous slug.
 
 h3. Images
 
