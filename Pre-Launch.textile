@@ -166,7 +166,7 @@ h2. Getting Help
 
 Please visit our online forum for tips and discussions:
 
-https://ecellarrwapi.forumbee.com/
+"eCellar Remote Widgets Forum":https://ecellarrwapi.forumbee.com/
 
 
 
