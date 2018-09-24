@@ -50,7 +50,7 @@ bq. https://<www.yoursite.com/store/categories/red-wine/
 
 The SPA will parse the view name and slug out of the path.
 
-For a product, the slug is usually the product name, which is already unique. For a category, the slug is sometimes the category name, but because category names do not have to be unique, care must be taken to ensure that the slug is unique among categories.
+For a product, the slug is usually the product name, which is already unique. For a category, the slug is sometimes the category name, but because category names do not have to be unique, care must be taken to ensure that each slug is unique among categories.
 
 *Important:* if you change a slug after it has already been used by your site, the product or category will no longer load using the previous slug.
 
