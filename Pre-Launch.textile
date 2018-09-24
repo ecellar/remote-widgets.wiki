@@ -51,7 +51,7 @@ bq. https://<www.yoursite.com/store/categories/red-wines/
 When using URL Rewrites, the SPA sees that path as:
 
 @/store/@: the location of your SPA
-@categories/@: the name of the view
+@categories/@: the view name
 @red-wines/@: the slug
 
 Note: if you change a slug that has already been in use at your site, the product or category will no longer be able to be loaded using the previous slug.
