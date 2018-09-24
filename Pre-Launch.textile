@@ -111,7 +111,15 @@ And categories:
 |2|Red Wines|
 |3|White Wines|
 
-You will want to be sure that you have all of your display order numbers set in the ACP.
+You will want to be sure that you have all of your display order numbers set in the ACP. If more than one item has the same display order, a secondary alphabetic sort by name is applied.
+
+For example:
+
+|_.Display Order|_.Product Name|
+|1|Current Releases|
+|2|Cabernet Sauvignon|
+|2|Chardonnay|
+|3|Zinfandel|
 
 h3. Availability
 
