@@ -16,7 +16,7 @@ The Remote Widgets SPA (Single Page Application) supplies functionality for disp
 
 h3. Category Assignments
 
-In the eCellar ACP, clients manage all product-related data. Products are grouped by categories, which may be arranged hierarchically. For example:
+In the eCellar ACP, clients manage all product-related data. Products are grouped by categories, which are arranged hierarchically. For example:
 
 * Wine
 ** Current Releases
@@ -32,15 +32,15 @@ In the eCellar ACP, clients manage all product-related data. Products are groupe
 
 A product may be assigned to one or more @bottom-level@ categories. For example, a @2017 Chardonnay@ may be assigned to the @Wine > Current Releases@ category and to the @Wine > White Wines > Chardonnay@ category.
 
-A @bottom-level@ category is one that has no categories below it. In the example above the @Red Wines@ category is not a bottom-level category, because it has categories below it (@Cabernet Sauvignon, Merlot, etc).
-
-For the product-related features of the SPA to work correctly, product category assignments must adhere to this rule. 
+A @bottom-level@ category is one that has no categories below it. In the example above the @Red Wines@ category is not a bottom-level category, because it has categories below it (@Cabernet Sauvignon, Merlot, etc). Products should not be assigned to that category.
 
 bq. If a product is not appearing where you expect it to be in your site, check it's category assignments.
 
 h3. Slugs
 
-Every product and category must have a "slug". A slug is a unique name used by the SPA in URLs that fetch a product or category. For example:
+A slug is a unique name for a product or category. The SPA uses slugs to fetch data from the database for display on your site. Typically, a slug is the same as a product or category's name, but it does not have to be. Slugs are visible in SPA URLs.
+
+For example:
 
 bq. https://<www.yoursite.com/store/?view=categories&slug=red-wines
 
@@ -50,7 +50,7 @@ bq. https://<www.yoursite.com/store/categories/red-wines/
 
 (the SPA expects what comes after /categories/ to be a category slug)
 
-Typically a slug is the product or category's name, but it doesn't have to be. You can edit slugs in the ACP, but please note that if you change a slug the related product or category can no longer be loaded using the previous slug.
+You can edit slugs in the ACP, but please note that if you change a slug the related product or category can no longer be loaded using the previous slug.
 
 h3. Images
 
