@@ -54,7 +54,7 @@ When using URL Rewrites, the SPA sees that path as:
 @categories/@: the view name
 @red-wines/@: the slug name
 
-bq. Note: if you change a slug that has already been in use at your site, the product or category will no longer be able to be loaded using the previous slug.
+bq. Note: if you change a slug that has already been in use by your site, the product or category will no longer load using the previous slug.
 
 h3. Images
 
