@@ -2,10 +2,21 @@ h2. Overview
 
 "Squarespace":https://www.squarespace.com/ is a proprietary system for creating and hosting web sites. Sites are managed via a user interface supplied by Squarespace. 
 
-If your site is a Squarespace site, we recommend that you read our [[Getting Started]] page and then return here for tips for integrating the Remote Widgets SPA in your site.
+If your site is a Squarespace site, we recommend that you read our [[Getting Started]] page and then return here for tips about integrating the SPA into your site.
 
-h2. Creating a SPA Page
+Note: Adding Remote Widgets to your site requires using some javascript in Squarespace "code blocks". Code blocks are a premium feature, available in business plans.
 
-Your site must have at least one page that loads the SPA. If you have not created one yet, here's one way:
+h2. Your SPA Page
 
-TODO: continued...
+If you have created a page for the SPA yet, here's how:
+
+# Go to the Pages section of the admin area
+# In the NOT LINKED area of the left nav, click the + icon
+# In the CREATE NEW PAGE popup that opens, click Page. You should then see controls for editing your new page.
+# Enter a page title, for example "SPA"
+# Select a layout for your page. The Remote Widgets will be going in the "main" area of whatever layout you use.
+# Click the START EDITING button.
+
+You will now add some things to your page:
+
+# to be continued....
