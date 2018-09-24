@@ -151,24 +151,17 @@ h2. Site URLs
 
 The eCellar system must know where certain SPA components are installed on your web site. 
 
-*This information must be given to an eCellar support rep:*
+1) We will need a full URL to the entry point for your storefront. Typically that will be the same as a menu item that you have created to go to the store part of your site.
 
-If you have one instance of the SPA and have not used the @viewAliases@ initialization option, we will need a full URL to one working SPA page.
-
-If you are using more than one instance of the SPA or are using @viewAliases@, you will need let us know the URL for your site and the SPA @pathRoot@ and view alias (if any) for each of following:
+2) If you are using more than one instance of the SPA or are using the @viewAliases@ initialization option, we will also need to know the SPA @pathRoot@ and @viewAliases for each of following:
 
 |_.Item|_.View Name|
 |Campaign Unsubscribe Form|unsubscribe|
 |Campaign Email Web View|webview|
 |Password Reset Form|passwordreset|
-|Storefront|
 
-bq. To learn about @pathRoot@ and @viewAliases@, visit our [[Getting Started]] page.
+bq. Visit our [[Getting Started]] page to learn about @pathRoot@ and @viewAliases@.
 
-h2. Open Edge
+h2. Open Edge Integration
 
-- the OE Handler File
-
-
-
-OE Handler URL
+TODO: coming soon....
