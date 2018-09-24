@@ -57,6 +57,10 @@ h3. Images
 - images
 - assets
 
+h3. Display Sequence
+
+- info...
+
 h3. Availability
 
 - product availability
