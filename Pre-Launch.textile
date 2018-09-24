@@ -56,7 +56,7 @@ For a product, the slug is usually the product name, which is already unique. Fo
 
 h3. Product Images
 
-The ACP allows uploading of 5 different images for a product. When uploading an image, the filename is changed to adhere to a naming convention. The full URL for each image is available as a data point for use in [[HTML Templates]] that display product information.
+The ACP allows uploading of 5 different images for a product. When uploading an image, the filename is changed to adhere to a naming convention. The full URL for each image is available as a data point for use in [[HTML Templates]] that display product data.
 
 The image types are:
 
@@ -69,20 +69,49 @@ The image types are:
 
 Typically:
 
-- The header image is a large image displayed by a "product detail" template.
+- Header Image is a large image displayed by a "product detail" template.
 - Image 1 is a smaller image displayed by a "product list" template.
 - Thumbnail is a small image displayed in the shopping cart template.
 
-Any template that displays product data has all 5 data points available to it. You may customize any template to suit your needs.
+Every template that displays product data has all 5 data points available to it. You may customize any template to suit your needs.
 
 You may be interested in:
 
 [[HTML Templates]]
 [[Custom Templates]]
 
-h3. Display Sequence
+h3. Category Images
 
-- info...
+The ACP allows uploading of 3 different images for a category. Like product images, category image files are also renamed when uploaded and are made available as a data point for use in [[HTML Templates]] that display category data.
+
+The image types are:
+
+|_.Name in ACP|_.Convention|_.Data Point|
+|Header Image|prodcat_img2_[id].[ext]|header_image|
+|Image|prodcat_img1_[id].[ext]|image|
+|Thumbnail|prodcatthumb_[id].[ext]|thumbnail_image|
+
+Typically only the @header_image@ is used in a template, but all 3 data points are available for use in any template that displays category data. You may customize any template to suit your needs.
+
+h3. Display Order
+
+When products and categories are displayed as lists they are sorted by the display order number given to them in the ACP, lowest to highest.
+
+For example, products:
+
+|_.Display Order|_.Product Name|
+|1|2017 Reserve Chardonnay|
+|2|2015 Napa Cabernet Sauvignon|
+|3|2016 Merlot|
+
+And categories:
+
+|_.Display Order|_.Product Name|
+|1|Current Releases|
+|2|Red Wines|
+|3|White Wines|
+
+You will want to be sure that you have all of your display order numbers set in the ACP.
 
 h3. Availability
 
