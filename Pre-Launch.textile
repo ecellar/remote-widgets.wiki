@@ -54,7 +54,7 @@ When using URL Rewrites, the SPA sees the parts of that path as:
 |categories/|The view name.|
 |red-wines/|The slug value.|
 
-bq. For information about @pathRoot@, see our [[Initializing Options\\ page.
+bq. For information about @pathRoot@, see our [[Initializing Options]] page.
 
 *Important:* if you change a slug that has already been in use by your site, the product or category will no longer be able to be loaded using the previous slug.
 
