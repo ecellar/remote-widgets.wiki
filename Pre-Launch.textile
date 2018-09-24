@@ -36,7 +36,7 @@ Categories can be arranged in a hierarchy. For example:
 *** Sauvignon Blanc
 * Merchandise
 
-A product may be assigned to one or more @bottom-level@ categories. A @bottom-level@ category is one that has no categories below it. 
+A product may be assigned to one or more bottom-level categories. A bottom-level category is one that has no categories below it. 
 
 For example, a @2017 Chardonnay@ may be assigned to the @Wine > Current Releases@ category and to the @Wine > White Wines > Chardonnay@ category.
 
