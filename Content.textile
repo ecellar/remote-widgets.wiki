@@ -137,5 +137,5 @@ bc. You have 12
 
 h2. Custom Messages
 
-... coming soon..
+TODO: coming soon...
 
