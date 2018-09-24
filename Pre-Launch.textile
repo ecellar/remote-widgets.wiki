@@ -162,6 +162,13 @@ The eCellar system must know where certain SPA components are installed on your 
 
 bq. Visit our [[Getting Started]] page to learn about @pathRoot@ and @viewAliases@.
 
-h2. Open Edge Integration
+h2. Getting Help
 
-TODO: coming soon....
+Please visit our online forum for tips and discussions:
+
+https://ecellarrwapi.forumbee.com/
+
+
+
+
+
