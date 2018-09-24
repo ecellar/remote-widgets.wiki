@@ -77,7 +77,7 @@ bc. https://<www.yoursite.com>/store/index.html
 and your epubOptions look like this:
 
 bc. initQueryString: true,
-pathRoot: '/store/'
+pathRoot: '/store/index.html'
 
 Try loading your page using the page url plus a query string parameter to tell the SPA to load the "signup" view. For example:
 
