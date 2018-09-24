@@ -50,11 +50,11 @@ The SPA uses "slugs" to fetch products and categories from the winery database. 
 
 The SPA uses slugs in URLs. For example, if you have a category named "Red Wine" and the slug for it is @red-wine@, the URL to a display the categories under Red Wine would be something like this:
 
-bq. https://<www.yoursite.com/store/?view=categories&slug=red-wine
+bc. https://<www.yoursite.com/store/?view=categories&slug=red-wine
 
 If your site is using [[URL Rewrites]], the URL would look like this:
 
-bq. https://<www.yoursite.com/store/categories/red-wine/
+bc. https://<www.yoursite.com/store/categories/red-wine/
 
 The SPA will parse the view name and slug out of the path.
 
