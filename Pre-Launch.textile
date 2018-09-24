@@ -38,9 +38,11 @@ bq. If a product is not appearing where you expect it to be in your site, check 
 
 h3. Slugs
 
-In the ACP, every product and category must be given a "slug" for use by the SPA. A slug is a unique name. It's usually the name of the product or category, but it does not have to be. Slugs appear in SPA URLs and are used by the SPA to fetch data from the winery database.
+In the ACP, every product and category must be given a unique "slug" for use by the SPA. Slugs are used by the SPA to fetch products and categories from the winery database.
 
-For example, this URL uses the @red-wines@ category slug:
+For products, slugs are often the name of the product, which is already unique. For categories, slugs are sometimes the category name, but because category names do not have to be unique, care must be taken to ensure that your category slugs are unique.
+
+Slugs appear in SPA URLs. For example, let's say that you have a category named "Red Wines" and it's slug is @red-wines@. A URL to a display a list of red wine categories would like something like this:
 
 bq. https://<www.yoursite.com/store/?view=categories&slug=red-wines
 
