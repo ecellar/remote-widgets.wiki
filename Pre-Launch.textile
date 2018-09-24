@@ -121,9 +121,32 @@ For example:
 |2|Chardonnay|
 |3|Zinfandel|
 
-h3. Availability
+h3. Product Availability
 
-- product availability
+The ACP provides a way to specify the "availability" of a product on a per-customer-type basis.
+
+For example:
+
+|_.Customer Type|_.Availability|
+|Employee|Available|
+|General Consumer|Restricted - Wine Club|
+|Wine Club|Available|
+
+The customer type for your site visitor is determined by one of two things:
+
+1) If the visitor is not signed in, their customer type is the one specified in the ACP as the site's "New Customer Type". Often that is "General Consumer".
+
+2) If the visitor is signed in, their customer type is the one assigned to their account.
+
+If a product is @Available@ for the visitor's customer type they will be able to add it to their cart.
+
+If it is not available they will see a message instead of being able to add it to their cart. The wording for each message comes from your site's [[Content]].
+
+The ACP also allows a product to be marked for no display at all, by customer type.
+
+Be sure to set all of your product availabilities in the ACP.
+
+bq. If a product is not appearing when you expect it to, check the product's availabilities.
 
 h2. Site URLs
 
