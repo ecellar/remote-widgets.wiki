@@ -8,15 +8,21 @@ An eCellar Remote Widgets launch requires you to:
 
 To obtain access rights, contact us at 866-575-4500.
 
-To setup Remote Widgets in your site, see our [[Getting Started]] page.
+To setup Remote Widgets, see our [[Getting Started]] page.
 
 h2. Preparing Product Data
 
-The Remote Widgets SPA (Single Page Application) provides functionality for displaying products in your site. You will need to make some decisions about how products are displayed.
+The Remote Widgets SPA (Single Page Application) provides functionality for displaying products in your site.
+
+Product data is managed via the ACP. All products must be setup to suit your needs.
+
+Below are the main things to setup.
 
 h3. Category Assignments
 
-In the eCellar ACP, clients manage all product-related data. Products are grouped by categories, which are arranged hierarchically. For example:
+Products are grouped by categories. If your storefront is using any of the "drill down" navigation provided by the SPA (consisting of category and product lists), you will need to assign each product to one or more categories.
+
+Categories can be arranged in a hierarchy. For example:
 
 * Wine
 ** Current Releases
@@ -30,17 +36,19 @@ In the eCellar ACP, clients manage all product-related data. Products are groupe
 *** Sauvignon Blanc
 * Merchandise
 
-A product may be assigned to one or more @bottom-level@ categories. For example, a @2017 Chardonnay@ may be assigned to the @Wine > Current Releases@ category and to the @Wine > White Wines > Chardonnay@ category.
+A product may be assigned to one or more @bottom-level@ categories. A @bottom-level@ category is one that has no categories below it. 
 
-A @bottom-level@ category is one that has no categories below it. In the example above the @Red Wines@ category is not a bottom-level category, because it has categories below it (@Cabernet Sauvignon, Merlot, etc). Products should not be assigned to that category.
+For example, a @2017 Chardonnay@ may be assigned to the @Wine > Current Releases@ category and to the @Wine > White Wines > Chardonnay@ category.
+
+In the example above the @Red Wines@ category is not a bottom-level category, because it has categories below it (Cabernet Sauvignon, Merlot, etc). Products assigned to that category will not appear in your site. They must be assigned to a category below it.
 
 bq. If a product is not appearing where you expect it to be in your site, check it's category assignments.
 
 h3. Slugs
 
-In the ACP, every product and category must be given a unique "slug". The SPA uses slugs to fetch products and categories from the winery database.
+The SPA uses "slugs" to fetch products and categories from the winery database. A slug is a name that acts as a unique id for a product or category. Every product and category used by your site must have a slug given to it in the ACP.
 
-Slugs appear in SPA URLs. For example, let's say that you have a category named "Red Wine" and the slug for that is @red-wine@. A URL to a display a list of Red Wine sub-categories would like something like this:
+The SPA uses slugs in URLs. For example, if you have a category named "Red Wine" and the slug for it is @red-wine@, the URL to a display the categories under Red Wine would be something like this:
 
 bq. https://<www.yoursite.com/store/?view=categories&slug=red-wine
 
@@ -50,15 +58,15 @@ bq. https://<www.yoursite.com/store/categories/red-wine/
 
 The SPA will parse the view name and slug out of the path.
 
-For a product, the slug is usually the product name, which is already unique. For a category, the slug is sometimes the category name, but because category names do not have to be unique, care must be taken to ensure that each slug is unique among categories.
+For products, slugs are usually the same as product names, which is already unique. For categories, slugs are sometimes the same as category names, but because category names do not have to be unique, you must make sure that each slug is unique among categories.
 
-*Important:* if you change a slug after it has already been used by your site, the product or category will no longer load using the previous slug.
+*Note:* if you change a slug after it has already been used by your site, the product or category will no longer load using the previous slug.
 
 h3. Product Images
 
-The ACP allows uploading of 5 different images for a product. When uploading an image, the filename is changed to adhere to a naming convention. The full URL for each image is available as a data point for use in [[HTML Templates]] that display product data.
+The ACP allows 5 different images per product. When images are uploaded, the filename is changed to adhere to an internal naming convention. The full URL for each image is made available as a data point for use in any HTML template that displays product data.
 
-The image types are:
+The product image types are:
 
 |_.Name in ACP|_.Convention|_.Data Point|
 |Header Image|prod_header_[id].[ext]|header_image|
@@ -67,13 +75,11 @@ The image types are:
 |Image 3|prod_image3_[id].[ext]|image_3|
 |Thumbnail|prod_thumbnail_[id].[ext]|thumbnail|
 
-Typically:
+For Remote Widget integrations, typically:
 
 - Header Image is a large image displayed by a "product detail" template.
 - Image 1 is a smaller image displayed by a "product list" template.
 - Thumbnail is a small image displayed in the shopping cart template.
-
-Every template that displays product data has all 5 data points available to it. You may customize any template to suit your needs.
 
 You may be interested in:
 
@@ -82,36 +88,36 @@ You may be interested in:
 
 h3. Category Images
 
-The ACP allows uploading of 3 different images for a category. Like product images, category image files are also renamed when uploaded and are made available as a data point for use in [[HTML Templates]] that display category data.
+The ACP allows 3 different images per category. Like product images, category image files are renamed when uploaded and full URLs are made available as data points for use in templates that display category data.
 
-The image types are:
+The category image types are:
 
 |_.Name in ACP|_.Convention|_.Data Point|
 |Header Image|prodcat_img2_[id].[ext]|header_image|
 |Image|prodcat_img1_[id].[ext]|image|
 |Thumbnail|prodcatthumb_[id].[ext]|thumbnail_image|
 
-Typically only the @header_image@ is used in a template, but all 3 data points are available for use in any template that displays category data. You may customize any template to suit your needs.
+Typically only the @header_image@ is used in a template.
 
 h3. Display Order
 
-When products and categories are displayed as lists they are sorted by the display order number given to them in the ACP, lowest to highest.
+When products and categories are displayed as lists on your site they are sorted using a display order number given to them in the ACP, lowest to highest.
 
-For example, products:
+For example, products are sorted like this:
 
 |_.Display Order|_.Product Name|
 |1|2017 Reserve Chardonnay|
 |2|2015 Napa Cabernet Sauvignon|
 |3|2016 Merlot|
 
-And categories:
+And categories are sorted like this:
 
 |_.Display Order|_.Product Name|
 |1|Current Releases|
 |2|Red Wines|
 |3|White Wines|
 
-You will want to be sure that you have all of your display order numbers set in the ACP. If more than one item has the same display order, a secondary alphabetic sort by name is applied.
+If more than one item has the same display order, a secondary alphabetic sort by name is applied.
 
 For example:
 
@@ -143,17 +149,15 @@ If it is not available they will see a message instead of being able to add it t
 
 The ACP also allows a product to be marked for no display at all, by customer type.
 
-Be sure to set all of your product availabilities in the ACP.
-
 bq. If a product is not appearing when you expect it to, check the product's availabilities.
 
 h2. Site URLs
 
 The eCellar system must know where certain SPA components are installed on your web site. 
 
-1) We will need a full URL to the entry point for your storefront. Typically that will be the same as a menu item that you have created to go to the store part of your site.
+We will need a full URL to the entry point for your storefront. Typically it will be the same as a menu item that you have created to go to the store part of your site.
 
-2) If you are using more than one instance of the SPA or are using the @viewAliases@ initialization option, we will also need to know the SPA @pathRoot@ and @viewAliases for each of following:
+If you are using more than one instance of the SPA or are using the @viewAliases@ initialization option, we will also need to know the SPA @pathRoot@ and @viewAliases for each of following:
 
 |_.Item|_.View Name|
 |Campaign Unsubscribe Form|unsubscribe|
