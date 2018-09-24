@@ -149,11 +149,13 @@ bq. If a product is not appearing when you expect it to, check the product's ava
 
 h2. Site URLs
 
-The eCellar system must know where certain SPA components are installed on your web site. You will need to supply this information to an eCellar support rep.
+The eCellar system must know where certain SPA components are installed on your web site. 
+
+*This information must be given to an eCellar support rep:*
 
 If you have one instance of the SPA and have not used the @viewAliases@ initialization option, we will need a full URL to one working SPA page.
 
-If you are using more than one instance of the SPA or are using @viewAliases@, you will need let us know the location of your site and the SPA @pathRoot@ and view alias (if any) for the following:
+If you are using more than one instance of the SPA or are using @viewAliases@, you will need let us know the URL for your site and the SPA @pathRoot@ and view alias (if any) for each of following:
 
 |_.Item|_.View Name|
 |Campaign Unsubscribe Form|unsubscribe|
