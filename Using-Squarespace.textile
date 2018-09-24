@@ -6,9 +6,9 @@ If your site is a Squarespace site, we recommend that you read our [[Getting Sta
 
 Note: Adding Remote Widgets to your site requires using some javascript in Squarespace "code blocks". Code blocks are a premium feature, available in business plans.
 
-h2. Your SPA Page
+h2. A page for the SPA
 
-If you have created a page for the SPA yet, here's how:
+If you have not created a page for the SPA yet, here's how:
 
 # Go to the Pages section of the admin area
 # In the NOT LINKED area of the left nav, click the + icon
@@ -17,6 +17,9 @@ If you have created a page for the SPA yet, here's how:
 # Select a layout for your page. The Remote Widgets will be going in the "main" area of whatever layout you use.
 # Click the START EDITING button.
 
-You will now add some things to your page:
+Add @<div>@ placeholders for the MiniCart and Presence omnipresent views:
 
-# to be continued....
+# Click the + icon to add content to your page.
+# In the popup, select the "Code" item (located in the MORE section).
+# In the Code popup, check the Display Source checkbox and make sure that HTML is selected in the dropdown at the right.
+#
