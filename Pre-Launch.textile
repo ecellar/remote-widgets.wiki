@@ -38,32 +38,47 @@ bq. If a product is not appearing where you expect it to be in your site, check 
 
 h3. Slugs
 
-In the ACP, every product and category must be given a unique "slug" for use by the SPA. The SPA uses slugs to fetch products and categories from the winery database.
+In the ACP, every product and category must be given a unique "slug". The SPA uses slugs to fetch products and categories from the winery database.
 
-Slugs appear in SPA URLs. For example, let's say that you have a category named "Red Wine" and it's slug is @red-wine@. A URL to a display a list of Red Wine categories would like something like this:
+Slugs appear in SPA URLs. For example, let's say that you have a category named "Red Wine" and the slug for that is @red-wine@. A URL to a display a list of Red Wine sub-categories would like something like this:
 
-bq. https://<www.yoursite.com/store/?view=categories&slug=red-wines
+bq. https://<www.yoursite.com/store/?view=categories&slug=red-wine
 
-If your site is setup to use [[URL Rewrites]], the URL would look like this:
+If your site is using [[URL Rewrites]], the URL would look like this:
 
-bq. https://<www.yoursite.com/store/categories/red-wines/
+bq. https://<www.yoursite.com/store/categories/red-wine/
 
-When using URL Rewrites, the SPA sees the parts of that path as:
+The SPA will parse the view name and slug out of the path.
 
-|/store/|The location of your SPA, as specified in your SPA's @pathRoot@ initialization option.|
-|categories/|The view name.|
-|red-wines/|The slug value.|
+For a product, the slug is usually the product name, which is already unique. For a category, the slug is sometimes the category name, but because category names do not have to be unique, care must be taken to ensure that the slug is unique among categories.
 
-bq. For information about @pathRoot@, see our [[Initialization Options]] page.
+*Important:* if you change a slug after it has already been used by your site, the product or category will no longer load using the previous slug.
 
-For products, slugs are usually the name of the product, which is already unique. For categories, slugs are sometimes the category name, but because category names do not have to be unique, care must be taken to ensure that your category slugs are unique.
+h3. Product Images
 
-*Important:* if you change a slug after it has already been used by your site, the product or category will no longer load using the previous slug. It's best to think about your slug strategy up-front.
+The ACP allows uploading of 5 different images for a product. When uploading an image, the filename is changed to adhere to a naming convention. The full URL for each image is available as a data point for use in [[HTML Templates]] that display product information.
 
-h3. Images
+The image types are:
 
-- images
-- assets
+|_.Name in ACP|_.Convention|_.Data Point|
+|Header Image|prod_header_[id].[ext]|header_image|
+|Image 1|prod_image1_[id].[ext]|image_1|
+|Image 2|prod_image2_[id].[ext]|image_2|
+|Image 3|prod_image3_[id].[ext]|image_3|
+|Thumbnail|prod_thumbnail_[id].[ext]|thumbnail|
+
+Typically:
+
+- The header image is a large image displayed by a "product detail" template.
+- Image 1 is a smaller image displayed by a "product list" template.
+- Thumbnail is a small image displayed in the shopping cart template.
+
+Any template that displays product data has all 5 data points available to it. You may customize any template to suit your needs.
+
+You may be interested in:
+
+[[HTML Templates]]
+[[Custom Templates]]
 
 h3. Display Sequence
 
