@@ -52,7 +52,7 @@ When using URL Rewrites, the SPA sees that path as:
 
 @/store/@: the location of your SPA
 @categories/@: the view name
-@red-wines/@: the slug
+@red-wines/@: the slug name
 
 Note: if you change a slug that has already been in use at your site, the product or category will no longer be able to be loaded using the previous slug.
 
