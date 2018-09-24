@@ -1,1 +1,11 @@
-Info about Squarespace coming soon... 
+h2. Overview
+
+"Squarespace":https://www.squarespace.com/ is a proprietary system for creating and hosting web sites. Sites are managed via a user interface supplied by Squarespace. 
+
+If your site is a Squarespace site, we recommend that you read our [[Getting Started]] page and then return here for tips about integrating the Remote Widgets SPA in your site.
+
+h2. Creating a SPA Page
+
+Your site must have at least one page that loads the SPA. If you have not created one yet, here's one way:
+
+TODO: continued...
