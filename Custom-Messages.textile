@@ -14,7 +14,7 @@ HTML templates include curly-braced content placeholders like this:
 
 bc. {message:ProductDetail/AddToCartButton}
 
-The part after the colon tells the SPA what content to replace the placeholder with.
+The part after the colon is a content key that the SPA uses at runtime to get the content to replace the placeholder with.
 
 bq. See our [[Content]] page to learn more.
 
