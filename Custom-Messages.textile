@@ -1,0 +1,31 @@
+WORK IN PROGRESS
+
+h2. Overview
+
+The eCellar Remote Widgets system uses a combination of [[HTML Templates]] and JSON-based [[Content]] definitions to render the English version of all wording seen by your site visitor.
+You may:
+
+- Customize any of the wording
+- Create your own content definitions
+- Create translations for other languages
+
+Let's go over some of the basics...
+
+h2. Placeholders
+
+Our HTML templates include curly-braced content placeholders like this:
+
+bc. {message:ProductDetail/AddToCartButton}
+
+The part after the colon is a key for the location of a message in our content definitions.
+
+For example...
+
+
+
+
+
+
+
+
+
