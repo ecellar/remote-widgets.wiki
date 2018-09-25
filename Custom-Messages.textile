@@ -32,7 +32,7 @@ The most sure-fire way to find a key is to get it from the template that is used
 
 See our [[Template Directory]].
 
-Alternatively, you can look in our content files, organized by widget name:
+You can also look in our content files, organized by widget name:
 
 "Account":https://cdn.ecellar-rw.com/1/docs/messages/messages-account.json.html
 "Campaign":https://cdn.ecellar-rw.com/1/docs/messages/messages-campaign.json.html
