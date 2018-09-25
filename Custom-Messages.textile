@@ -22,11 +22,11 @@ h2. Custom Wording
 
 To use your own wording instead of ours, you will need to:
 
-# Locate the key for each message that you want to replace.
+# Determine the key for each message that you want to replace.
 # Prepare your replacement messages.
 # Initialize the SPA using the @addTemplates@ option.
 
-h3. Locating Keys
+h3. Finding Keys
 
 The most sure-fire way to find a key is to get it from the template that is used to render the message.
 
@@ -42,7 +42,7 @@ Alternatively, you can look in our content files, which are organized by widget 
 "Products":https://cdn.ecellar-rw.com/1/docs/messages/messages-products.json.html
 "Signup":https://cdn.ecellar-rw.com/1/docs/messages/messages-signup.json.html
 
-You will need to know the widget name and key path for each message that you want to replace.
+You will need to know the widget name and key for each message that you want to replace.
 
 h3. Prepare your messages
 
