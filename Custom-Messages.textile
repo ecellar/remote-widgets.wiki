@@ -14,23 +14,21 @@ HTML templates include curly-braced content placeholders like this:
 
 bc. {message:ProductDetail/AddToCartButton}
 
-The part after the colon is a key used by the SPA to get content to replace the placeholder with.
+The part after the colon is a key to JSON content in our content files. The SPA uses the key to get the content to replace the placeholder with.
 
-bq. See our [[Content]] page to learn more.
+bq. To learn more about placeholders, see our [[Content]] page.
 
 h2. Custom Wording
 
-To use your own wording instead of ours, you will need to:
+To replace our wording with your own, you will need to:
 
-# Locate the key for each message that you want to replace.
+# Know the widget name and key for each message that you want to replace.
 # Prepare your replacement messages.
-# Initialize the SPA using the @addTemplates@ option.
+# Initialize the SPA with the addTemplates option.
 
 h3. Locating Keys
 
-The most sure-fire way to find a key is to get it from the template that is used to render the message.
-
-See our [[Template Directory]].
+The most sure-fire way to find a key is to get it from the template that is used to render the message. Use the [[Template Directory]] to find the template.
 
 You can also look in our content files, organized by widget name:
 
