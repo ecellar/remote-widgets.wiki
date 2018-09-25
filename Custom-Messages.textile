@@ -10,11 +10,9 @@ You may:
 - Create your own content definitions.
 - Create translations for other languages.
 
-Let's go over some of the basics...
-
 h2. Placeholders
 
-Our HTML templates include curly-braced content placeholders like this:
+HTML templates include curly-braced content placeholders like this:
 
 bc. {message:ProductDetail/AddToCartButton}
 
@@ -22,11 +20,39 @@ The part after the colon tells the SPA what content to replace the placeholder w
 
 bq. See our [[Content]] page to learn more.
 
+h2. Custom Wording
 
+To use your own wording instead of ours, you will need to:
 
+# Locate the key for each message that you want to replace.
+# Prepare your replacement messages.
+# Initialize the SPA using the @addTemplates@ option.
 
+h3. Locating Keys
 
+The most sure-fire way to find a key is to get it from the template that is used to render the message.
 
+See our [[Template Directory]].
+
+Alternatively, you can look in our content files, which are organized by widget name:
+
+"Account":https://cdn.ecellar-rw.com/1/docs/messages/messages-account.json.html
+"Campaign":https://cdn.ecellar-rw.com/1/docs/messages/messages-campaign.json.html
+"Cart":https://cdn.ecellar-rw.com/1/docs/messages/messages-cart.json.html
+"Checkout":https://cdn.ecellar-rw.com/1/docs/messages/messages-checkout.json.html
+"Login":https://cdn.ecellar-rw.com/1/docs/messages/messages-login.json.html
+"Products":https://cdn.ecellar-rw.com/1/docs/messages/messages-products.json.html
+"Signup":https://cdn.ecellar-rw.com/1/docs/messages/messages-signup.json.html
+
+You will need to know the widget name and key path for each message that you want to replace.
+
+h3. Prepare your messages
+
+To be continued...
+
+h3. Initialize the SPA
+
+@addMessages@ 
 
 
 
