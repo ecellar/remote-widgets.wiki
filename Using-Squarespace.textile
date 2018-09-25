@@ -43,7 +43,7 @@ For that last one, when you click the APPLY button to insert the code you will s
 
 Now save all of the changes that you made to the page. Your new page should now be listed in the NOT LINKED area of the left navigation. Hover over the page name and you will see a "settings" gear icon. Click that to open the page settings.
 
-In the PAGE popup that opens, check that everything on the Basic tab is as you wish it to be. In particular, make sure that the URL Slug at the bottom is one that you want to use as the @pathRoot@ for the SPA. By default it uses the name of the page, but you can change it to anything that you want. For example, you could change it to @/store@.
+In the PAGE popup that opens, check that everything on the Basic tab is as you wish it to be. In particular, make sure that the URL Slug at the bottom is one that you want to use as the @pathRoot@ for the SPA. By default it uses the name of the page, but you can change it to almost any word that you want (see below for a list of reserved words). For example, you could change it to @/store@.
 
 While still in the PAGE popup, go to the Advanced tab. Add these to the CODE HEADER INJECTION field:
 
@@ -111,6 +111,32 @@ Now go to your site and verify that the new link appears in your main navigation
 ***
 
 We have asked Squarespace tech support if it's possible to setup [[URL Rewrites]] in a Squarespace site. They have told us that it is not an option.
+
+***
+
+Squarespace does not allow these words to be used for Page slugs:
+
+bc. account
+api
+assets
+auth
+cart
+checkout
+commerce
+config
+debug
+facebook
+files
+item
+script
+scripts
+search
+sharer
+static
+storage
+universal
+
+These are considered "reserved words".
 
 ***
 
