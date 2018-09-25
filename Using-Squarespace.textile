@@ -31,7 +31,7 @@ After clicking APPLY, you will not see anything new in the page, other than an i
 
 Add a @<div>@ placeholder for the main contents that will be rendered by the SPA:
 
-# In the same page, add another CODE block below the first one and put this HTML in it:
+In the same page, add another CODE block below the first one and put this HTML in it:
 
 bc. <div data-ecp-wrapper="true" class="ecp-wrapper"></div>
 
