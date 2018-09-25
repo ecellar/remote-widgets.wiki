@@ -140,5 +140,7 @@ bc. You have 12
 
 h2. Custom Messages
 
-TODO: coming soon...
+You may customize messages, add your own new ones and create messages in multiple languages.
+
+To learn more, go to our [[Custom Messages]] page.
 
