@@ -1,6 +1,6 @@
 h2. Overview
 
-The eCellar Remote Widgets system uses a combination of [[HTML Templates]] and JSON-based [[Content]] definitions to render English language wording seen by your site visitor.
+The eCellar Remote Widgets system uses a combination of [[HTML Templates]] and JSON-based [[Content]] to render English language wording seen by your site visitor.
 
 You may:
 
