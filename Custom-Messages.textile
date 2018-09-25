@@ -6,7 +6,7 @@ You may:
 
 - Customize the wording.
 - Create new content definitions.
-- Create translations for other languages.
+- Translate content to other languages.
 
 h2. Placeholders
 
