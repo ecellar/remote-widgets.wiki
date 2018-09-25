@@ -6,8 +6,8 @@ The eCellar Remote Widgets system uses a combination of [[HTML Templates]] and J
 
 You may:
 
-- Customize any of the wording.
-- Create your own content definitions.
+- Customize the wording.
+- Create new content definitions.
 - Create translations for other languages.
 
 h2. Placeholders
@@ -48,11 +48,11 @@ You will need to know the widget name and key path for each message that you wan
 
 h3. Prepare your messages
 
-To be continued...
+TODO: to be continued...
 
 h3. Initialize the SPA
 
-@addMessages@ 
+TODO: add info about the @addMessages@ option...
 
 
 
