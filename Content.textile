@@ -6,11 +6,11 @@ The markup comes from [[HTML Templates]].
 
 The content can come from either:
 
-a) The winery's database 
+A. The winery's database 
 
 or 
 
-b) Messages managed by the SPA
+B. Messages managed by the SPA
 
 h2. A Data Example
 
@@ -18,13 +18,13 @@ Let's look at a relatively large template:
 
 bq. "ProductDetail":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail.html
 
-This template has various things that are wrapped in curly braces, like this:
+This template has various "placeholders" that are wrapped in curly braces, like this:
 
 bc. {message:product_name}
 
-The curly braces act as a placeholder that the SPA will replace with the specified data or message at runtime.
+At runtime, the SPA replaces each placeholder with its specified data or message.
 
-In this example, the placeholder will be replaced by a rendered product's @product_name@ data, resulting in something like "@2015 Cabernet Sauvignon@".
+In this example, the placeholder will be replaced by the product's @product_name@ datapoint, resulting in something like "@2015 Cabernet Sauvignon@".
 
 h2. A Message Example
 
@@ -90,10 +90,13 @@ h2. Formatters
 
 You may have noticed that the examples above all have @message:@ at the beginning of the placeholder. That is a formatting instruction. It means "treat the content as a string-based message".
 
+TODO: finish this section...
+
 There are other formatters available:
 
-- @currency@ TODO: describe me
-- TODO: list the rest of them... 
+- @number@: ..
+- @currency@: ..
+- @datetime@: ..
 
 Examples:
 
