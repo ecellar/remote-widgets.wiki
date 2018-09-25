@@ -43,7 +43,7 @@ Each HTML template used by the SPA is grouped under a specific widget (Products,
 This is part of the "en" JSON content used by the Products widget. It shows the messages for the ProductDetail template:
 
 bc. {
-  "root": {
+  "en": {
     "epub": {
       "products": {
         "ProductDetail": {
@@ -90,17 +90,24 @@ h2. Formatters
 
 You may have noticed that the examples above all have @message:@ at the beginning of the placeholder. That is a formatting instruction. It means "treat the content as a string-based message".
 
-TODO: finish this section...
-
 There are other formatters available:
 
-- @number@: ..
-- @currency@: ..
-- @datetime@: ..
+- @number@: formats number into a string appropriate for the active locale. Uses the correct decimal and thousands separators.
+
+- @currency@: formats number into a string appropriate for the active locale in US Dollars. Uses the correct decimal and thousands separators.
+
+- @datetime@: formats a javascript date object into a string appropriate for the active locale and adjusted to the local timezone. Defaults to ll (localized short date) format, can be customized by including the format in your merge string: {datetime:LL:create_date}. If you want to use a fully customized format string be sure to replace any ":" characters with pipes "|" which will ultimately output in the string as colons. Example: {datetime:YYYY-MM-DD HH|mm:create_date}. See [[http://momentjs.com/docs/#/displaying/]] for full details. 
 
 Examples:
 
-bc. {currency:cart_regular_price}
+bc. {number:display_order} & {display_order: 582940} && {locale:"en"} == "582,940"
+{number:display_order} & {display_order: 582940} && {locale:"de"} == "582.940"
+{currency:cart_regular_price} & {cart_regular_price: 27.99} && {locale:"en"} == "$27.99"
+{currency:cart_regular_price} & {cart_regular_price: 27.99} && {locale:"de"} == "$27,99"
+{datetime:order_date} & {order_date: "2018-09-25T23:05:50.695Z"} && {locale:"en"} == "Sep 25, 2018"
+{datetime:order_date} & {order_date: "2018-09-25T23:05:50.695Z"} && {locale:"de"} == "25. Sep. 2018"
+{datetime:YYYY-MM-DD HH|mm:order_date} & {order_date: "2018-09-25T23:05:50.695Z"} && {localTimeZone:"PDT"} == "2018-09-25 16:19"
+
 
 h2. Additional Uses
 
