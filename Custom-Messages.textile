@@ -22,11 +22,11 @@ h2. Custom Wording
 
 To use your own wording instead of ours, you will need to:
 
-# Determine the key for each message that you want to replace.
+# Locate the key for each message that you want to replace.
 # Prepare your replacement messages.
 # Initialize the SPA using the @addTemplates@ option.
 
-h3. Finding Keys
+h3. Locating Keys
 
 The most sure-fire way to find a key is to get it from the template that is used to render the message.
 
