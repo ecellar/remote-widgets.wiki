@@ -2,17 +2,26 @@ WORK IN PROGRESS
 
 h2. Overview
 
-The eCellar Remote Widgets system uses a combination of HTML templates and JSON-based content definitions to render all of the wording seen by your site visitor.
+The eCellar Remote Widgets system uses a combination of [[HTML Templates]] and JSON-based [[Content]] definitions to render the English version of all wording seen by your site visitor.
 
+You may:
 
+- Customize any of the wording
+- Create your own content definitions
+- Create translations for other languages
 
+Let's go over some of the basics...
 
+h2. Content Placeholders
 
-At runtime, the SPA HTML templates include curly-braced "placeholders" like this:
+Our HTML templates include curly-braced placeholders that are replaced at runtime by the SPA. A placeholder may be replaced by data from the winery database or by messages from our content files.
+
+For our discussion here, we are interested in placeholders that are replaced by messages.
+
+Here's an example:
 
 bc. {message:ProductDetail/AddToCartButton}
 
-If you would like to change any of the wording, add your own wording, or create wording in other languages, you can do so.
-
+In that example, the part after the colon tells the SPA what message to display.
 
 
