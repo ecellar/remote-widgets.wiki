@@ -69,7 +69,36 @@ bc. https://<www.yoursite.com>/store/?view=joinlist
 
 If that works, great! You're on your way!
 
-You may now want to revisit the [[Getting Started]] or [[Pre Launch]] pages to continue with your installation.
+You may now want to visit one of these pages:
 
+[[Getting Started]]
+[[Pre Launch]]
+[[Initialization Options]]
+
+h2. Additional Information
+
+We've learned a few things about Squarespace that may be good to be aware of.
+
+***
+
+We do not recommend adding any of the Remote Widget code to ALL of the pages in your site. It's best to keep all of the SPA-related stuff in pages that are designed for their use.
+
+You may instantiate the SPA in more than one page. A good time to do that is when you would like to have parts of the SPA appear on pages that have different overall layouts.
+
+For more information about using more than one instance of the SPA, see the @viewAliases@ section of the [[Initialization Options]] page.
+
+***
+
+In the setup instructions above, your new SPA page was placed in the NOT LINKED page list. If you were to link directly to the SPA page without including a query string with a @view@ parameter and a designated view, the SPA will not know what to load in the main content area.
+
+To link to specific views, use deep linking. You can find information about that in our [[Getting Started]] page.
+
+***
+
+We have asked Squarespace tech support if it's possible to setup [[URL Rewrites]] in a Squarespace site. They have told us that it is not an option.
+
+***
+
+We are not currently familiar with the Squarespace *Developer Mode*. It's possible that some of the things described above can be done a different way via Developer Mode. If you are familiar with that, and would like to assist us any information, please feel free to visit our "Remote Widgets Forum":https://ecellarrwapi.forumbee.com/.
 
 
