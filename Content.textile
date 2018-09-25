@@ -140,7 +140,7 @@ bc. You have 12
 
 h2. Custom Messages
 
-You may customize messages, add your own new ones and create messages in multiple languages.
+You may customize messages, add your own and create messages for multiple languages.
 
 To learn more, go to our [[Custom Messages]] page.
 
