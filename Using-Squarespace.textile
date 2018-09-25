@@ -89,9 +89,24 @@ For more information about using more than one instance of the SPA, see the @vie
 
 ***
 
-In the setup instructions above, your new SPA page was placed in the NOT LINKED page list. If you were to link directly to the SPA page without including a query string with a @view@ parameter and a designated view, the SPA will not know what to load in the main content area.
+In the setup instructions above, your new SPA page was placed in the NOT LINKED page list. If you were to link directly to the SPA page without including a query string with a view=something parameter, the SPA would not show anything in the main content area.
 
-To link to specific views, use deep linking. You can find information about that in our [[Getting Started]] page.
+To link to specific views (from your site's main menu, footer, etc), use deep linking. You can find information about that in our [[Getting Started]] page.
+
+***
+
+To add a deep link to your main navigation menu:
+
+# Go to the Pages section of the admin area.
+# Click the + icon next to MAIN NAVIGATION.
+# In the CREATE NEW PAGE popup, click on LINK. The CONFIGURE LINK popup will appear
+# Enter a link title (for example "Join List").
+# Click on "Click to add URL..."
+# Select "External" (link type)
+# Enter a relative link to your SPA instance, plus a query string for the view that you want to have load when the link is clicked. For example: @/store/?view=joinlist@.
+# Click the SAVE button.
+
+Now go to your site and verify that the new link appears in your main navigation and loads the correct SPA view when clicked.
 
 ***
 
