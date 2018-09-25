@@ -135,10 +135,6 @@ These are used to render products and categories.
 
 "CategoryDetailList":https://cdn.ecellar-rw.com/1/docs/products/CategoryDetailList.html
 "CategoryDetailList__Category":https://cdn.ecellar-rw.com/1/docs/products/CategoryDetailList__Category.html
-"CategoryDetailList__Category_option1":https://cdn.ecellar-rw.com/1/docs/products/CategoryDetailList__Category_option1.html
-"CategoryDetailList__Category_option2":https://cdn.ecellar-rw.com/1/docs/products/CategoryDetailList__Category_option2.html
-"CategoryDetailList_option1":https://cdn.ecellar-rw.com/1/docs/products/CategoryDetailList_option1.html
-"CategoryDetailList_option2":https://cdn.ecellar-rw.com/1/docs/products/CategoryDetailList_option2.html
 "CategoryList":https://cdn.ecellar-rw.com/1/docs/products/CategoryList.html
 "CategoryList__Category":https://cdn.ecellar-rw.com/1/docs/products/CategoryList__Category.html
 "CategoryWithProducts":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts.html
