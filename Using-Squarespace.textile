@@ -37,7 +37,7 @@ bc. <div data-ecp-wrapper="true" class="ecp-wrapper"></div>
 
 Below that code block, add a 3rd one with this HTML in it:
 
-bc. <script src="https://spa-cdn-test.ecellar-api.com/js/loader.js"></script>
+bc. <script src="https://cdn.ecellar-rw.com/js/loader.js"></script>
 
 For that last one, when you click the APPLY button to insert the code you will see a message saying that there is an embedded script. That is correct.
 
@@ -47,7 +47,7 @@ In the PAGE popup that opens, check that everything on the Basic tab is as you w
 
 While still in the PAGE popup, go to the Advanced tab. Add these to the CODE HEADER INJECTION field:
 
-bc. <link rel="stylesheet" type="text/css" href="https://spa-cdn-test.ecellar-api.com/1/css/ecp-theme.css" lazyload />
+bc. <link rel="stylesheet" type="text/css" href="https://cdn.ecellar-rw.com/1/css/ecp-theme.css" lazyload />
 
 bc. <script>
   epubOptions = {

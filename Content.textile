@@ -16,7 +16,7 @@ h2. A Data Example
 
 Let's look at a relatively large template:
 
-bq. "ProductDetail":https://spa-cdn-test.ecellar-api.com/1/docs/products/ProductDetail.html
+bq. "ProductDetail":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail.html
 
 This template has various things that are wrapped in curly braces, like this:
 

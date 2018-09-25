@@ -12,40 +12,40 @@ h2. Account
 
 These are used in the customer account management area of the SPA.
 
-"ChangePassword":https://spa-cdn-test.ecellar-api.com/1/docs/account/ChangePassword.html
-"ChangePasswordComplete":https://spa-cdn-test.ecellar-api.com/1/docs/account/ChangePasswordComplete.html
-"ClubSubscriptions":https://spa-cdn-test.ecellar-api.com/1/docs/account/ClubSubscriptions.html
-"ClubSubscriptions__Subscription__Pickup":https://spa-cdn-test.ecellar-api.com/1/docs/account/ClubSubscriptions__Subscription__Pickup.html
-"ClubSubscriptions__Subscription__Shipment":https://spa-cdn-test.ecellar-api.com/1/docs/account/ClubSubscriptions__Subscription__Shipment.html
-"ClubSubscriptions__Tier":https://spa-cdn-test.ecellar-api.com/1/docs/account/ClubSubscriptions__Tier.html
-"CreateBillingAddress":https://spa-cdn-test.ecellar-api.com/1/docs/account/CreateBillingAddress.html
-"CreatePaymentMethod":https://spa-cdn-test.ecellar-api.com/1/docs/account/CreatePaymentMethod.html
-"CreateShippingAddress":https://spa-cdn-test.ecellar-api.com/1/docs/account/CreateShippingAddress.html
-"Dashboard":https://spa-cdn-test.ecellar-api.com/1/docs/account/Dashboard.html
-"DeletePaymentMethod":https://spa-cdn-test.ecellar-api.com/1/docs/account/DeletePaymentMethod.html
-"DeleteShippingAddress":https://spa-cdn-test.ecellar-api.com/1/docs/account/DeleteShippingAddress.html
-"EditBillingAddress":https://spa-cdn-test.ecellar-api.com/1/docs/account/EditBillingAddress.html
-"EditClubSubscription":https://spa-cdn-test.ecellar-api.com/1/docs/account/EditClubSubscription.html
-"EditClubSubscription__Address":https://spa-cdn-test.ecellar-api.com/1/docs/account/EditClubSubscription__Address.html
-"EditClubSubscription__PaymentMethod":https://spa-cdn-test.ecellar-api.com/1/docs/account/EditClubSubscription__PaymentMethod.html
-"EditProfile":https://spa-cdn-test.ecellar-api.com/1/docs/account/EditProfile.html
-"EditShippingAddress":https://spa-cdn-test.ecellar-api.com/1/docs/account/EditShippingAddress.html
-"OrderDetail":https://spa-cdn-test.ecellar-api.com/1/docs/account/OrderDetail.html
-"OrderDetail__Payment__CC":https://spa-cdn-test.ecellar-api.com/1/docs/account/OrderDetail__Payment__CC.html
-"OrderDetail__Payment__Cash":https://spa-cdn-test.ecellar-api.com/1/docs/account/OrderDetail__Payment__Cash.html
-"OrderDetail__Payment__Check":https://spa-cdn-test.ecellar-api.com/1/docs/account/OrderDetail__Payment__Check.html
-"OrderDetail__Payment__PO":https://spa-cdn-test.ecellar-api.com/1/docs/account/OrderDetail__Payment__PO.html
-"OrderDetail__Product":https://spa-cdn-test.ecellar-api.com/1/docs/account/OrderDetail__Product.html
-"OrderDetail__TrackingInfo":https://spa-cdn-test.ecellar-api.com/1/docs/account/OrderDetail__TrackingInfo.html
-"Orders":https://spa-cdn-test.ecellar-api.com/1/docs/account/Orders.html
-"Orders__Order":https://spa-cdn-test.ecellar-api.com/1/docs/account/Orders__Order.html
-"PaymentMethods":https://spa-cdn-test.ecellar-api.com/1/docs/account/PaymentMethods.html
-"PaymentMethods__PaymentMethod":https://spa-cdn-test.ecellar-api.com/1/docs/account/PaymentMethods__PaymentMethod.html
-"ReplacePaymentMethod":https://spa-cdn-test.ecellar-api.com/1/docs/account/ReplacePaymentMethod.html
-"Reservations":https://spa-cdn-test.ecellar-api.com/1/docs/account/Reservations.html
-"Reservations__Reservation":https://spa-cdn-test.ecellar-api.com/1/docs/account/Reservations__Reservation.html
-"ShippingAddresses":https://spa-cdn-test.ecellar-api.com/1/docs/account/ShippingAddresses.html
-"ShippingAddresses__Address":https://spa-cdn-test.ecellar-api.com/1/docs/account/ShippingAddresses__Address.html
+"ChangePassword":https://cdn.ecellar-rw.com/1/docs/account/ChangePassword.html
+"ChangePasswordComplete":https://cdn.ecellar-rw.com/1/docs/account/ChangePasswordComplete.html
+"ClubSubscriptions":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions.html
+"ClubSubscriptions__Subscription__Pickup":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions__Subscription__Pickup.html
+"ClubSubscriptions__Subscription__Shipment":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions__Subscription__Shipment.html
+"ClubSubscriptions__Tier":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions__Tier.html
+"CreateBillingAddress":https://cdn.ecellar-rw.com/1/docs/account/CreateBillingAddress.html
+"CreatePaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/CreatePaymentMethod.html
+"CreateShippingAddress":https://cdn.ecellar-rw.com/1/docs/account/CreateShippingAddress.html
+"Dashboard":https://cdn.ecellar-rw.com/1/docs/account/Dashboard.html
+"DeletePaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/DeletePaymentMethod.html
+"DeleteShippingAddress":https://cdn.ecellar-rw.com/1/docs/account/DeleteShippingAddress.html
+"EditBillingAddress":https://cdn.ecellar-rw.com/1/docs/account/EditBillingAddress.html
+"EditClubSubscription":https://cdn.ecellar-rw.com/1/docs/account/EditClubSubscription.html
+"EditClubSubscription__Address":https://cdn.ecellar-rw.com/1/docs/account/EditClubSubscription__Address.html
+"EditClubSubscription__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/EditClubSubscription__PaymentMethod.html
+"EditProfile":https://cdn.ecellar-rw.com/1/docs/account/EditProfile.html
+"EditShippingAddress":https://cdn.ecellar-rw.com/1/docs/account/EditShippingAddress.html
+"OrderDetail":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail.html
+"OrderDetail__Payment__CC":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Payment__CC.html
+"OrderDetail__Payment__Cash":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Payment__Cash.html
+"OrderDetail__Payment__Check":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Payment__Check.html
+"OrderDetail__Payment__PO":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Payment__PO.html
+"OrderDetail__Product":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Product.html
+"OrderDetail__TrackingInfo":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__TrackingInfo.html
+"Orders":https://cdn.ecellar-rw.com/1/docs/account/Orders.html
+"Orders__Order":https://cdn.ecellar-rw.com/1/docs/account/Orders__Order.html
+"PaymentMethods":https://cdn.ecellar-rw.com/1/docs/account/PaymentMethods.html
+"PaymentMethods__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/PaymentMethods__PaymentMethod.html
+"ReplacePaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/ReplacePaymentMethod.html
+"Reservations":https://cdn.ecellar-rw.com/1/docs/account/Reservations.html
+"Reservations__Reservation":https://cdn.ecellar-rw.com/1/docs/account/Reservations__Reservation.html
+"ShippingAddresses":https://cdn.ecellar-rw.com/1/docs/account/ShippingAddresses.html
+"ShippingAddresses__Address":https://cdn.ecellar-rw.com/1/docs/account/ShippingAddresses__Address.html
 
 h2. Base
 
@@ -53,99 +53,99 @@ These are used as sub-templates in more than one template.
 
 Note: typically there would be no reason to create custom versions of these.
 
-"Address__CountryOption":https://spa-cdn-test.ecellar-api.com/1/docs/base/Address__CountryOption.html
-"Address__StateOption":https://spa-cdn-test.ecellar-api.com/1/docs/base/Address__StateOption.html
-"wrapper":https://spa-cdn-test.ecellar-api.com/1/docs/base/wrapper.html
+"Address__CountryOption":https://cdn.ecellar-rw.com/1/docs/base/Address__CountryOption.html
+"Address__StateOption":https://cdn.ecellar-rw.com/1/docs/base/Address__StateOption.html
+"wrapper":https://cdn.ecellar-rw.com/1/docs/base/wrapper.html
 
 h2. Campaign
 
 These are used for email campaign related functionality.
 
-"Unsubscribe":https://spa-cdn-test.ecellar-api.com/1/docs/campaign/Unsubscribe.html
-"UnsubscribeThankYou":https://spa-cdn-test.ecellar-api.com/1/docs/campaign/UnsubscribeThankYou.html
-"WebView":https://spa-cdn-test.ecellar-api.com/1/docs/campaign/WebView.html
+"Unsubscribe":https://cdn.ecellar-rw.com/1/docs/campaign/Unsubscribe.html
+"UnsubscribeThankYou":https://cdn.ecellar-rw.com/1/docs/campaign/UnsubscribeThankYou.html
+"WebView":https://cdn.ecellar-rw.com/1/docs/campaign/WebView.html
 
 h2. Cart
 
 These are used for shopping cart management.
 
-"GeneralCart":https://spa-cdn-test.ecellar-api.com/1/docs/cart/GeneralCart.html
-"GeneralCart__Product__Option":https://spa-cdn-test.ecellar-api.com/1/docs/cart/GeneralCart__Product__Option.html
-"GeneralCart__Product_A":https://spa-cdn-test.ecellar-api.com/1/docs/cart/GeneralCart__Product_A.html
-"GeneralCart__Product_B":https://spa-cdn-test.ecellar-api.com/1/docs/cart/GeneralCart__Product_B.html
-"GeneralCartEmpty":https://spa-cdn-test.ecellar-api.com/1/docs/cart/GeneralCartEmpty.html
-"GeneralCartRemove":https://spa-cdn-test.ecellar-api.com/1/docs/cart/GeneralCartRemove.html
-"MiniCart":https://spa-cdn-test.ecellar-api.com/1/docs/cart/MiniCart.html
+"GeneralCart":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart.html
+"GeneralCart__Product__Option":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product__Option.html
+"GeneralCart__Product_A":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product_A.html
+"GeneralCart__Product_B":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product_B.html
+"GeneralCartEmpty":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCartEmpty.html
+"GeneralCartRemove":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCartRemove.html
+"MiniCart":https://cdn.ecellar-rw.com/1/docs/cart/MiniCart.html
 
 h2. Checkout
 
 These are used for the checkout process. If you customize any of these, be sure to fully test your changes before putting them into production. The checkout process is a workflow and all of these templates work in concert to provide steps of the workflow.
 
-"Checkout__ProgressBar":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/Checkout__ProgressBar.html
-"CheckoutThankYou":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/CheckoutThankYou.html
-"CreateBillingAddress":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/CreateBillingAddress.html
-"CreatePaymentMethod":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/CreatePaymentMethod.html
-"CreateShippingAddress":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/CreateShippingAddress.html
-"DeletePaymentMethod":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/DeletePaymentMethod.html
-"DeleteShippingAddress":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/DeleteShippingAddress.html
-"EditBillingAddress":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/EditBillingAddress.html
-"EditShippingAddress":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/EditShippingAddress.html
-"OrderReview":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/OrderReview.html
-"OrderReview__CartItem":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/OrderReview__CartItem.html
-"OrderReview__ShipMethodOption":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/OrderReview__ShipMethodOption.html
-"ReplacePaymentMethod":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/ReplacePaymentMethod.html
-"SelectPaymentMethod":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/SelectPaymentMethod.html
-"SelectPaymentMethod__PaymentMethod":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/SelectPaymentMethod__PaymentMethod.html
-"SelectPickupLocation":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/SelectPickupLocation.html
-"SelectPickupLocation__Location":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/SelectPickupLocation__Location.html
-"SelectShippingAddress":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/SelectShippingAddress.html
-"SelectShippingAddress__Address":https://spa-cdn-test.ecellar-api.com/1/docs/checkout/SelectShippingAddress__Address.html
+"Checkout__ProgressBar":https://cdn.ecellar-rw.com/1/docs/checkout/Checkout__ProgressBar.html
+"CheckoutThankYou":https://cdn.ecellar-rw.com/1/docs/checkout/CheckoutThankYou.html
+"CreateBillingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/CreateBillingAddress.html
+"CreatePaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/CreatePaymentMethod.html
+"CreateShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/CreateShippingAddress.html
+"DeletePaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/DeletePaymentMethod.html
+"DeleteShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/DeleteShippingAddress.html
+"EditBillingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/EditBillingAddress.html
+"EditShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/EditShippingAddress.html
+"OrderReview":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview.html
+"OrderReview__CartItem":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem.html
+"OrderReview__ShipMethodOption":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__ShipMethodOption.html
+"ReplacePaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/ReplacePaymentMethod.html
+"SelectPaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPaymentMethod.html
+"SelectPaymentMethod__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPaymentMethod__PaymentMethod.html
+"SelectPickupLocation":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPickupLocation.html
+"SelectPickupLocation__Location":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPickupLocation__Location.html
+"SelectShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/SelectShippingAddress.html
+"SelectShippingAddress__Address":https://cdn.ecellar-rw.com/1/docs/checkout/SelectShippingAddress__Address.html
 
 h2. Core
 
 This is a core template and should generally not be customized.
 
-"OEPayform":https://spa-cdn-test.ecellar-api.com/1/docs/core/OEPayform.html
+"OEPayform":https://cdn.ecellar-rw.com/1/docs/core/OEPayform.html
 
 h2. Login
 
 These are used for customer sign in, sign out and other authentication related functions.
 
-"AccountFound":https://spa-cdn-test.ecellar-api.com/1/docs/login/AccountFound.html
-"CreateAccount":https://spa-cdn-test.ecellar-api.com/1/docs/login/CreateAccount.html
-"ForgotPassword":https://spa-cdn-test.ecellar-api.com/1/docs/login/ForgotPassword.html
-"ForgotPasswordComplete":https://spa-cdn-test.ecellar-api.com/1/docs/login/ForgotPasswordComplete.html
-"LocateAccount":https://spa-cdn-test.ecellar-api.com/1/docs/login/LocateAccount.html
-"Logout":https://spa-cdn-test.ecellar-api.com/1/docs/login/Logout.html
-"Presence":https://spa-cdn-test.ecellar-api.com/1/docs/login/Presence.html
-"ResetPassword":https://spa-cdn-test.ecellar-api.com/1/docs/login/ResetPassword.html
-"ResetPasswordComplete":https://spa-cdn-test.ecellar-api.com/1/docs/login/ResetPasswordComplete.html
+"AccountFound":https://cdn.ecellar-rw.com/1/docs/login/AccountFound.html
+"CreateAccount":https://cdn.ecellar-rw.com/1/docs/login/CreateAccount.html
+"ForgotPassword":https://cdn.ecellar-rw.com/1/docs/login/ForgotPassword.html
+"ForgotPasswordComplete":https://cdn.ecellar-rw.com/1/docs/login/ForgotPasswordComplete.html
+"LocateAccount":https://cdn.ecellar-rw.com/1/docs/login/LocateAccount.html
+"Logout":https://cdn.ecellar-rw.com/1/docs/login/Logout.html
+"Presence":https://cdn.ecellar-rw.com/1/docs/login/Presence.html
+"ResetPassword":https://cdn.ecellar-rw.com/1/docs/login/ResetPassword.html
+"ResetPasswordComplete":https://cdn.ecellar-rw.com/1/docs/login/ResetPasswordComplete.html
 
 h2. Notification
 
 These are used by the SPA core to render informative messages as needed; typically to notify a user if an error or an unexpected condition occurs.
 
-"drawer":https://spa-cdn-test.ecellar-api.com/1/docs/notify/drawer.html
-"drawer_item":https://spa-cdn-test.ecellar-api.com/1/docs/notify/drawer_item.html
-"inform":https://spa-cdn-test.ecellar-api.com/1/docs/notify/inform.html
+"drawer":https://cdn.ecellar-rw.com/1/docs/notify/drawer.html
+"drawer_item":https://cdn.ecellar-rw.com/1/docs/notify/drawer_item.html
+"inform":https://cdn.ecellar-rw.com/1/docs/notify/inform.html
 
 h2. Products
 
 These are used to render products and categories.
 
-"CategoryDetailList":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryDetailList.html
-"CategoryDetailList__Category":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryDetailList__Category.html
-"CategoryDetailList__Category_option1":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryDetailList__Category_option1.html
-"CategoryDetailList__Category_option2":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryDetailList__Category_option2.html
-"CategoryDetailList_option1":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryDetailList_option1.html
-"CategoryDetailList_option2":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryDetailList_option2.html
-"CategoryList":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryList.html
-"CategoryList__Category":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryList__Category.html
-"CategoryWithProducts":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryWithProducts.html
-"CategoryWithProducts__Option":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryWithProducts__Option.html
-"CategoryWithProducts__Product":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryWithProducts__Product.html
-"ProductDetail":https://spa-cdn-test.ecellar-api.com/1/docs/products/ProductDetail.html
-"ProductDetail__Option":https://spa-cdn-test.ecellar-api.com/1/docs/products/ProductDetail__Option.html
+"CategoryDetailList":https://cdn.ecellar-rw.com/1/docs/products/CategoryDetailList.html
+"CategoryDetailList__Category":https://cdn.ecellar-rw.com/1/docs/products/CategoryDetailList__Category.html
+"CategoryDetailList__Category_option1":https://cdn.ecellar-rw.com/1/docs/products/CategoryDetailList__Category_option1.html
+"CategoryDetailList__Category_option2":https://cdn.ecellar-rw.com/1/docs/products/CategoryDetailList__Category_option2.html
+"CategoryDetailList_option1":https://cdn.ecellar-rw.com/1/docs/products/CategoryDetailList_option1.html
+"CategoryDetailList_option2":https://cdn.ecellar-rw.com/1/docs/products/CategoryDetailList_option2.html
+"CategoryList":https://cdn.ecellar-rw.com/1/docs/products/CategoryList.html
+"CategoryList__Category":https://cdn.ecellar-rw.com/1/docs/products/CategoryList__Category.html
+"CategoryWithProducts":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts.html
+"CategoryWithProducts__Option":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts__Option.html
+"CategoryWithProducts__Product":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts__Product.html
+"ProductDetail":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail.html
+"ProductDetail__Option":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail__Option.html
 
 h2. Signup
 
@@ -153,26 +153,26 @@ These are used for various ways of creating a new customer account.
 
 Note: the templates used for joining a club are part of a workflow and work together to lead a user through the process. If you customize any of them, be sure to fully test the signup process.
 
-"CreateCustomer":https://spa-cdn-test.ecellar-api.com/1/docs/signup/CreateCustomer.html
-"CreateCustomerThankYou":https://spa-cdn-test.ecellar-api.com/1/docs/signup/CreateCustomerThankYou.html
-"JoinClub":https://spa-cdn-test.ecellar-api.com/1/docs/signup/JoinClub.html
-"JoinClub__ProgressBar":https://spa-cdn-test.ecellar-api.com/1/docs/signup/JoinClub__ProgressBar.html
-"JoinClubCreateBillingAddress":https://spa-cdn-test.ecellar-api.com/1/docs/signup/JoinClubCreateBillingAddress.html
-"JoinClubCreateCustomer":https://spa-cdn-test.ecellar-api.com/1/docs/signup/JoinClubCreateCustomer.html
-"JoinClubCreatePaymentMethod":https://spa-cdn-test.ecellar-api.com/1/docs/signup/JoinClubCreatePaymentMethod.html
-"JoinClubCreateShippingAddress":https://spa-cdn-test.ecellar-api.com/1/docs/signup/JoinClubCreateShippingAddress.html
-"JoinClubReview":https://spa-cdn-test.ecellar-api.com/1/docs/signup/JoinClubReview.html
-"JoinClubReview__AccountInfo":https://spa-cdn-test.ecellar-api.com/1/docs/signup/JoinClubReview__AccountInfo.html
-"JoinClubReview__BillingAddress":https://spa-cdn-test.ecellar-api.com/1/docs/signup/JoinClubReview__BillingAddress.html
-"JoinClubReview__PaymentMethod":https://spa-cdn-test.ecellar-api.com/1/docs/signup/JoinClubReview__PaymentMethod.html
-"JoinClubReview__ShippingAddress":https://spa-cdn-test.ecellar-api.com/1/docs/signup/JoinClubReview__ShippingAddress.html
-"JoinClubSelectTier":https://spa-cdn-test.ecellar-api.com/1/docs/signup/JoinClubSelectTier.html
-"JoinClubSelectTier__Tier":https://spa-cdn-test.ecellar-api.com/1/docs/signup/JoinClubSelectTier__Tier.html
-"JoinClubThankYou":https://spa-cdn-test.ecellar-api.com/1/docs/signup/JoinClubThankYou.html
-"JoinList":https://spa-cdn-test.ecellar-api.com/1/docs/signup/JoinList.html
-"JoinList__TagMultiple":https://spa-cdn-test.ecellar-api.com/1/docs/signup/JoinList__TagMultiple.html
-"JoinList__TagMultiple__Choice":https://spa-cdn-test.ecellar-api.com/1/docs/signup/JoinList__TagMultiple__Choice.html
-"JoinList__TagSingle":https://spa-cdn-test.ecellar-api.com/1/docs/signup/JoinList__TagSingle.html
-"JoinList__TagSingle__Choice":https://spa-cdn-test.ecellar-api.com/1/docs/signup/JoinList__TagSingle__Choice.html
-"JoinListThankYou":https://spa-cdn-test.ecellar-api.com/1/docs/signup/JoinListThankYou.html
+"CreateCustomer":https://cdn.ecellar-rw.com/1/docs/signup/CreateCustomer.html
+"CreateCustomerThankYou":https://cdn.ecellar-rw.com/1/docs/signup/CreateCustomerThankYou.html
+"JoinClub":https://cdn.ecellar-rw.com/1/docs/signup/JoinClub.html
+"JoinClub__ProgressBar":https://cdn.ecellar-rw.com/1/docs/signup/JoinClub__ProgressBar.html
+"JoinClubCreateBillingAddress":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateBillingAddress.html
+"JoinClubCreateCustomer":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateCustomer.html
+"JoinClubCreatePaymentMethod":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreatePaymentMethod.html
+"JoinClubCreateShippingAddress":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateShippingAddress.html
+"JoinClubReview":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview.html
+"JoinClubReview__AccountInfo":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview__AccountInfo.html
+"JoinClubReview__BillingAddress":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview__BillingAddress.html
+"JoinClubReview__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview__PaymentMethod.html
+"JoinClubReview__ShippingAddress":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview__ShippingAddress.html
+"JoinClubSelectTier":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubSelectTier.html
+"JoinClubSelectTier__Tier":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubSelectTier__Tier.html
+"JoinClubThankYou":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubThankYou.html
+"JoinList":https://cdn.ecellar-rw.com/1/docs/signup/JoinList.html
+"JoinList__TagMultiple":https://cdn.ecellar-rw.com/1/docs/signup/JoinList__TagMultiple.html
+"JoinList__TagMultiple__Choice":https://cdn.ecellar-rw.com/1/docs/signup/JoinList__TagMultiple__Choice.html
+"JoinList__TagSingle":https://cdn.ecellar-rw.com/1/docs/signup/JoinList__TagSingle.html
+"JoinList__TagSingle__Choice":https://cdn.ecellar-rw.com/1/docs/signup/JoinList__TagSingle__Choice.html
+"JoinListThankYou":https://cdn.ecellar-rw.com/1/docs/signup/JoinListThankYou.html
 

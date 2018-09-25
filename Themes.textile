@@ -42,7 +42,7 @@ The @.ecp-component@ class is a core class. The @.ecp_CategoryWithProducts@ clas
 
 Component classes are prefixed with @ecp_@, followed by the name of the template that they are styling. For example, this template:
 
-bq. "CategoryWithProducts":https://spa-cdn-test.ecellar-api.com/1/docs/products/CategoryWithProducts.html
+bq. "CategoryWithProducts":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts.html
 
 Has the @ecp_CategoryWithProducts@ class in it's outermost HTML element. We can use the @.ecp_CategoryWithProducts@ class to provide component-specific styling.
 
@@ -69,11 +69,11 @@ h2. Theme Files
 
 We minify our CSS theme file for use by your site. For example: 
 
-bq. "ecp-theme.css":https://spa-cdn-test.ecellar-api.com/1/css/ecp-theme.css
+bq. "ecp-theme.css":https://cdn.ecellar-rw.com/1/css/ecp-theme.css
 
 If you want to, you can run that through a "CSS beautifier" to view a more readable version of the CSS. However, the minify process also strips out all comments from our original .css files. Because of that, we have also made our source CSS available here:
 
-bq. "ecp-theme.css source":https://spa-cdn-test.ecellar-api.com/1/docs/css/ecp-theme.css
+bq. "ecp-theme.css source":https://cdn.ecellar-rw.com/1/docs/css/ecp-theme.css
 
 h2. Additional Notes
 
@@ -83,7 +83,7 @@ bc. .ecp-ui-block {
     background: url('../img/block_spinner_32.gif') 50% 50% no-repeat rgba(0,0,0,0.45);
   }
 
-bq. "View the file":https://spa-cdn-test.ecellar-api.com/1/img/block_spinner_32.gif
+bq. "View the file":https://cdn.ecellar-rw.com/1/img/block_spinner_32.gif
 
 The theme does not have any other image files.
 
