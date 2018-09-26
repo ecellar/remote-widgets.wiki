@@ -167,8 +167,11 @@ See our [[Pre Launch]] page to learn more.
 
 h2. You May Also Be Interested In
 
-[[Themes]]
-[[Content]]
 [[HTML Templates]]
+[[Custom Templates]]
+[[Template Directory]]
+[[Content]]
+[[Custom Messages]]
+[[Themes]]
 [[Initialization Options]]
 
