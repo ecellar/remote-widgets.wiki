@@ -1,36 +1,14 @@
 h2. Overview
 
-The eCellar Remote Widgets system uses a combination of [[HTML Templates]] and JSON-based [[Content]] to render English language wording seen by your site visitor.
+The eCellar Remote Widgets system comes with a complete set of English-language [[Content]] files that contain individual messages that are display to your site visitor. Messages are used for all wording that does not come from the winery's database.
 
-You may:
+You may customize any of the messages, add messages of your own, and create translations for other languages.
 
-- Customize the wording.
-- Create new content definitions.
-- Translate content to other languages.
+h2. JSON Data
 
-h2. Placeholders
+All messages are contained in sets of JSON-formatted data, one set for each Widget name (widget names are used for grouping messages and HTML Templates in the Remote Widget system). Message sets are loaded as needed by the SPA.
 
-HTML templates include curly-braced content placeholders like this:
-
-bc. {message:ProductDetail/AddToCartButton}
-
-The part after the colon is a key to JSON content in our content files. The SPA uses the key to get the content to replace the placeholder with.
-
-bq. To learn more about placeholders, see our [[Content]] page.
-
-h2. Custom Wording
-
-To replace our wording with your own, you will need to:
-
-# Know the widget name and key for each message that you want to replace.
-# Prepare your replacement messages.
-# Initialize the SPA with the addTemplates option.
-
-h3. Locating Keys
-
-The most sure-fire way to find a key is to get it from the template that is used to render the message. Use the [[Template Directory]] to find the template.
-
-You can also look in our content files, organized by widget name:
+Our current message sets are:
 
 "Account":https://cdn.ecellar-rw.com/1/docs/messages/messages-account.json.html
 "Campaign":https://cdn.ecellar-rw.com/1/docs/messages/messages-campaign.json.html
@@ -40,17 +18,76 @@ You can also look in our content files, organized by widget name:
 "Products":https://cdn.ecellar-rw.com/1/docs/messages/messages-products.json.html
 "Signup":https://cdn.ecellar-rw.com/1/docs/messages/messages-signup.json.html
 
-You will need to know the widget name and key for each message that you want to replace.
+To customize messages, it will be helpful for you to understand how each message set is structured. In general, you will see something like this:
 
-h3. Prepare your messages
+bc. {
+  "en": {
+    "epub": {
+      "products": {
+        "CategoryDetailList": {
+          "ViewCategoriesLink": "View Categories",
+          "ViewProductsLink": "View Wines",
+        },
+        "CategoryWithProducts": {
+          "AddToCartButton": "Add To Cart",
+          "AddMoreToCartButton": "Add More To Cart",
+ 
+etc...
 
-TODO: to be continued...
+The JSON begins with an opening bracket:
 
-h3. Initialize the SPA
+bc. { 
 
-TODO: add info about the @addMessages@ option...
+Followed by a locale code: ("en" is US English)
 
+bc. "en": {
 
+Then a container name that is used internally:
 
+bc. "epub": {
+
+Then a widget name, in lower case:
+
+bc. "products": {
+
+And then one or more template names, with nested message keys and values:
+
+bc. "CategoryDetailList": {
+  "ViewCategoriesLink": "View Categories",
+  "ViewProductsLink": "View Wines",
+},
+"CategoryWithProducts": {
+  "AddToCartButton": "Add To Cart",
+  "AddMoreToCartButton": "Add More To Cart",
+
+etc... ending with appropriate closing brackets.
+
+h2. HTML Placeholders
+
+Templates include placeholders that are configured to instruct the SPA to replace the placeholder with the value from a message key. For example, a template in the Products widget may include something like this:
+
+bc. {message:ProductDetail/AddToCartButton}
+
+Which will result in the SPA loading this message:
+
+bc. {
+  "en": {
+    "epub": {
+      "products": {
+        "ProductDetail": {
+          "AddToCartButton": "Add To Cart"
+        }
+      }
+    }
+  }
+}
+
+Because it is at this JSON path: 
+
+|/en|The current locale|
+|/epub|Used internally|
+|/products|The template's widget name, in lower case|
+|/ProductDetail|The template name|
+|/AddToCartButton|The message key|
 
 
