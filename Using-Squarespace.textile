@@ -2,7 +2,7 @@ h2. Overview
 
 "Squarespace":https://www.squarespace.com/ is a proprietary system for creating and hosting web sites. Sites are managed via a user interface supplied by Squarespace. 
 
-If your site is a Squarespace site, we recommend that you read our [[Getting Started]] page and then return here for tips about integrating the SPA into your site.
+If your site is a Squarespace site, we recommend that you read our [[Getting Started]] page and then returning here for tips about integrating the SPA into your site.
 
 Note: Adding Remote Widgets to your site requires using some javascript in Squarespace "code blocks". Code blocks are a premium feature, available in business plans.
 
