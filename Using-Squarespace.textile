@@ -10,10 +10,10 @@ h2. A page for the SPA
 
 If you have not created a page for the SPA yet, here's how:
 
-# Go to the Pages section of the admin area
-# In the NOT LINKED area of the left nav, click the + icon
+# Go to the Pages section of the admin area.
+# In the NOT LINKED area of the left nav, click the + icon.
 # In the CREATE NEW PAGE popup that opens, click Page. You should then see controls for editing your new page.
-# Enter a page title, for example "SPA"
+# Enter a page title, for example "SPA".
 # Select a layout for your page. The Remote Widgets will be going in the "main" area of whatever layout you use.
 # Click the START EDITING button.
 
@@ -99,10 +99,10 @@ To add a deep link to your main navigation menu:
 
 # Go to the Pages section of the admin area.
 # Click the + icon next to MAIN NAVIGATION.
-# In the CREATE NEW PAGE popup, click on LINK. The CONFIGURE LINK popup will appear
+# In the CREATE NEW PAGE popup, click on LINK. The CONFIGURE LINK popup will appear.
 # Enter a link title (for example "Join List").
 # Click on "Click to add URL..."
-# Select "External" (link type)
+# Select "External" (link type).
 # Enter a relative link to your SPA instance, plus a query string for the view that you want to have load when the link is clicked. For example: @/store/?view=joinlist@.
 # Click the SAVE button.
 
