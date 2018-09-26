@@ -12,7 +12,7 @@ h2. What You Need
 
 To get started, you will first need to contact us to obtain access to Remote Widgets.
 
-You can contact us at 866-575-4500.
+You can call us at 866-575-4500.
 
 You will also need certain permissions to modify your web site. If you are using a CMS, like Squarespace or WordPress, you will need admin access. If you are working with a 100% custom site, you will need rights to add and modify files.
 
