@@ -68,7 +68,7 @@ Templates include placeholders that are configured to instruct the SPA to replac
 
 bc. {message:ProductDetail/AddToCartButton}
 
-Which will result in the SPA loading the message "Add To Cart" from here:
+Which will result in the SPA loading the message "Add To Cart" from here ...
 
 bc. {
   "en": {
@@ -82,7 +82,7 @@ bc. {
   }
 }
 
-because the message key is at this JSON path: 
+... because the message key is at this JSON path: 
 
 |/en|The current locale|
 |/epub|Used internally|
