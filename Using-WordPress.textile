@@ -8,6 +8,8 @@ WordPress has a robust 3rd party plugin ecosystem. As a result, there can be man
 
 h2. A Page for the SPA
 
-You must create...
+If you have not created a page for the SPA yet, here's how:
+
+
 
 
