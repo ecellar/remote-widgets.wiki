@@ -90,4 +90,41 @@ Because it is at this JSON path:
 |/ProductDetail|The template name|
 |/AddToCartButton|The message key|
 
+h2. Custom Messages
 
+You will use the SPA @addMessages@ initialization option to specify your custom messages. The option accepts an array of items and each item may be either a URL containing JSON data or a JSON object.
+
+bq. See the [[Initialization Options]] page for details.
+
+To prepare your JSON data, first figure out which key(s) you want to create custom messages for, then create some JSON that adheres to the structure described above.
+
+Worth noting: you can combined keys from different widgets into one JSON object. For example, this contains a key for a message in the "products" widget and a key for a message in the "cart" widget:
+
+bc. {
+  "en": {
+    "epub": {
+      "products": {
+        "ProductDetail": {
+          "AddToCartButton": "Add-to-Cart"
+        }
+      },
+      "cart": {
+        "GeneralCart": {
+          "Title": "Your Shopping Cart"
+        }
+      }
+    }
+  }
+}
+
+You now have two options:
+
+1. Pass the JSON above to your @addTemplates@ option as one of its array items.
+
+or
+
+2. Save it as a .json file, upload it to your site and pass the URL to @addTemplates as one of it's array items.
+
+Or you can do both: it's up to you. Do whatever works best for you. If you are only customizing a few messages, or testing some individual wording changes, you may want to pass a JSON object. If you have a lot of custom messages, you may find that it's best to put them in one or more .json files.
+
+Note: if you use files, the file names do not matter. The SPA just needs to know the URL for each one.
