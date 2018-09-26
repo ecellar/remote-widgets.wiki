@@ -151,11 +151,23 @@ bc. {
   }
 }
 
-bq. TIP: As a general practice, you should not put any custom wording directly into templates. Use a placeholder and message key so that your markup and messages remain separated. Doing so will also allow your messages to be created in other languages and automatically utilize the internationalization features of the SPA.
+bq. TIP: As a general practice, you should not put any custom wording directly into templates. Use placeholders and message keys to keep your markup and messages separated. If you keep your messages separate, they will also work with the SPA's locale functionality.
 
-h2. Translations/Internationalization
+h2. Localization
 
-TODO: Description coming soon!
+By default, all messages in the SPA are in English. You may create localized versions of any message (or all messages, if you're ambitious!) in the same way that you create customized English versions.
+
+The only difference is that instead of using this in your JSON data:
+
+bq. "en": {
+
+You would use the localization code for your desired locale. For example, for the French version of a message you would use:
+
+bq. "fr": {
+
+When the SPA renders messages, it will take the current locale into consideration. If a message key is not available for the current locale, it will display the "en" version.
+
+For more information about locales, please read about the @setLocale@ and @addLocales@ options on our [[Initialization Options]] page.
 
 
 
