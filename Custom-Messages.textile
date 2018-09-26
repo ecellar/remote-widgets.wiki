@@ -127,4 +127,37 @@ or
 
 Or you can do both: it's up to you. Do whatever works best for you. If you are only customizing a few messages, or testing some individual wording changes, you may want to pass a JSON object. If you have a lot of custom messages, you may find that it's best to put them in one or more .json files.
 
-Note: if you use files, the file names do not matter. The SPA just needs to know the URL for each one.
+Note: if you use files, the file names do not matter: the SPA just needs to know the URL for each one.
+
+h2. Adding Messages
+
+If you are creating [[Custom Templates]] you may find the need to add placeholders for content that does not already exist in the [[Content]] files. You may do so using the same technique that is describe above for custom messages, but instead of using key names that already exist, you can create your own.
+
+Be sure that the key in your placeholder matches your newly created key. For example, if you have this in your template:
+
+bc. {message:ProductDetail/SpecialOffer}
+
+Then you would want to have the same key in your JSON object:
+
+bc. {
+  "en": {
+    "epub": {
+      "products": {
+        "ProductDetail": {
+          "SpecialOffer": "Order this weekend and receive two complimentary tickets to our harvest festival."
+        }
+      }
+    }
+  }
+}
+
+bq. TIP: As a general practice, you should not put any custom wording directly into templates. Use a placeholder and message key so that your markup and messages remain separated. Doing so will also allow your messages to be created in other languages and automatically utilize the internationalization features of the SPA.
+
+h2. Translations/Internationalization
+
+TODO: Description coming soon!
+
+
+
+
+
