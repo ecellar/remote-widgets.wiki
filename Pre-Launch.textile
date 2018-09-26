@@ -46,7 +46,7 @@ bq. TIP: If a product is not appearing where you expect it to be in your site, c
 
 h3. Slugs
 
-The SPA uses "slugs" to fetch products and categories from the winery database. A slug is a name that acts as a unique id for a product or category. Every product and category used by your site must have a slug given to it in the ACP.
+The SPA uses "slugs" to fetch products and categories from the winery database. A slug is a name that acts as a unique id for a product or category. Every product and category used by your site must have a slug provided for it in the ACP.
 
 The SPA uses slugs in URLs. For example, if you have a category named "Red Wine" and the slug for it is @red-wine@, the URL to a display the categories under Red Wine would be something like this:
 
