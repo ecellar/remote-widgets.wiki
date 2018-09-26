@@ -82,7 +82,7 @@ bc. {
   }
 }
 
-Because it is at this JSON path: 
+because the message key is at this JSON path: 
 
 |/en|The current locale|
 |/epub|Used internally|
