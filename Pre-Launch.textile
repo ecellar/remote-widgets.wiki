@@ -40,7 +40,7 @@ A product may be assigned to one or more bottom-level categories. A bottom-level
 
 For example, a @2017 Chardonnay@ may be assigned to the @Wine > Current Releases@ category and to the @Wine > White Wines > Chardonnay@ category.
 
-In the example above the @Red Wines@ category is not a bottom-level category, because it has categories below it (Cabernet Sauvignon, Merlot, etc). Products assigned to that category would not appear in your site. They would have to be assigned to a bottom-level category.
+In the example above the @Red Wines@ category is not a bottom-level category, because it has categories below it (Cabernet Sauvignon, Merlot, etc). Products assigned to that category would not appear in your site.
 
 bq. TIP: If a product is not appearing where you expect it to be in your site, check it's category assignments.
 
