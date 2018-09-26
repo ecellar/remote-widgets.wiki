@@ -1,3 +1,13 @@
 h2. Overview
 
-If you are using WordPress for your site...
+If you are using WordPress for your site and would like to use the WordPress admin UI to add Remote Widgets, please review our [[Getting Started]] page and then returning here for tips.
+
+h2. Many Ways To Do Things
+
+WordPress has a robust 3rd party plugin ecosystem. As a result, there can be many different ways to accomplish any given task. Below you will find one way to integrate the Remote Widgets SPA.
+
+h2. A Page for the SPA
+
+You must create...
+
+
