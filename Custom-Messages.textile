@@ -131,7 +131,7 @@ Note: if you use files, the file names do not matter: the SPA just needs to know
 
 h2. Adding Messages
 
-If you are creating [[Custom Templates]] you may find the need to add placeholders for content that does not already exist in the [[Content]] files. You may do so using the same technique that is describe above for custom messages, but instead of using key names that already exist, you can create your own.
+If you are creating [[Custom Templates]] you may find the need to add placeholders for messages that are not already in the [[Content]] files. You may do so using the same technique that is describe above for custom messages, but instead of using key names that already exist, you can create your own.
 
 Be sure that the key in your placeholder matches your newly created key. For example, if you have this in your template:
 
