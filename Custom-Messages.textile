@@ -2,7 +2,7 @@ h2. Overview
 
 The eCellar Remote Widgets system comes with a complete set of English-language [[Content]] files that contain individual messages for display to your site visitor. Messages are used for all wording that does not come from the winery's database.
 
-You may customize any message, add messages of your own, and create translations for other languages.
+You may customize any message, add messages of your own and create translations for other languages.
 
 h2. JSON Data
 
