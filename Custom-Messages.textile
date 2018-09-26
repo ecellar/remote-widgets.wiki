@@ -68,7 +68,7 @@ Templates include placeholders that are configured to instruct the SPA to replac
 
 bc. {message:ProductDetail/AddToCartButton}
 
-Which will result in the SPA loading this message:
+Which will result in the SPA loading the message @Add To Cart@:
 
 bc. {
   "en": {
