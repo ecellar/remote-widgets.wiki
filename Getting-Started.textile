@@ -167,10 +167,8 @@ See our [[Pre Launch]] page to learn more.
 
 h2. You May Also Be Interested In
 
-[[Initialization Options]]
-[[Custom Templates]]
-[[HTML Templates]]
-[[Template Directory]]
 [[Themes]]
 [[Content]]
+[[HTML Templates]]
+[[Initialization Options]]
 
