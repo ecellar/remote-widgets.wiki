@@ -8,7 +8,42 @@ WordPress has a robust 3rd party plugin ecosystem. As a result, there can be man
 
 h2. A Page for the SPA
 
-If you have not created a page for the SPA yet, here's how:
+If you have not created a page for the SPA yet, here’s how:
+
+# Go to the Pages section of the admin area.
+# Click the "Add New" button.
+# Leave the page title blank (we'll explain this later).
+# Make sure that the content area's "Text" tab is selected.
+
+Add this markup to the content area:
+
+bc. <div data-ecp-minicart></div>
+<div data-ecp-presence></div>
+<div data-ecp-wrapper="true" class="ecp-wrapper"></div>
+
+As described in [[Getting Started]], these empty @div@'s will get populated with content by the SPA. You may actually put these anywhere that you want on your page, but to get started, let's just go with this.
+
+Review the rest of your page settings (they may vary based on your WordPress template).
+
+Look for a field to enter a "Slug" for your page. Enter something like "store" there and remember what you entered. It will act as the "root" for this instance of the SPA. You will need to use the same name for the @pathRoot@ in your SPA [[Initialization Options]].
+
+Save your page by clicking the "Publish" button.
+
+h2. Add Code
+
+You will now need to add:
+
+# One @<link>@ tag and one @<script>@ tag to the HTML head area of your page.
+# One @<script>@ tag to the bottom of of the HTML body area of your page.
+
+We have found a WordPress plugin that will provide a way for you to do that:
+
+"CSS & Javascript Toolbox":https://css-javascript-toolbox.com/
+
+
+
+
+
 
 
 
