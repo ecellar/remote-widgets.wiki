@@ -1,6 +1,6 @@
 h2. Overview
 
-If you are able to directly edit the HTML files (or templates) of your site and/or are already familiar with Remote Widgets, here's quick guide for getting the SPA up and running.
+If you are able to directly edit the HTML files (or templates) of your site or are already familiar with Remote Widgets, here's quick guide for setting up an instance of the SPA.
 
 bq. For more for detailed information, see our [[Getting Started]] page.
 
