@@ -38,14 +38,43 @@ We have found a WordPress plugin that will provide a way for you to do that:
 
 "CSS & Javascript Toolbox":https://css-javascript-toolbox.com/
 
-The following instructions are for using that plugin. Install it if you have not, then open it.
+The following instructions are for using that plugin.
 
-First, add a code block for the @<link>@ for our default theme:
+*First, add a code block for the @<link>@ for our default theme:*
 
 # Click the "New Code Block" button.
 # A "Create New Code Block" popup will open.
-# Give it a name like "SPA Theme"
-# .... 
+# Give it a name like "ecp-theme".
+# Check the "Activate" checkbox.
+# Select "Header" in the "Location Hook" dropdown.
+# Select "Last Block" in the "Initial Block Position" dropdown.
+# Click the "Create" button.
+
+You will now see a new block on the main page. In the content area, add this:
+
+bc. <link rel="stylesheet" type="text/css" href="https://cdn.ecellar-rw.com/1/css/ecp-theme.css" lazyload />
+
+To the right of the content area you will see some tabs. Open the "Page" tab and check the checkbox next to the name of the page that you made for the SPA.
+
+Click the Save button to save the code block.
+
+*Now add a code block for your SPA initialization options:*
+
+Add a new code block the same way that you added the first code block, but give it a name like "ecp-options".
+
+In the main content area for the code block, add this:
+
+bc. <script>
+  epubOptions = {
+    APIKey: '<provided by eCellar>',
+    initQueryString: true,
+    pathRoot: '/<the WordPress URL Slug for your page>/'
+  }
+</script>
+
+In the "Page" tab for the block, check the checkbox next to the name of the page that you made for the SPA.
+
+Click the Save button to save the code block.
 
 
 
