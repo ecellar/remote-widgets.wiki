@@ -66,7 +66,7 @@ Make sure that the last @<script>@ tag is after all of the divs.
 
 h2. To learn more
 
-Please browse the rest of our documentation wiki.
+Please see the other pages in this wiki.
 
 If you have unanswered questions, visit the "eCellar Remote Widgets Forum":https://rw-forum.ecellar1.com/.
 
