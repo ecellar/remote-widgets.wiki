@@ -111,6 +111,7 @@ You may now want to visit one of these pages:
 [[Getting Started]]
 [[Pre Launch]]
 [[Initialization Options]]
+[[URL Rewrites]]
 
 
 
