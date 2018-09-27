@@ -1,0 +1,76 @@
+h2. Overview
+
+If you are able to directly edit the HTML files (or templates) of your site and/or are already familiar with Remote Widgets, here's quick guide for getting the SPA up and running.
+
+bq. For more for detailed information, see our [[Getting Started]] page.
+
+h2. Create a page for the SPA
+
+Add a page to your site at the URL that you would like to use as the "root" for the SPA. For example:
+
+bq. /store/index.html
+
+Include all of your site's usual trimmings (header, footer, sidebar, etc), and leave the main content area empty. Views from the SPA will be loaded there.
+
+Add these to the @<head>@ section of the page:
+
+bc. <link rel="stylesheet" type="text/css" href="https://cdn.ecellar-rw.com/1/css/ecp-theme.css" lazyload 
+
+bc. <script>
+    epubOptions = {
+      APIKey: '<supplied to you by eCellar>',
+      initQueryString: true,
+      pathRoot: '<path to your new page>'
+    }
+  </script>
+
+Add these @<div>@ elements to the @<body>@ section of the page:
+
+bc. <div data-ecp-minicart></div>
+<div data-ecp-presence></div>
+<div data-ecp-wrapper="true" class="ecp-wrapper"></div>
+
+Add this @<script>@ element to the end of the @<body>@ section of the page:
+
+bc. <script src="https://cdn.ecellar-rw.com/js/loader.js"></script>
+
+Save your page.
+
+h2. Test the SPA
+
+The SPA will now be running in "query string mode", because we used @initQueryString: true@ in your epubOptions. When in this mode, the SPA loads views as directed by a @view@ parameter in the query string.
+
+To verify that the SPA is working, load your new page with @?view=joinlist@ tacked onto the end of the page URL.
+
+For example:
+
+bc. https://<www.yoursite.com>/store/index.html?view=joinlist
+
+If the SPA is working in your page, you will see:
+
+- a small bit of empty cart information
+- a link for signing in
+- a form for joining the mailing list
+
+*If you don't see those things:*
+
+A. Check your epubOptions:
+
+1. The value for @APIKey@ should match what eCellar has provided for you, in quotes.
+2. The value for @initQueryString@ should be @true@ with no quotes around it.
+3. The value for @pathRoot@ should match the path to your page.
+
+B. Check your divs: make sure that they are copies of the examples above.
+
+C. Make sure that the last @<script>@ tag is after all of the divs.
+
+h2. To learn more
+
+See our [[Getting Started]] page. If you still have questions, visit the "eCellar Remote Widgets Forum":https://rw-forum.ecellar1.com/.
+
+
+
+
+
+
+
