@@ -76,8 +76,41 @@ In the "Page" tab for the block, check the checkbox next to the name of the page
 
 Click the Save button to save the code block.
 
+*Lastly, add a code block for the SPA loader script:*
 
+This one is a little different than the others, because it has to be told to render code in the body area of your page.
 
+# Click the "New Code Block" button.
+# A "Create New Code Block" popup will open.
+# Give it a name like "ecp-loader".
+# Check the "Activate" checkbox.
+# Select "Footer" in the "Location Hook" dropdown.
+# Select "Last Block" in the "Initial Block Position" dropdown.
+# Click the "Create" button.
+
+In the main content area for the code block, add this:
+
+bc. <script src="https://cdn.ecellar-rw.com/js/loader.js"></script>
+
+In the "Page" tab for the block, check the checkbox next to the name of the page that you made for the SPA.
+
+Click the Save button to save the code block.
+
+h2. Test Your Page
+
+You should now be able to go to your page and load one of the views from the SPA.
+
+For example, if your page is at @https://<www.yoursite.com>/store/@, add @?view=joinlist@ to the end of that and try loading it. Like this:
+
+bc. https://<www.yoursite.com>/store/?view=joinlist
+
+If that works, great! You're on your way!
+
+You may now want to visit one of these pages:
+
+[[Getting Started]]
+[[Pre Launch]]
+[[Initialization Options]]
 
 
 
