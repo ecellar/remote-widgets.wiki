@@ -10,7 +10,7 @@ If you have not created a page for the SPA yet, here’s how:
 
 # Go to the Pages section of the admin area.
 # Click the "Add New" button.
-# Leave the page title blank (we'll explain this later).
+# Enter a page title (or leave it blank).
 # Make sure that the content area's "Text" tab is selected.
 
 Add this markup to the content area:
@@ -38,6 +38,14 @@ We have found a WordPress plugin that will provide a way for you to do that:
 
 "CSS & Javascript Toolbox":https://css-javascript-toolbox.com/
 
+The following instructions are for using that plugin. Install it if you have not, then open it.
+
+First, add a code block for the @<link>@ for our default theme:
+
+# Click the "New Code Block" button.
+# A "Create New Code Block" popup will open.
+# Give it a name like "SPA Theme"
+# .... 
 
 
 
