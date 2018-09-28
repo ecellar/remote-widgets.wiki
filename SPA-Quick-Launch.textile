@@ -66,7 +66,7 @@ Make sure that the last @<script>@ tag is after all of the divs.
 
 h2. To learn more
 
-Please see these or other pages
+Please see these or other pages:
 
 [[Getting Started]]
 [[Using SquareSpace]]
