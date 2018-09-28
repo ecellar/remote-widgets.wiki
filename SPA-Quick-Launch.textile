@@ -69,6 +69,8 @@ h2. To learn more
 You may find these of value:
 
 [[Getting Started]]
+[[Pre Launch]]
+[[Initialization Options]]
 [[Using SquareSpace]]
 [[Using WordPress]]
 
