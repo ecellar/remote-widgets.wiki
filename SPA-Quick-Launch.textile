@@ -38,9 +38,9 @@ Save your page.
 
 h2. Test It
 
-Because we used @initQueryString: true@ in the epubOptions, the SPA will load views as directed by a @view@ parameter in a query string passed to your page.
+We used @initQueryString: true@ in the epubOptions. That instructs the SPA to load views based on a query string passed to your page with a @view@ parameter and value.
 
-To test the SPA, add @?view=joinlist@ to the URL of your page and navigate to it in a browser.
+Add @?view=joinlist@ to the full URL for your page and navigate to it in a browser.
 
 For example:
 
