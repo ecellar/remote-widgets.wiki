@@ -67,19 +67,11 @@ For example, if your page is at @https://<www.yoursite.com>/store/@, add @?view=
 
 bc. https://<www.yoursite.com>/store/?view=joinlist
 
-If that works, great! You're on your way!
+If that works, great! For additional information about loading different views, creating links in your site and more, please see the "Test Your Page":https://github.com/ecellar/remote-widgets/wiki/Getting-Started#test-your-page section of our Getting Started page.
 
-You may now want to visit one of these pages:
+Also see our [[Pre Launch]] page for details about setting up data for display in your site.
 
-[[Getting Started]]
-[[Pre Launch]]
-[[Initialization Options]]
-
-h2. Additional Information
-
-We've learned a few things about Squarespace that may be good to be aware of.
-
-***
+h2. Additional Squarespace Information
 
 We do not recommend adding any of the Remote Widget code to ALL of the pages in your site. It's best to keep all of the SPA-related stuff in pages that are designed for their use.
 
