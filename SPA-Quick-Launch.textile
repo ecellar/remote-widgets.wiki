@@ -36,11 +36,11 @@ bc. <script src="https://cdn.ecellar-rw.com/js/loader.js"></script>
 
 Save your page.
 
-h2. Test the SPA
+h2. Test It
 
 Because we used @initQueryString: true@ in the epubOptions, the SPA will load views as directed by a @view@ parameter in a query string passed to your page.
 
-To verify that the SPA is working, add @?view=joinlist@ to the URL of your page and navigate to it in your browser.
+To test the SPA, add @?view=joinlist@ to the URL of your page and navigate to it in a browser.
 
 For example:
 
@@ -66,9 +66,13 @@ Make sure that the last @<script>@ tag is after all of the divs.
 
 h2. To learn more
 
-Please see the other pages in this wiki.
+Please see these or other pages
 
-If you have unanswered questions, visit the "eCellar Remote Widgets Forum":https://rw-forum.ecellar1.com/.
+[[Getting Started]]
+[[Using SquareSpace]]
+[[Using WordPress]]
+
+If you are unable to find answers, visit the "eCellar Remote Widgets Forum":https://rw-forum.ecellar1.com/.
 
 
 
