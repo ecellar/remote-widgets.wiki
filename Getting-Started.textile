@@ -68,7 +68,7 @@ bc. <script src="https://cdn.ecellar-rw.com/js/loader.js"></script>
 
 Save your changes.
 
-*5.* Test the page:
+h2. Test Your Page
 
 Let's say that your page url is:
 
