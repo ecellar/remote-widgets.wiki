@@ -72,7 +72,7 @@ Please see these or other pages:
 [[Using SquareSpace]]
 [[Using WordPress]]
 
-If you are unable to find answers, visit the "eCellar Remote Widgets Forum":https://rw-forum.ecellar1.com/.
+If you still have questions, visit the "eCellar Remote Widgets Forum":https://rw-forum.ecellar1.com/.
 
 
 
