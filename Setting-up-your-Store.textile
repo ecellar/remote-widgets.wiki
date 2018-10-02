@@ -12,7 +12,7 @@ For your store, you will need to:
 
 2. Learn how to create URLS for displaying category lists, product lists and product details.
 
-3. Decide on a URL that will act as your store's "entry point". You will need to provide that URL to use so that buttons like "Continue Shopping" in various views will automatically go to your store's main entry point.
+3. Decide on a URL that will act as your store's "entry point". You will need to provide that URL to us (eCellar) so that buttons like "Continue Shopping" in various views will automatically go to your store's main entry point.
 
 4. Decide on which of your own site templates to use as a wrapper for your store.
 
@@ -20,7 +20,20 @@ For your store, you will need to:
 
 The guide below will explain each of these things in some detail.
 
-h2. Products and Categories
+h2. Viewing Products and Categories
 
-....
+The SPA provides a set of views that can display products and categories in your store. Each view can be loaded by passing a specific query string to the SPA.
 
+The view names are:
+
+|categories|Shows a list of sub categories for a category.|
+|products|Shows a list of products in a category.|
+|product|Shows detail for a single product.|
+
+Each of those view names must also be passed a product or category "slug" that the SPA will use to fetch the data that will be used to render the view.
+
+By default, product and category names are used as slugs, but they may be changed to anything via the eCellar Admin Control Panel (ACP).
+
+For complete information about setting up products in the ACP, please see our [[Pre Launch]] page.
+
+To be continued...
