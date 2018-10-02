@@ -34,6 +34,37 @@ Each of those view names must also be passed a product or category "slug" that t
 
 By default, product and category names are used as slugs, but they may be changed to anything via the eCellar Admin Control Panel (ACP).
 
-For complete information about setting up products in the ACP, please see our [[Pre Launch]] page.
+bq. For complete information about setting up products in the ACP, please see our [[Pre Launch]] page.
 
-To be continued...
+To create a URL with query string that will load a specific view with a specific slug, follow this format:
+
+https://@yoursite@/@pathRoot@?view=@viewname@&slug=@slug@
+
+The pathRoot should match what you used in your SPA's epubOptions. 
+
+For example, if your pathRoot is '/store/index.html' and you want to display a list of products for the category slug 'Chardonnay', your URL would look like this:
+
+bc. https://<yoursite>/store/index.html?view=products&slug=Chardonnay
+
+If your pathRoot is something like '/store/', your URL should look like this:
+
+bc. https://<yoursite>/store/?view=products&slug=Chardonnay
+
+The same approach works for the other two views. 
+
+For example, to display a list of sub categories for a specific category, if the category slug is "White Wines" (with a space), you would do something like this:
+
+bc. https://<yoursite>/store/?view=categories&slug=White%20Wines
+
+(the URL must be encoded: spaces are replaced by '%20')
+
+And to display the detailed view for a product, you would do something like this:
+
+bc. https://<yoursite>/store/?view=product&slug=2015%20Cabernet%20Sauvignon
+
+Note: You will typically only need to be concerned about replacing spaces in slug names if you plan on using a URL for a menu item or other link in your site: otherwise the SPA will automatically handle adding them as your site visitor moves around the store.
+
+
+
+
+
