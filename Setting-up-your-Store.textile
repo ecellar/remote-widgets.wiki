@@ -64,6 +64,39 @@ bc. https://<yoursite>/store/?view=product&slug=2015%20Cabernet%20Sauvignon
 
 Note: You will typically only need to be concerned about replacing spaces in slug names if you plan on using a URL for a menu item or other link in your site: otherwise the SPA will automatically handle adding them as your site visitor moves around the store.
 
+h2. Store Templates
+
+Everything that the SPA renders gets its styling from:
+
+1. CSS inherited from your site.
+2. One or more of our HTML templates.
+3. Our CSS theme.
+
+If you have been able to get some products and categories to load, you may wonder what control you have over how things look. You have many options for tweaking the layout and styling as-needed.
+
+Primarily, you should focus on the data related to your products and categories: wording and images. You can find a lot of information about that at our [[Pre Launch]] page.
+
+After getting at least one product list, one product detail view and, optionally (if your store needs it), one category list working and displaying sufficient data and images from the database, you can start thinking about whether to create any customizations.
+
+For products, you will want at least:
+
+# A product title (required in the ACP).
+# A product display title (short description for display in product lists)
+# Three different sized images: header, image 1 and thumbnail. The header image is displayed in the product detail view. Image 1 is displayed in product lists and the thumbnail image is used in the cart.
+# Optionally: featured text (acts as a subtitle for a product, may be given a start/end date for display)
+# And for the product detail view: a longer description, optional technical notes, secondary notes, reviews and/or a PDF file for downloading.
+
+In the ACP, you may use HTML for all written content related to a product, except the product name.
+
+For categories, you will want at least:
+
+# The category name (required in the ACP).
+# A header image (displayed in the categories view).
+
+
+
+
+
 
 
 
