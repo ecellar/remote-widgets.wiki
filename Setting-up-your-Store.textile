@@ -101,7 +101,7 @@ Our CSS Theme is designed to be mobile-first, so that everything looks good on s
 
 You may also override any of our CSS, add your own, add media queries, etc. We've tried to make working with our theme as easy as possible.
 
-bq. See our [[Custom Themes]] page
+bq. See our [[Themes]] page
 
 If you think that a pure-CSS customization will not suit your needs, you may create your own custom html templates.
 
