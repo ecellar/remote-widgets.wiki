@@ -93,6 +93,19 @@ For categories, you will want at least:
 # The category name (required in the ACP).
 # A header image (displayed in the categories view).
 
+*Styling and Layout*
+
+Our CSS Theme is designed to be mobile-first, so that everything looks good on small devices. For desktop displays, we have left some of the styling decisions up to you. You may want to put your store's main SPA element wrapper (@<div data-ecp-wrapper="true" class="ecp-wrapper"></div>@) in the content area of a page that has a multi-column display when viewed at desktop resolutions. If you don't, the mobile-first layouts may appear "wider" than you expect.
+
+You may also override any of our CSS, add your own, add media queries, etc. We've tried to make working with our theme as easy as possible.
+
+bq. See our [[Custom Themes]] page
+
+If you think that a pure-CSS customization will not suit your needs, you may create your own custom html templates.
+
+bq. See our [[Custom Templates]] page.
+
+
 
 
 
