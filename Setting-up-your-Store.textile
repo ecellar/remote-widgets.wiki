@@ -64,6 +64,8 @@ bc. https://<yoursite>/store/?view=product&slug=2015%20Cabernet%20Sauvignon
 
 Note: You will typically only need to be concerned about replacing spaces in slug names if you plan on using a URL for a menu item or other link in your site: otherwise the SPA will automatically handle adding them as your site visitor moves around the store.
 
+If your site is using URL Rewrites, your store URLS will follow the rules described in our [[URL Rewrites]] page.
+
 h2. Store Templates
 
 Everything that the SPA renders gets its styling from:
