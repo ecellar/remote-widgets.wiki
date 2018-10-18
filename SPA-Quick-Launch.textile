@@ -14,7 +14,7 @@ Include all of your site's usual trimmings (header, footer, sidebar, etc), and l
 
 Add these to the HTML @<head>@ section of the page:
 
-bc. <link rel="stylesheet" type="text/css" href="https://cdn.ecellar-rw.com/1/css/ecp-theme.css" lazyload 
+bc. <link rel="stylesheet" type="text/css" href="https://cdn.ecellar-rw.com/1/css/ecp-theme.css" lazyload />
 
 bc. <script>
     epubOptions = {
