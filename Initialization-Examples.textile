@@ -1,1 +1,160 @@
-coming soon...
+The eCellar Remote Widgets system offers a number of [[Initialization Options]] that you can use to load one or more instances of the SPA in your site.
+
+Below are some examples showing different combinations of the most commonly used options.
+
+bq. Please see our [[Getting Started]] page if this is all new to you.
+
+h2. Basic
+
+This is the minimal set of required options for initializing the SPA. When used like this, all SPA operations happen at a single root url, specified by the pathRoot option.
+
+bc. epubOptions = {
+  APIKey: '<provided by eCellar>',
+  initQueryString: true,
+  pathRoot: '/shop/'
+}
+
+h2. Basic with caching off
+
+By default, the SPA caches certains kinds of data, such as product lists, to speed up the performance of the system. You may find it handy to turn caching off during development. You can do so by using the @disableCache@ option.
+
+bc. epubOptions = {
+  APIKey: '<provided by eCellar>',
+  initQueryString: true,
+  disableCache: true,
+  pathRoot: '/shop/'
+}
+
+h2. Global Presence
+
+If you would like to include the "Mini Cart" and/or "Sign In Presence" containers on all of the pages of your site (outside of your main SPA pathRoot), you can place the markup for them any page and set your SPA options globally.
+
+For example, place the markup in any page template:
+
+bc. <div data-ecp-minicart></div>
+<div data-ecp-presence></div>
+
+And then include something like this in your template's HTML @head@ area.
+
+bc. epubOptions = {
+  APIKey: '<provided by eCellar>',
+  initQueryString: false, // note that this is false
+  viewAliases: {
+    cart: { forcePageLoad: 'all', pathRoot: '/shop/' },
+    signin: { forcePageLoad: 'all', pathRoot: '/shop/' },
+    signout: { forcePageLoad: 'all', pathRoot: '/shop/' }
+  }
+};
+
+bc. if (window.location.pathname === '/shop/') {
+  epubOptions.initQueryString = true; // note that this is true
+  epubOptions.pathRoot = '/shop/';
+}
+
+h2. Global with a few content overrides
+
+This example shows how to use the @addMessages@ option to add some content message overrides. This is handy when you only have a few messages to override.
+
+bq. Visit the [[Custom Messages]] page for more info.
+
+bc. epubOptions = {
+  APIKey: '<provided by eCellar>',
+  initQueryString: false,
+  viewAliases: {
+    cart: { forcePageLoad: 'all', pathRoot: '/shop/' },
+    signin: { forcePageLoad: 'all', pathRoot: '/shop/' },
+    signout: { forcePageLoad: 'all', pathRoot: '/shop/' }
+  },
+  addMessages: [
+    {
+      "en": {
+        "epub": {
+          "account": {
+            "Dashboard": {
+              "Summary": "Welcome!  Please select from the options below."
+            }
+          },
+          "products": {
+            "CategoryWithProducts": {
+              "Status": {
+                "RestrictedWineClub": "Wine Club Member Exclusive"
+              }
+            },
+            "ProductDetail": {
+              "Status": {
+                "RestrictedWineClub": "Wine Club Member Exclusive"
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+};
+
+bc. if (window.location.pathname === '/shop/') {
+  epubOptions.initQueryString = true;
+  epubOptions.pathRoot = '/shop/';
+}
+
+h2. Global with a JSON file for content overrides
+
+If you have a number of content message overrides, you may put them in a file and use the @addMessages@ option to load the file (or multiple files):
+
+bc. epubOptions = {
+  APIKey: '<provided by eCellar>',
+  initQueryString: false,
+  viewAliases: {
+    cart: { forcePageLoad: 'all', pathRoot: '/shop/' },
+    signin: { forcePageLoad: 'all', pathRoot: '/shop/' },
+    signout: { forcePageLoad: 'all', pathRoot: '/shop/' }
+  },
+  addMessages: [
+    'https://<www.yoursite.com>/files/custom-messages.json'
+  ]
+};
+
+bc. if (window.location.pathname === '/shop/') {
+  epubOptions.initQueryString = true;
+  epubOptions.pathRoot = '/shop/';
+}
+
+h2. Global with custom HTML templates
+
+If you want to use any [[Custom Templates]], use the @addTemplates@ option to load them.
+
+bc. epubOptions = {
+  APIKey: '<provided by eCellar>',
+  initQueryString: false,
+  viewAliases: {
+    cart: { forcePageLoad: 'all', pathRoot: '/shop/' },
+    signin: { forcePageLoad: 'all', pathRoot: '/shop/' },
+    signout: { forcePageLoad: 'all', pathRoot: '/shop/' }
+  },
+  addTemplates: [
+    { 
+      "cart": {
+        "en": {
+          "MiniCart": {
+            "url": "https://<www.yoursite.com>/wp-content/uploads/2018/11/MiniCart__Custom.html"
+          }
+        }
+      },
+      "products": {
+        "en": {
+          "CategoryWithProducts__Product": {
+            "url": "https://<www.yoursite.com>/wp-content/uploads/2018/11/CategoryWithProducts__Product.html"
+          }
+        }
+      }
+    }
+  ]
+};
+
+bc. if (window.location.pathname === '/shop/') {
+  epubOptions.initQueryString = true;
+  epubOptions.pathRoot = '/shop/';
+}
+
+
+
