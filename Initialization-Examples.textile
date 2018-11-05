@@ -162,6 +162,6 @@ If you would like to enclose specific SPA views in different page wrappers on yo
 
 We are working on the documentation for this.. please feel free to ask for details in our forum:
 
-"Remote Widgets Community Forum":https://rw-forum.ecellar1.com.
+"Remote Widgets Community Forum":https://rw-forum.ecellar1.com
 
 
