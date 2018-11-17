@@ -151,6 +151,12 @@ The ACP also allows a product to be marked for no display at all, by customer ty
 
 bq. TIP: If a product is not appearing when you expect it to, check the product's availabilities.
 
+h2. Club Memberships
+
+The SPA provides a series of views that allow your site user to sign up for a club membership. You may create a link to the first step of the signup process by using a "Deep Link":https://github.com/ecellar/remote-widgets/wiki/Getting-Started#use-deep-linking .
+
+To make a membership type available for signup, go to the Club Tier editor in the ACP and check the "My Account Signups" option, then save your changes.
+
 h2. Site URLs
 
 The eCellar system must know where certain SPA components are installed on your web site. 
