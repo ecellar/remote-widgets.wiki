@@ -155,7 +155,7 @@ h2. Club Memberships
 
 The SPA provides a series of views that allow your site user to sign up for a club membership. You may create a link to the first step of the signup process by using a "Deep Link":https://github.com/ecellar/remote-widgets/wiki/Getting-Started#use-deep-linking .
 
-To make a membership type available for signup, go to the Club Tiers list in the ACP, click the icon to edit your selected membership, then check the "My Account Signups" checkbox in the Club Tier editor and save your changes.
+To make a membership type available for signup, go to the Club Tiers list in the ACP, click the edit icon for your selected membership, then check the "My Account Signups" checkbox in the Club Tier editor and save your changes.
 
 h2. Site URLs
 
