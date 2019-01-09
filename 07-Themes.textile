@@ -4,9 +4,9 @@ The eCellar Remote Widgets system comes with a CSS theme that styles all of the 
 
 To best understand our theme, it's good to know how the HTML templates work and to get a little bit familiar with how we use our CSS classes in the templates.
 
-You can learn about templates at our [[HTML Templates]] page.
+You can learn about templates at our [[10 HTML Templates]] page.
 
-You can view a list of all templates at our [[Template Directory]] page. 
+You can view a list of all templates at our [[11 Template Directory]] page. 
 
 h2. About our Theme
 
@@ -63,7 +63,7 @@ bq. .ecp-component { margin-top: 1rem; }
 
 Note: we use @rem@ for all spacing and sizing. We do not use @em@ nor @px@ unless a very specific situation required it.
 
-bq. See [[Getting Started]] for information about loading our theme.
+bq. See [[01 Getting Started]] for information about loading our theme.
 
 h2. Theme Files
 
@@ -93,7 +93,7 @@ There are no icons in our theme. If you would like to add icons to any of the te
 
 A common first customization is to create a custom MiniCart template that includes a "cart" image or icon.
 
-Visit the [[Custom Templates]] page to learn about creating custom templates.
+Visit the [[08 Custom Templates]] page to learn about creating custom templates.
 
 h2. Going it Alone
 
