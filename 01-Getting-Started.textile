@@ -99,7 +99,7 @@ https://<www.yoursite.com>/store/?view=signin
 If you are using Squarespace or WordPress and are not sure how to do all of this, we have additional information available for you:
 
 [[Using Squarespace]]
-[[Using WordPress]]
+[[05 Using WordPress]]
 
 h2. Use Deep Linking
 
@@ -163,15 +163,15 @@ Every Remote Widgets installation requires coordination between the web site adm
 
 Some of this work may have already be completed for you.
 
-See our [[Pre Launch]] page to learn more.
+See our [[02 Pre Launch]] page to learn more.
 
 h2. You May Also Be Interested In
 
-[[HTML Templates]]
-[[Custom Templates]]
-[[Template Directory]]
-[[Content]]
-[[Custom Messages]]
-[[Themes]]
+[[10 HTML Templates]]
+[[08 Custom Templates]]
+[[11 Template Directory]]
+[[09 Content]]
+[[12 Custom Messages]]
+[[07 Themes]]
 [[Initialization Options]]
 
