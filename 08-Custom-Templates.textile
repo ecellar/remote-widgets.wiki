@@ -1,4 +1,4 @@
-The SPA uses [[HTML Templates]] to render what is seen by your site visitors. If there are any templates that you would like to change, there are two things that you can do:
+The SPA uses [[10 HTML Templates]] to render what is seen by your site visitors. If there are any templates that you would like to change, there are two things that you can do:
 
 1. Add CSS to your site to adjust the styling of the templates.
 
@@ -6,13 +6,13 @@ and/or
 
 2. Create new HTML templates to replace some of ours.
 
-Typically, a lot can be done with just CSS. Simple changes can be made to modify the look/feel for all views or to modify the styling for specific views. If this is of interest to you, learn about how our [[Themes]] work.
+Typically, a lot can be done with just CSS. Simple changes can be made to modify the look/feel for all views or to modify the styling for specific views. If this is of interest to you, learn about how our [[07 Themes]] work.
 
 If a pure-CSS approach will not work for you, you can replace any template with a custom one.
 
 h2. To Create a Custom Template
 
-*1.* Select the template to customize. See the [[Template Directory]] for a list of templates.
+*1.* Select the template to customize. See the [[11 Template Directory]] for a list of templates.
 
 *2.* Make a copy of the template file (save it to your PC for editing).
 
@@ -35,9 +35,9 @@ bc. <div>
   <!-- some more HTML -->
 </div>
 
-*b)* Items in curly braces, like @{message:first_name}@, should be included in your custom template. These are replaced by the SPA when the template is rendered. For more information, see our [[Content]] page.
+*b)* Items in curly braces, like @{message:first_name}@, should be included in your custom template. These are replaced by the SPA when the template is rendered. For more information, see our [[09 Content]] page.
 
-*c)* CSS classes from our theme, such as @ecp-component@, @ecp-summary@, etc., are not required for the template to function. You may leave them out and/or use your own. For more information, see our [[Themes]] page.
+*c)* CSS classes from our theme, such as @ecp-component@, @ecp-summary@, etc., are not required for the template to function. You may leave them out and/or use your own. For more information, see our [[07 Themes]] page.
 
 *d)* If an HTML @<form>@ element is present in the default template, you must include it and all of the form elements (input, select, button, etc) that are inside of it in your custom template. The name attribute of all form fields must be kept as-is.
 
@@ -72,7 +72,7 @@ Aside from the requirements above, you may reorganize/change the template as you
 
 *Important:*
 
-bq. If you want to change the wording that appears in a template, we highly recommend that you use content placeholders rather than putting wording directly into a template. See our [[Content]] page for more information.
+bq. If you want to change the wording that appears in a template, we highly recommend that you use content placeholders rather than putting wording directly into a template. See our [[09 Content]] page for more information.
 
 *4.* To test your changes, you will need to:
 
@@ -111,11 +111,11 @@ The relevant @addTemplates@ bits are:
 
 bq. "cart": the name of the widget that contains the template, in lower case.
 
-You can find the widget name in the [[Template Directory]]. Be sure to use a lower case version of the widget name. IE: "cart", not "Cart".
+You can find the widget name in the [[11 Template Directory]]. Be sure to use a lower case version of the widget name. IE: "cart", not "Cart".
 
 bq. "en": the language that will use your custom template.
 
-Learn more about language support at our [[Content]] page. In short: "en" stands for English.
+Learn more about language support at our [[09 Content]] page. In short: "en" stands for English.
 
 bq. "MiniCart": the name of the template that you are replacing.
 
