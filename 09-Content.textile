@@ -2,7 +2,7 @@ h2. Overview
 
 The eCellar Remote Widgets system provides a separation of "markup" (HTML) and "content" (data and wording). These are combined to render what your site visitor sees.
 
-The markup comes from [[HTML Templates]].
+The markup comes from [[10 HTML Templates]].
 
 The content can come from either:
 
@@ -149,5 +149,5 @@ h2. Custom Messages
 
 You may customize messages, add your own and create messages for multiple languages.
 
-To learn more, go to our [[Custom Messages]] page.
+To learn more, go to our [[08 Custom Messages]] page.
 
