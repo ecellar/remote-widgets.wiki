@@ -2,7 +2,7 @@ h2. Overview
 
 "Squarespace":https://www.squarespace.com/ is a proprietary system for creating and hosting web sites. Sites are managed via a user interface supplied by Squarespace. 
 
-If your site is a Squarespace site, we recommend that you read our [[Getting Started]] page and then returning here for tips about integrating the SPA into your site.
+If your site is a Squarespace site, we recommend that you read our [[01 Getting Started]] page and then returning here for tips about integrating the SPA into your site.
 
 Note: Adding Remote Widgets to your site requires using some javascript in Squarespace "code blocks". Code blocks are a premium feature, available in business plans.
 
@@ -69,7 +69,7 @@ bc. https://<www.yoursite.com>/store/?view=joinlist
 
 If that works, great! For additional information about loading different views, creating links in your site and more, please see the "Test Your Page":https://github.com/ecellar/remote-widgets/wiki/Getting-Started#test-your-page section of our Getting Started page.
 
-Also see our [[Pre Launch]] page for details about setting up data for display in your site.
+Also see our [[02 Pre Launch]] page for details about setting up data for display in your site.
 
 h2. Additional Squarespace Information
 
@@ -83,7 +83,7 @@ For more information about using more than one instance of the SPA, see the @vie
 
 In the setup instructions above, your new SPA page was placed in the NOT LINKED page list. If you were to link directly to the SPA page without including a query string with a view=something parameter, the SPA would not show anything in the main content area.
 
-To link to specific views (from your site's main menu, footer, etc), use deep linking. You can find information about that in our [[Getting Started]] page.
+To link to specific views (from your site's main menu, footer, etc), use deep linking. You can find information about that in our [[01 Getting Started]] page.
 
 ***
 
