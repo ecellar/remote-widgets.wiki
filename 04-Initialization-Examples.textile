@@ -2,7 +2,7 @@ The eCellar Remote Widgets system offers a number of [[Initialization Options]] 
 
 Below are some examples showing different combinations of the most commonly used options.
 
-bq. Please see our [[Getting Started]] page if this is all new to you.
+bq. Please see our [[01 Getting Started]] page if this is all new to you.
 
 h2. Basic
 
@@ -55,7 +55,7 @@ h2. Global with a few content overrides
 
 This example shows how to use the @addMessages@ option to add some content message overrides. This is handy when you only have a few messages to override.
 
-bq. Visit the [[Custom Messages]] page for more info.
+bq. Visit the [[12 Custom Messages]] page for more info.
 
 bc. epubOptions = {
   APIKey: '<provided by eCellar>',
@@ -121,7 +121,7 @@ bc. if (window.location.pathname === '/shop/') {
 
 h2. Global with custom HTML templates
 
-If you want to use any [[Custom Templates]], use the @addTemplates@ option to load them.
+If you want to use any [[08 Custom Templates]], use the @addTemplates@ option to load them.
 
 bc. epubOptions = {
   APIKey: '<provided by eCellar>',
