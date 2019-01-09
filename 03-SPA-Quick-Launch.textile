@@ -2,7 +2,7 @@ h2. Overview
 
 If you are able to directly edit the HTML files (or templates) of your site or are already familiar with Remote Widgets, here's a quick launch guide for setting up the SPA.
 
-bq. For detailed information, see our [[Getting Started]] page.
+bq. For detailed information, see our [[01 Getting Started]] page.
 
 h2. Create a page for the SPA
 
@@ -68,11 +68,11 @@ h2. To learn more
 
 You may find these of value:
 
-[[Getting Started]]
-[[Pre Launch]]
+[[01 Getting Started]]
+[[02 Pre Launch]]
 [[Initialization Options]]
 [[Using SquareSpace]]
-[[Using WordPress]]
+[[05 Using WordPress]]
 
 If you still have questions, visit the "eCellar Remote Widgets Forum":https://rw-forum.ecellar1.com/.
 
