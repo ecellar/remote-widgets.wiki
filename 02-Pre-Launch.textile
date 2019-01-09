@@ -8,7 +8,7 @@ An eCellar Remote Widgets launch requires you to:
 
 To obtain access rights, contact us at 866-575-4500.
 
-To setup Remote Widgets, see our [[Getting Started]] page.
+To setup Remote Widgets, see our [[01 Getting Started]] page.
 
 h2. Preparing Product Data
 
@@ -83,8 +83,8 @@ For Remote Widget integrations, typically:
 
 You may be interested in:
 
-[[HTML Templates]]
-[[Custom Templates]]
+[[10 HTML Templates]]
+[[08 Custom Templates]]
 
 h3. Category Images
 
@@ -145,7 +145,7 @@ The customer type for your site visitor is determined by one of two things:
 
 If a product is @Available@ for the visitor's customer type they will be able to add it to their cart.
 
-If it is not available they will see a message instead of being able to add it to their cart. The wording for each message comes from your site's [[Content]].
+If it is not available they will see a message instead of being able to add it to their cart. The wording for each message comes from your site's [[09 Content]].
 
 The ACP also allows a product to be marked for no display at all, by customer type.
 
@@ -170,7 +170,7 @@ If you are using more than one instance of the SPA or are using the @viewAliases
 |Campaign Email Web View|webview|
 |Password Reset Form|passwordreset|
 
-bq. Visit our [[Getting Started]] page to learn about @pathRoot@ and @viewAliases@.
+bq. Visit our [[01 Getting Started]] page to learn about @pathRoot@ and @viewAliases@.
 
 h2. Getting Help
 
