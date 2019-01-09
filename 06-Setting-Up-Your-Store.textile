@@ -1,5 +1,3 @@
-This page is under construction.. 
-
 h2. Overview
 
 One of the first things that you will probably want to do after getting the SPA up and running is to start setting up your store.
