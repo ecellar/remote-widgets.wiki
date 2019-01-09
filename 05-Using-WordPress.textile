@@ -1,6 +1,6 @@
 h2. Overview
 
-If you are using WordPress for your site and would like to use the WordPress admin UI to add Remote Widgets, please review our [[Getting Started]] page and then returning here for tips.
+If you are using WordPress for your site and would like to use the WordPress admin UI to add Remote Widgets, please review our [[01 Getting Started]] page and then returning here for tips.
 
 WordPress has a robust 3rd party plugin ecosystem. As a result, there can be many different ways to accomplish any given task. Below you will find one way to add the SPA to your site.
 
@@ -19,7 +19,7 @@ bc. <div data-ecp-minicart></div>
 <div data-ecp-presence></div>
 <div data-ecp-wrapper="true" class="ecp-wrapper"></div>
 
-As described in [[Getting Started]], these empty @div@'s will get populated with content by the SPA. You may actually put these anywhere that you want on your page, but to get started, let's just go with this.
+As described in [[01 Getting Started]], these empty @div@'s will get populated with content by the SPA. You may actually put these anywhere that you want on your page, but to get started, let's just go with this.
 
 Review the rest of your page settings (they may vary based on your WordPress template).
 
@@ -108,8 +108,8 @@ If that works, great! You're on your way!
 
 You may now want to visit one of these pages:
 
-[[Getting Started]]
-[[Pre Launch]]
+[[01 Getting Started]]
+[[02 Pre Launch]]
 [[Initialization Options]]
 [[URL Rewrites]]
 
