@@ -26,11 +26,11 @@ bc. </div>
 
 *2.* CSS class names are NOT used for anything other than styling. You could remove all of them and the template would still work.
 
-bq. See our [[Themes]] page for information about styling.
+bq. See our [[07 Themes]] page for information about styling.
 
 *3.* Items with curly braces, like this: @{message:category_name}@ are used by the SPA to insert data or words when the template is rendered.
 
-bq. See our [[Content]] page for information about content.
+bq. See our [[09 Content]] page for information about content.
 
 *4.* HTML elements with a @data-ecp-handle@ attribute are used by the SPA to "get a handle" on the element so that it can be used for something.
 
@@ -58,8 +58,8 @@ bq. See the "CategoryWithProducts__Option":https://cdn.ecellar-rw.com/1/docs/pro
 
 h2. Learn more about templates
 
-See the [[Template Directory]] for a list of all templates.
+See the [[11 Template Directory]] for a list of all templates.
 
-Go to the [[Custom Templates]] page to learn about customizing templates.
+Go to the [[08 Custom Templates]] page to learn about customizing templates.
 
 
