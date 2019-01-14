@@ -1,6 +1,6 @@
 h2. Overview
 
-If you are using WordPress for your site and would like to use the WordPress admin UI to add Remote Widgets, please review our [[01 Getting Started]] page and then returning here for tips.
+If you are using WordPress for your site and would like to use the WordPress admin UI to add Designer Widgets, please review our [[01 Getting Started]] page and then returning here for tips.
 
 WordPress has a robust 3rd party plugin ecosystem. As a result, there can be many different ways to accomplish any given task. Below you will find one way to add the SPA to your site.
 

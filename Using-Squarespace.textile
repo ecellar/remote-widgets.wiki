@@ -4,7 +4,7 @@ h2. Overview
 
 If your site is a Squarespace site, we recommend that you read our [[01 Getting Started]] page and then returning here for tips about integrating the SPA into your site.
 
-Note: Adding Remote Widgets to your site requires using some javascript in Squarespace "code blocks". Code blocks are a premium feature, available in business plans.
+Note: Adding Designer Widgets to your site requires using some javascript in Squarespace "code blocks". Code blocks are a premium feature, available in business plans.
 
 h2. A page for the SPA
 
@@ -14,7 +14,7 @@ If you have not created a page for the SPA yet, here's how:
 # In the NOT LINKED area of the left nav, click the + icon.
 # In the CREATE NEW PAGE popup that opens, click Page. You should then see controls for editing your new page.
 # Enter a page title, for example "SPA".
-# Select a layout for your page. The Remote Widgets will be going in the "main" area of whatever layout you use.
+# Select a layout for your page. The Designer Widgets will be going in the "main" area of whatever layout you use.
 # Click the START EDITING button.
 
 Add @<div>@ placeholders for the Mini Cart and Sign In Presence views:
@@ -73,7 +73,7 @@ Also see our [[02 Pre Launch]] page for details about setting up data for displa
 
 h2. Additional Squarespace Information
 
-We do not recommend adding any of the Remote Widget code to ALL of the pages in your site. It's best to keep all of the SPA-related stuff in pages that are designed for their use.
+We do not recommend adding any of the Designer Widget code to ALL of the pages in your site. It's best to keep all of the SPA-related stuff in pages that are designed for their use.
 
 You may instantiate the SPA in more than one page. A good time to do that is when you would like to have parts of the SPA appear on pages that have different overall layouts.
 
@@ -132,6 +132,6 @@ These are considered "reserved words".
 
 ***
 
-We are not currently familiar with the Squarespace *Developer Mode*. It's possible that some of the things described above can be done a different way via Developer Mode. If you are familiar with that, and would like to assist us any information, please feel free to visit our "Remote Widgets Forum":https://ecellarrwapi.forumbee.com/.
+We are not currently familiar with the Squarespace *Developer Mode*. It's possible that some of the things described above can be done a different way via Developer Mode. If you are familiar with that, and would like to assist us any information, please feel free to visit our "Designer Widgets Forum":https://ecellarrwapi.forumbee.com/.
 
 
