@@ -78,7 +78,7 @@ bq. If you want to change the wording that appears in a template, we highly reco
 
 a) Upload your template file to a location that can be accessed through the web.
 
-b) Use the Remote Widgets @addTemplates@ initialization option to tell the SPA to use your custom template.
+b) Use the Designer Widgets @addTemplates@ initialization option to tell the SPA to use your custom template.
 
 Ideally, you will be able to test your changes using a development version of your site. If that is not available, you could create a "hidden" page on your site (a page that only you know the url for), instantiate the SPA there and use that to review and test your changes.
 

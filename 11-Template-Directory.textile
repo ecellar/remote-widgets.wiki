@@ -1,4 +1,4 @@
-The Remote Widgets SPA uses HTML templates to render everything that your site visitor sees.
+The Designer Widgets SPA uses HTML templates to render everything that your site visitor sees.
 
 For general information about how templates work, see our [[10 HTML Templates]] page.
 

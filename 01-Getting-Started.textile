@@ -1,6 +1,6 @@
 h2. Overview
 
-The eCellar Remote Widget system is comprised of:
+The eCellar Designer Widget system is comprised of:
 
 1. A javascript-based Single Page Application (SPA). It takes a few lines of javascript to initialize the SPA. No advanced javascript skills are required.
 
@@ -10,13 +10,13 @@ The eCellar Remote Widget system is comprised of:
 
 h2. What You Need
 
-To get started, you will first need to contact us to obtain access to Remote Widgets.
+To get started, you will first need to contact us to obtain access to Designer Widgets.
 
 You can call us at 866-575-4500.
 
 You will also need certain permissions to modify your web site. If you are using a CMS, like Squarespace or WordPress, you will need admin access. If you are working with a 100% custom site, you will need rights to add and modify files.
 
-h2. To Add Remote Widgets
+h2. To Add Designer Widgets
 
 *1.* Create a page that you will use for the SPA. Ideally, this should be either:
 
@@ -159,7 +159,7 @@ bq. To learn more, visit our [[URL Rewrites]] page.
 
 h2. Next Steps
 
-Every Remote Widgets installation requires coordination between the web site administrator, the winery and an eCellar support rep.
+Every Designer Widgets installation requires coordination between the web site administrator, the winery and an eCellar support rep.
 
 Some of this work may have already be completed for you.
 

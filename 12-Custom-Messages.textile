@@ -1,12 +1,12 @@
 h2. Overview
 
-The eCellar Remote Widgets system comes with a complete set of English-language [[09 Content]] files that contain individual messages for display to your site visitor. Messages are used for all wording that does not come from the winery's database.
+The eCellar Designer Widgets system comes with a complete set of English-language [[09 Content]] files that contain individual messages for display to your site visitor. Messages are used for all wording that does not come from the winery's database.
 
 You may customize any message, add messages of your own and create translations for other languages.
 
 h2. JSON Data
 
-All messages are contained in sets of JSON-formatted data, one set for each Widget name (widget names are used for grouping messages and HTML Templates in the Remote Widget system). Message sets are loaded as needed by the SPA.
+All messages are contained in sets of JSON-formatted data, one set for each Widget name (widget names are used for grouping messages and HTML Templates in the Designer Widget system). Message sets are loaded as needed by the SPA.
 
 Our current message sets are:
 

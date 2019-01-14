@@ -1,18 +1,18 @@
 h2. Overview
 
-An eCellar Remote Widgets launch requires you to:
+An eCellar Designer Widgets launch requires you to:
 
 1) Obtain access rights from eCellar.
-2) Setup Remote Widgets in your web site.
+2) Setup Designer Widgets in your web site.
 3) Prepare winery data in the eCellar ACP (Admin Control Panel).
 
 To obtain access rights, contact us at 866-575-4500.
 
-To setup Remote Widgets, see our [[01 Getting Started]] page.
+To setup Designer Widgets, see our [[01 Getting Started]] page.
 
 h2. Preparing Product Data
 
-The Remote Widgets SPA (Single Page Application) provides functionality for displaying products in your site.
+The Designer Widgets SPA (Single Page Application) provides functionality for displaying products in your site.
 
 Product data is managed via the ACP. All products must be setup to suit your needs.
 
@@ -75,7 +75,7 @@ The product image types are:
 |Image 3|prod_image3_[product_id].[ext]|image_3|
 |Thumbnail|prod_thumbnail_[product_id].[ext]|thumbnail|
 
-For Remote Widget integrations, typically:
+For Designer Widget integrations, typically:
 
 - Header Image is a large image displayed by a "product detail" template.
 - Image 1 is a smaller image displayed by a "product list" template.
@@ -176,7 +176,7 @@ h2. Getting Help
 
 Please visit our online forum for tips and discussions:
 
-"eCellar Remote Widgets Forum":https://ecellarrwapi.forumbee.com/
+"eCellar Designer Widgets Forum":https://rw-forum.ecellar1.com/
 
 
 

@@ -1,6 +1,6 @@
 h2. Overview
 
-If you are able to directly edit the HTML files (or templates) of your site or are already familiar with Remote Widgets, here's a quick launch guide for setting up the SPA.
+If you are able to directly edit the HTML files (or templates) of your site or are already familiar with Designer Widgets, here's a quick launch guide for setting up the SPA.
 
 bq. For detailed information, see our [[01 Getting Started]] page.
 
@@ -74,7 +74,7 @@ You may find these of value:
 [[Using SquareSpace]]
 [[05 Using WordPress]]
 
-If you still have questions, visit the "eCellar Remote Widgets Forum":https://rw-forum.ecellar1.com/.
+If you still have questions, visit the "eCellar Designer Widgets Forum":https://rw-forum.ecellar1.com/.
 
 
 

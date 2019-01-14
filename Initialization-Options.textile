@@ -1,4 +1,4 @@
-The eCellar Remote Widgets require a set of options when initializing the SPA in your site. Options are all contained in a variable named @epubOptions@ in the global namespace.
+The eCellar Designer Widgets require a set of options when initializing the SPA in your site. Options are all contained in a variable named @epubOptions@ in the global namespace.
 
 There is one required option, one recommended option and many other options that can be used.
 

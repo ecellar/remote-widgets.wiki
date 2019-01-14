@@ -1,6 +1,6 @@
 h2. Overview
 
-The eCellar Remote Widgets system comes with a CSS theme that styles all of the HTML templates used by the SPA. The theme is designed to inherit as much of your site's styling as possible, while also providing nice, mobile-first, styling for things that are specific to the Remote Widgets.
+The eCellar Designer Widgets system comes with a CSS theme that styles all of the HTML templates used by the SPA. The theme is designed to inherit as much of your site's styling as possible, while also providing nice, mobile-first, styling for things that are specific to the Designer Widgets.
 
 To best understand our theme, it's good to know how the HTML templates work and to get a little bit familiar with how we use our CSS classes in the templates.
 
