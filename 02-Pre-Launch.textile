@@ -3,6 +3,8 @@
 
 NOTE: as of 2/19/19, use the new ACP Site Map feature for organizing the product hierarchy for your site, instead of Product > Category assignments.
 
+More information coming soon.
+
 ***
 
 h2. Overview
