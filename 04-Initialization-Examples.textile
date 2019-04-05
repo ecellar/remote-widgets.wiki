@@ -53,7 +53,7 @@ bc. if (window.location.pathname === '/shop/') {
   epubOptions.pathRoot = '/shop/';
 }
 
-or something like this if you are using the @initLocationPath@ option:
+Or something like this if you are using the @initLocationPath@ option:
 
 bc. if (window.location.pathname.indexOf('/shop/') === 0) {
   epubOptions.initLocationPath = true;
@@ -108,7 +108,7 @@ bc. if (window.location.pathname === '/shop/') {
   epubOptions.pathRoot = '/shop/';
 }
 
-or something like this if you are using the @initLocationPath@ option:
+Or something like this if you are using the @initLocationPath@ option:
 
 bc. if (window.location.pathname.indexOf('/shop/') === 0) {
   epubOptions.initLocationPath = true;
@@ -139,7 +139,7 @@ bc. if (window.location.pathname === '/shop/') {
   epubOptions.pathRoot = '/shop/';
 }
 
-or something like this if you are using the @initLocationPath@ option:
+Or something like this if you are using the @initLocationPath@ option:
 
 bc. if (window.location.pathname.indexOf('/shop/') === 0) {
   epubOptions.initLocationPath = true;
@@ -185,7 +185,7 @@ bc. if (window.location.pathname === '/shop/') {
   epubOptions.pathRoot = '/shop/';
 }
 
-or something like this if you are using the @initLocationPath@ option:
+Or something like this if you are using the @initLocationPath@ option:
 
 bc. if (window.location.pathname.indexOf('/shop/') === 0) {
   epubOptions.initLocationPath = true;
@@ -232,7 +232,7 @@ else if (window.location.pathname === '/ecellar/') {
   epubOptions.pathRoot = '/ecellar/';
 }
 
-or something like this if you are using the @initLocationPath@ option:
+Or something like this if you are using the @initLocationPath@ option:
 
 bc. if (window.location.pathname.indexOf('/shop/') === 0) {
   epubOptions.initLocationPath = true;
@@ -243,8 +243,12 @@ else if (window.location.pathname.indexOf('/ecellar/') === 0) {
   epubOptions.pathRoot = '/ecellar/';
 }
 
-For more information, please feel free to ask for details in our forum:
+You can use this approach to create custom page wrappers for any set of SPA views. 
 
-"Designer Widgets Community Forum":https://rw-forum.ecellar1.com
+For more information about the view names used in the @viewAliases@ section of the example above, see the "Deep Linking":https://github.com/ecellar/remote-widgets/wiki/01-Getting-Started#use-deep-linking section of our Getting Started page.
+
+h2. For more help
+
+Visit our "Designer Widgets Community Forum":https://rw-forum.ecellar1.com
 
 
