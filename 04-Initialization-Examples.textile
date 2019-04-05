@@ -34,7 +34,7 @@ For example, place the markup in any page template:
 bc. <div data-ecp-minicart></div>
 <div data-ecp-presence></div>
 
-And then include something like this in your template's HTML @head@ area.
+And then include something like this in your template's HTML @head@ area:
 
 bc. epubOptions = {
   APIKey: '<provided by eCellar>',
@@ -46,8 +46,17 @@ bc. epubOptions = {
   }
 };
 
+Followed by something like this if you are using the @initQueryString@ option:
+
 bc. if (window.location.pathname === '/shop/') {
-  epubOptions.initQueryString = true; // note that this is true
+  epubOptions.initQueryString = true;
+  epubOptions.pathRoot = '/shop/';
+}
+
+or something like this if you are using the @initLocationPath@ option:
+
+bc. if (window.location.pathname.indexOf('/shop/') === 0) {
+  epubOptions.initLocationPath = true;
   epubOptions.pathRoot = '/shop/';
 }
 
@@ -92,8 +101,17 @@ bc. epubOptions = {
   ]
 };
 
+Followed by something like this if you are using the @initQueryString@ option:
+
 bc. if (window.location.pathname === '/shop/') {
   epubOptions.initQueryString = true;
+  epubOptions.pathRoot = '/shop/';
+}
+
+or something like this if you are using the @initLocationPath@ option:
+
+bc. if (window.location.pathname.indexOf('/shop/') === 0) {
+  epubOptions.initLocationPath = true;
   epubOptions.pathRoot = '/shop/';
 }
 
@@ -114,8 +132,17 @@ bc. epubOptions = {
   ]
 };
 
+Followed by something like this if you are using the @initQueryString@ option:
+
 bc. if (window.location.pathname === '/shop/') {
   epubOptions.initQueryString = true;
+  epubOptions.pathRoot = '/shop/';
+}
+
+or something like this if you are using the @initLocationPath@ option:
+
+bc. if (window.location.pathname.indexOf('/shop/') === 0) {
+  epubOptions.initLocationPath = true;
   epubOptions.pathRoot = '/shop/';
 }
 
@@ -151,8 +178,17 @@ bc. epubOptions = {
   ]
 };
 
+Followed by something like this if you are using the @initQueryString@ option:
+
 bc. if (window.location.pathname === '/shop/') {
   epubOptions.initQueryString = true;
+  epubOptions.pathRoot = '/shop/';
+}
+
+or something like this if you are using the @initLocationPath@ option:
+
+bc. if (window.location.pathname.indexOf('/shop/') === 0) {
+  epubOptions.initLocationPath = true;
   epubOptions.pathRoot = '/shop/';
 }
 
@@ -160,7 +196,54 @@ h2. Global with multiple SPA instances
 
 If you would like to enclose specific SPA views in different page wrappers on your site (for example, all club-related views in one wrapper and all shop related views in another), you may do so.
 
-We are working on the documentation for this.. please feel free to ask for details in our forum:
+First, you must create a page in your site for each instance of the SPA. For example, if you are using WordPress, you might create two pages:
+
+# One at /shop/ designed for displaying SPA views that are related to product and product category display.
+# One at /ecellar/ designed for displaying the rest of the SPA views (joinlist, cart, checkout, etc).
+
+You would then use a combination of the global examples above, with some additional javascript to designate which pages should handle which SPA views. Using the two pages described above, an example would look something like this:
+
+bc. epubOptions = {
+  APIKey: '<provided by eCellar>',
+  initQueryString: false,
+  viewAliases: {
+    account: { forcePageLoad: 'viewChange', pathRoot: '/ecellar/' },
+    cart: { forcePageLoad: 'viewChange', pathRoot: '/ecellar/' },
+    categories: { forcePageLoad: 'viewChange', pathRoot: '/shop/' },
+    checkout: { forcePageLoad: 'viewChange', pathRoot: '/ecellar/' },
+    joinclub: { forcePageLoad: 'viewChange', pathRoot: '/ecellar/' },
+    joinlist: { forcePageLoad: 'viewChange', pathRoot: '/ecellar/' },
+    product: { forcePageLoad: 'viewChange', pathRoot: '/shop/' },
+    products: { forcePageLoad: 'viewChange', pathRoot: '/shop/' },
+    signin: { forcePageLoad: 'viewChange', pathRoot: '/ecellar/' },
+    signout: { forcePageLoad: 'viewChange', pathRoot: '/ecellar/' },
+    signup: { forcePageLoad: 'viewChange', pathRoot: '/ecellar/' }
+  }
+};
+
+Followed by something like this if you are using the @initQueryString@ option:
+
+bc. if (window.location.pathname === '/shop/') {
+  epubOptions.initQueryString = true;
+  epubOptions.pathRoot = '/shop/';
+}
+else if (window.location.pathname === '/ecellar/') {
+  epubOptions.initQueryString = true;
+  epubOptions.pathRoot = '/ecellar/';
+}
+
+or something like this if you are using the @initLocationPath@ option:
+
+bc. if (window.location.pathname.indexOf('/shop/') === 0) {
+  epubOptions.initLocationPath = true;
+  epubOptions.pathRoot = '/shop/';
+}
+else if (window.location.pathname.indexOf('/ecellar/') === 0) {
+  epubOptions.initLocationPath = true;
+  epubOptions.pathRoot = '/ecellar/';
+}
+
+For more information, please feel free to ask for details in our forum:
 
 "Designer Widgets Community Forum":https://rw-forum.ecellar1.com
 
