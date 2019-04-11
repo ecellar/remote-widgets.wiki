@@ -27,7 +27,7 @@ bc. epubOptions = {
 
 h2. Global Presence
 
-If you would like to include the "Mini Cart" and/or "Sign In Presence" containers on all of the pages of your site (outside of your main SPA pathRoot), you can place the markup for them any page and set your SPA options globally.
+If you would like to include the "Mini Cart" and/or "Sign In Presence" containers on all of the pages of your site (outside of your main SPA pathRoot), you can place the markup for them in any page and set your SPA options globally.
 
 For example, place the markup in any page template:
 
