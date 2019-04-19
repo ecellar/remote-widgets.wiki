@@ -39,7 +39,7 @@ bc. <div>
 
 *c)* CSS classes from our theme, such as @ecp-component@, @ecp-summary@, etc., are not required for the template to function. You may leave them out and/or use your own. For more information, see our [[07 Themes]] page.
 
-*d)* If an HTML @<form>@ element is present in the default template, you must include it and all of the form elements (input, select, button, etc) that are inside of it in your custom template. The name attribute of all form fields must be kept as-is.
+*d)* If an HTML @<form>@ element is present in the default template, you *must include it and all of the form elements* (input, select, button, etc) that are inside of it in your custom template. The name attribute of all form fields must be kept as-is.
 
 For example, if the template has:
 
