@@ -47,7 +47,9 @@ bc. <input type="text" name="username">
 
 You must include the input with it's name unchanged.
 
-*e)* Elements with a data attribute name starting with "data-ecp-" must be included in your custom template. These are required for the template to operate.
+*e)* Elements with a data attribute name staring with "data-ecp-x-" are optional. These are typically special-purpose attributes that you can set a value for to override a default. For example: "data-ecp-x-limit" might be present to allow you to specify how many items appear in a list.
+
+*f)* Elements with a data attribute name starting with "data-ecp-" *must be included* in your custom template. These are required for the template to operate.
 
 Examples are:
 
