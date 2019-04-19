@@ -110,6 +110,7 @@ Doing so is straight-forward, nothing fancy. All you need to do is create menu i
 For example, you may have a main menu with items like this:
 
 bq. Wines --> /store/?view=products&slug=current-releases
+White Wines --> /store/?view=categorieslist&slug=white-wines
 Wine Clubs --> /store/?view=joinclub
 Mailing List --> /store/?view=joinlist
 Cart --> /store/?view=cart
@@ -123,7 +124,8 @@ These values can be used with the @view@ parameter:
 |_. Value|_.Description|
 |account|Displays the customer Account dashboard. Displays the @signin@ view if the current user is not signed in.|
 |cart|Displays the cart editor.|
-|categories|Displays a product category list. A category @slug@ parameter must also be used in the query string. For example: @?view=categories&slug=red-wines@|
+|categories|Displays a list of product categories, with links to drill down to subcategories or products. A category @slug@ parameter must also be used in the query string. For example: @?view=categories&slug=red-wines@|
+|categorieslist|Displays a list of product categories and the products in them. A category @slug@ parameter must also be used in the query string. For example: @?view=categorieslist&slug=white-wines@|
 |checkout|Displays the first step of the checkout process. Displays the @signin@ view if the current user is not signed in.|
 |joinclub|Displays the first step for joining a club. Club tiers that are marked "Public" in the ACP will be available for signups.|
 |joinlist|Displays a form for joining the mailing list.|
