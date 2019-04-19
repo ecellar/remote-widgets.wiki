@@ -133,6 +133,11 @@ h2. Products
 
 These are used to render products and categories.
 
+
+"CategoriesList":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList.html
+"CategoriesList__Category":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList__Category.html
+"CategoriesList__Option":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList__Option.html
+"CategoriesList__Product":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList__Product.html
 "CategoryDetailList":https://cdn.ecellar-rw.com/1/docs/products/CategoryDetailList.html
 "CategoryDetailList__Category":https://cdn.ecellar-rw.com/1/docs/products/CategoryDetailList__Category.html
 "CategoryList":https://cdn.ecellar-rw.com/1/docs/products/CategoryList.html
