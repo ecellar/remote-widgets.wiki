@@ -11,5 +11,6 @@
 [[11 Template Directory]]
 [[12 Custom Messages]]
 [[Initialization Options]]
+[[Product Specific CSS Classes]]
 [[URL Rewrites]]
 [[Using Squarespace]]
