@@ -65,6 +65,10 @@ Note: we use @rem@ for all spacing and sizing. We do not use @em@ nor @px@ unles
 
 bq. See [[01 Getting Started]] for information about loading our theme.
 
+h2. Important
+
+bq. When we release new features, we sometimes add new styles to our default theme. If you copy our theme and load your copy instead of linking to our theme and overriding the defaults you WILL NOT automatically get the new styles for the new functionality. We strongly recommend against that.
+
 h2. Theme Files
 
 We minify our CSS theme file for use by your site. For example: 
