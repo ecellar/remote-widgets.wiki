@@ -8,7 +8,7 @@ The eCellar Designer Widget system provides a way for you to easily add a full r
 - Customer Account Management
 - and more...
 
-Designer Widgets are designed to fit nicely into your site, inheriting the site's styling. They have been tested with Squarespace, WordPress and other CMS systems, and also work great on 100% custom sites.
+Designer Widgets are designed to fit nicely into your site, inheriting the site's styling. They have been tested with WordPress, Squarespace and other CMS systems, and also work great on 100% custom sites.
 
 You may optionally change the styling, HTML markup and wording for every component. We've tried to make it as simple as possible for you to create something that you love.
 
