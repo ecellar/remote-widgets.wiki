@@ -14,6 +14,7 @@ These are used in the customer account management area of the SPA.
 
 "ChangePassword":https://cdn.ecellar-rw.com/1/docs/account/ChangePassword.html
 "ChangePasswordComplete":https://cdn.ecellar-rw.com/1/docs/account/ChangePasswordComplete.html
+"ChangeUsername":https://cdn.ecellar-rw.com/1/docs/account/ChangeUsername.html
 "ClubSubscriptions":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions.html
 "ClubSubscriptions__Subscription__Pickup":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions__Subscription__Pickup.html
 "ClubSubscriptions__Subscription__Shipment":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions__Subscription__Shipment.html
