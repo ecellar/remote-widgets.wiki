@@ -16,6 +16,7 @@ Our current message sets are:
 "Checkout":https://cdn.ecellar-rw.com/1/docs/messages/messages-checkout.json.html
 "Login":https://cdn.ecellar-rw.com/1/docs/messages/messages-login.json.html
 "Products":https://cdn.ecellar-rw.com/1/docs/messages/messages-products.json.html
+"Reservation":https://cdn.ecellar-rw.com/1/docs/messages/messages-reservation.json.html
 "Signup":https://cdn.ecellar-rw.com/1/docs/messages/messages-signup.json.html
 
 To customize messages, it will be helpful for you to understand how each message set is structured. In general, you will see something like this:
