@@ -149,7 +149,7 @@ These are used to render products and categories.
 
 h2. Reservation
 
-These are used to render reservation-related functionality.
+These are used to render reservation related functionality.
 
 "CreatePaymentMethod":https://cdn.ecellar-rw.com/1/docs/reservation/CreatePaymentMethod.html
 "ReservationBook":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook.html
