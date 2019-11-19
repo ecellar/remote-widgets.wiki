@@ -17,7 +17,7 @@ The eCellar Designer Widgets system now includes functionality to support listin
 * Added new templates to Account section.
 * Added new Reservation section listing all new templates.
 
-[[08 Custom Messages]]
+[[12 Custom Messages]]
 
 * Added Reservation message set to the JSON Data section.
 
