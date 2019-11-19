@@ -1,0 +1,46 @@
+h2. Reservations
+
+__Released 11/18/2019__
+
+The eCellar Designer Widgets system now includes functionality to support listing, searching and booking reservations. The following pages have been updated with information about the new release:
+
+[[Home]]
+
+* Added "Reservations" to the high-level functionality list.
+
+[[01 Getting Started]]
+
+* Added reservation-related items to the Deep Linking section.
+
+[[11 Template Directory]]
+
+* Added new templates to Account section.
+* Added new Reservation section listing all new templates.
+
+[[08 Custom Messages]]
+
+* Added Reservation message set to the JSON Data section.
+
+[[07 Themes]]
+
+* New CSS classes have been added to our default theme. 
+
+The new section can be seen in our "source file":https://cdn.ecellar-rw.com/1/docs/css/ecp-theme.css near the bottom, starting with:
+
+pre. /* === RESERVATIONS RELEASE === */
+
+Note: if you are not loading our default theme in your site, you will need the new styles to format the new reservation features.
+
+*Requirements*
+
+Your client must have the eCellar Reservations module and at least one active Booking Agent.
+
+h2. My Account > Join a Club
+
+__Released 11/4/2019__
+
+Customers may now join a club from inside their My Account area. Existing customers are directed from the public Join Club workflow as needed.
+
+*Requirements*
+
+Your client must have the eCellar Club module and at least one club tier configured for My Account signups.
