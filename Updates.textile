@@ -42,7 +42,7 @@ Customers may now join a club from inside their My Account area. Existing custom
 [[11 Template Directory]]
 
 * Added new templates to the "Account":https://github.com/ecellar/remote-widgets/wiki/11-Template-Directory#account section.
-* [TODO] Added new templates to the "Signup":https://github.com/ecellar/remote-widgets/wiki/11-Template-Directory#signup section.
+* Added new templates to the "Signup":https://github.com/ecellar/remote-widgets/wiki/11-Template-Directory#signup section.
 
 [[12 Custom Messages]]
 
