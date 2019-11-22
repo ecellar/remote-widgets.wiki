@@ -4,6 +4,8 @@ If you are able to directly edit the HTML files (or templates) of your site or a
 
 bq. For detailed information, see our [[01 Getting Started]] page.
 
+bq. For more advanced examples, see our [[04 Initialization Examples]] page.
+
 h2. Create a page for the SPA
 
 Add a page to your site at the URL that you would like to use as the "root" for the SPA. For example:
@@ -27,7 +29,6 @@ bc. <script>
 Add these somewhere in the @<body>@ section of the page:
 
 bc. <div data-ecp-minicart></div>
-<div data-ecp-presence></div>
 <div data-ecp-wrapper="true" class="ecp-wrapper"></div>
 
 Add this at the end of the @<body>@ section of the page:
