@@ -52,10 +52,6 @@ Add a @div@ where you want the "Mini Cart" to appear. Usually this goes somewher
 
 bc. <div data-ecp-minicart></div>
 
-Add a @<div>@ where you want the "Sign In Presence" to appear. Usually this goes somewhere near the Mini Cart. It will display a link to "Sign In" or "Sign Out", depending on the current user's sign in status.
-
-bc. <div data-ecp-presence></div>
-
 Add a div where you want the main SPA content to appear. Typically this is where the "main content area" is in a site's page template.
 
 bc. <div data-ecp-wrapper="true" class="ecp-wrapper"></div>
