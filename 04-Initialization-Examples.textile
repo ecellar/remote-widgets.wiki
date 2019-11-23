@@ -25,14 +25,13 @@ bc. epubOptions = {
   pathRoot: '/shop/'
 }
 
-h2. Global Presence
+h2. Global Cart Presence
 
-If you would like to include the "Mini Cart" and/or "Sign In Presence" containers on all of the pages of your site (outside of your main SPA pathRoot), you can place the markup for them in any page and set your SPA options globally.
+If you would like to include the "Mini Cart" container on all of the pages of your site (outside of your main SPA pathRoot), you can place the markup for it in any page and set your SPA options globally.
 
 For example, place the markup in any page template:
 
 bc. <div data-ecp-minicart></div>
-<div data-ecp-presence></div>
 
 And then include something like this in your template's HTML @head@ area:
 
