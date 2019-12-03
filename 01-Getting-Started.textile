@@ -120,6 +120,7 @@ These values can be used with the @view@ parameter:
 
 |_. Value|_.Description|
 |account|Displays the customer Account dashboard. Displays the @signin@ view if the current user is not signed in.|
+|allocation|Displays a customer's current allocation, if any. Displays the @signin@ view if the current user is not signed in.|
 |cart|Displays the cart editor.|
 |categories|Displays a list of product categories, with links to drill down to subcategories or products. A category @slug@ parameter must also be used in the query string. For example: @?view=categories&slug=red-wines@|
 |categorieslist|Displays a list of product categories and the products in them. A category @slug@ parameter must also be used in the query string. For example: @?view=categorieslist&slug=white-wines@|
@@ -163,7 +164,7 @@ h2. Next Steps
 
 Every Designer Widgets installation requires coordination between the web site administrator, the winery and an eCellar support rep.
 
-Some of this work may have already be completed for you.
+Some of this work may have already been completed for you.
 
 See our [[02 Pre Launch]] page to learn more.
 
