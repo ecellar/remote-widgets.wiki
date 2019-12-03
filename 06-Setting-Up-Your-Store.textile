@@ -25,6 +25,7 @@ The SPA provides a set of views that can display products and categories in your
 The view names are:
 
 |categories|Shows a list of sub categories for a category.|
+|categorieslist|Shows a list of categories with nested products.|
 |products|Shows a list of products in a category.|
 |product|Shows detail for a single product.|
 
@@ -91,7 +92,7 @@ In the ACP, you may use HTML for all written content related to a product, excep
 For categories, you will want at least:
 
 # The category name (required in the ACP).
-# A header image (displayed in the categories view).
+# A header image (if using the @categories@ view).
 
 h2. Styling and Layout
 
