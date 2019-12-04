@@ -4,7 +4,7 @@ There is one required option, one recommended option and many other options that
 
 h2. Required settings
 
-*APIKey: <string>*
+h3. APIKey: @<string>@
 
 This is a UUID string used to authorize API calls for a specific brand.
 
@@ -14,7 +14,7 @@ bc. APIKey: '8D0F7483-25BA-43B7-87BB-82815FC1ADDC'
    
 h2. Recommended settings
 
-*pathRoot: <string>*
+h3. pathRoot @<string>@
 
 Used to dynamically create deep links in rendered markup and the browser address bar. This should point to the location of the SPA. For example, @https://ecellar-rw.squarespace.com/store/?view=account@ the pathRoot for this page is @/store/@ and the pathRoot for this page @https://ecellar1.dream.press/rw/categories/Wine/@ is @/rw/@. When using query string mode be sure to include the page name if it's not a "default document" like index.php.
 
@@ -26,7 +26,7 @@ Default: @/@
 
 h2. Optional settings
 
-*cpv: <string>*
+h3. cpv: @<string>@
 
 Example:
 
@@ -36,7 +36,7 @@ Default: @''@, directs the SPA to append this value to the query string when loa
 
 ***
 
-*initQueryString: <boolean>*
+h3. initQueryString: @<boolean>@
 
 Example:
 
@@ -46,7 +46,7 @@ Default: @true@, directs the SPA to operate in Query String mode. Directs the SP
 
 ***
 
-*initLocationPath: <boolean>*
+h3. initLocationPath: @<boolean>@
 
 Example:
 
@@ -56,7 +56,7 @@ Default: @false@, directs the SPA to operate in URL Rewrite mode. Forces initQue
 
 ***
 
-*initView: <string>*
+h3. initView: @<string>@
    
 Example: 
 
@@ -66,7 +66,7 @@ No Default, directs the SPA to load a specific view if one was not parsed from q
 
 ***
 
-*initData: <object>*
+h3. initData: @<object>@
    
 Example: 
 
@@ -76,7 +76,7 @@ No Default, data to be passed to the initView when called.
 
 ***
 
-*assertViewState: <boolean>*
+h3. assertViewState: @<boolean>@
 
 Example: 
 
@@ -86,7 +86,7 @@ Default: @true@, directs the SPA to update the browser history state (including 
 
 ***
 
-*traverseHistory: <boolean>*
+h3. traverseHistory: @<boolean>@
 
 Example:
 
@@ -96,7 +96,7 @@ Default: @true@, directs the SPA to use the history.back when there are no views
 
 ***
 
-*addLocales: <array>[<string>]*
+h3. addLocales: @<array>[<string>]@
 
 Example:
 
@@ -106,7 +106,7 @@ No Default, directs the SPA to load specified locale data for localization. Engl
 
 ***
 
-*setLocale: <string>*
+h3. setLocale: @<string>@
 
 Example:
 
@@ -116,7 +116,7 @@ Default: @'en'@, directs the SPA to set localization to the specified locale on 
 
 ***
 
-*addMessages: <array>[<string><object>]*
+h3. addMessages: @<array>[<string><object>]@
 
 Example using a url for a JSON file:
 
@@ -156,7 +156,7 @@ No Default, directs the SPA to load custom message strings from URL(s) or javasc
 
 ***
 
-*addTemplates: <array>[<object>]*
+h3. addTemplates: @<array>[<object>]@
 
 Example:
 
@@ -176,7 +176,7 @@ No Default, directs the SPA to use locale-specific custom html template(s).
 
 ***
 
-*viewAliases: <object>*
+h3. viewAliases: @<object>@
 
 Example:
 
@@ -190,7 +190,7 @@ No Default, directs the SPA to use custom words in place of the default view nam
 
 h2. Development settings
 
-*disableCache: <boolean>*
+h3. disableCache: @<boolean>@
 
 Example: 
 
@@ -200,7 +200,7 @@ Default: @false@, directs the SPA to ignore settings in the API definition and e
 
 ***
 
-*templateBaseURL: <string>*
+h3. templateBaseURL: @<string>@
 
 Example: 
 
@@ -210,7 +210,7 @@ No Default, directs the SPA to replace the path to eCellar html templates. This 
 
 ***
 
-*localeBaseURL: <string>*
+h3. localeBaseURL: @<string>@
    
 Example: 
 
