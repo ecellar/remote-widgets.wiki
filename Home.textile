@@ -4,6 +4,7 @@ The eCellar Designer Widget system provides a way for you to easily add a full r
 - Shopping Cart
 - Checkout
 - Club Signups
+- Allocations
 - Reservations
 - Mailing List Signups
 - Customer Account Management
