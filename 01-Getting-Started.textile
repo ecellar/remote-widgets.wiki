@@ -117,12 +117,12 @@ Note: if you use the Mini Cart, you may not want to have a separate Cart link in
 These values can be used with the @view@ parameter:
 
 |_. Value|_.Description|
-|account|Displays the customer Account dashboard. Displays the @signin@ view if the current user is not signed in.|
-|allocation|Displays a customer's current allocation, if any. Displays the @signin@ view if the current user is not signed in.|
+|account|Displays the customer Account dashboard. Prompts user to login if not already logged in.|
+|allocation|Displays a customer's current allocation, if any. Prompts user to login if not already logged in.|
 |cart|Displays the cart editor.|
 |categories|Displays a list of product categories, with links to drill down to subcategories or products. A category @slug@ parameter must also be used in the query string. For example: @?view=categories&slug=red-wines@|
 |categorieslist|Displays a list of product categories and the products in them. A category @slug@ parameter must also be used in the query string. For example: @?view=categorieslist&slug=white-wines@|
-|checkout|Displays the first step of the checkout process. Displays the @signin@ view if the current user is not signed in.|
+|checkout|Displays the first step of the checkout process. Prompts user to login if not already logged in.|
 |joinclub|Displays the first step (intro page) of the Join Club workflow. Club tiers that are marked "Public" in the ACP will be available for selecting in step 2 (the tier list). If you would like to create a deep link to bypass steps 1 and 2 for joining a specific club, you may do so by using this URL format: @https://<www.yoursite.com>/store/?view=joinclub&club_tier_name=<public tier name>@, where @<public tier name>@ is the tier's Public Tier Name from the ACP (case-sensitive).|
 |joinlist|Displays a form for joining the mailing list.|
 |signout|Displays a form to confirm signing out of a customer account.|
