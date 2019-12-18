@@ -79,18 +79,16 @@ Try loading your page using the page url plus a query string parameter to tell t
 
 bc. https://<www.yoursite.com>/store/index.html?view=signup
 
-If that works, try loading some of the other views:
+If that works, try loading another view:
 
 bc. https://<www.yoursite.com>/store/index.html?view=joinlist
-https://<www.yoursite.com>/store/index.html?view=signin
 
-If those work, great! You now have the SPA initialized and are able to use the query string to dynamically load individual views.
+If that works, great! You now have the SPA initialized and are able to use the query string to dynamically load individual views.
 
 Note: if your site does not need to include the file name in the url your test urls should look like this:
 
 bc. https://<www.yoursite.com>/store/?view=signup
 https://<www.yoursite.com>/store/?view=joinlist
-https://<www.yoursite.com>/store/?view=signin
 
 If you are using Squarespace or WordPress and are not sure how to do all of this, we have additional information available for you:
 
@@ -127,7 +125,6 @@ These values can be used with the @view@ parameter:
 |checkout|Displays the first step of the checkout process. Displays the @signin@ view if the current user is not signed in.|
 |joinclub|Displays the first step (intro page) of the Join Club workflow. Club tiers that are marked "Public" in the ACP will be available for selecting in step 2 (the tier list). If you would like to create a deep link to bypass steps 1 and 2 for joining a specific club, you may do so by using this URL format: @https://<www.yoursite.com>/store/?view=joinclub&club_tier_name=<public tier name>@, where @<public tier name>@ is the tier's Public Tier Name from the ACP (case-sensitive).|
 |joinlist|Displays a form for joining the mailing list.|
-|signin|Displays a form for signing into a customer account.|
 |signout|Displays a form to confirm signing out of a customer account.|
 |product|Displays data for a single product. A product @slug@ parameter must also be used in the query string. For example: @?view=product&slug=2015-cabernet@|
 |products|Displays a list of products in a category. A category @slug@ parameter must also be used in the query string. For example: ?view=products&slug=current-releases|
