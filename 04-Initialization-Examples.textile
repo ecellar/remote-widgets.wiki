@@ -6,11 +6,10 @@ bq. Please see our [[01 Getting Started]] page if this is all new to you.
 
 h2. Basic
 
-This is the minimal set of required options for initializing the SPA. When used like this, all SPA operations happen at a single root url, specified by the pathRoot option.
+This is the minimal set of required and recommended options for initializing the SPA. When used like this, all SPA operations happen at a single root url, specified by the pathRoot option.
 
 bc. epubOptions = {
   APIKey: '<provided by eCellar>',
-  initQueryString: true,
   pathRoot: '/shop/'
 }
 
@@ -20,9 +19,18 @@ By default, the SPA caches certains kinds of data, such as product lists, to spe
 
 bc. epubOptions = {
   APIKey: '<provided by eCellar>',
-  initQueryString: true,
-  disableCache: true,
-  pathRoot: '/shop/'
+  pathRoot: '/shop/',
+  disableCache: true
+}
+
+h2. Basic with URL Rewrites
+
+If you are able to configure [[URL-Rewrites]] on your server, the SPA is capable of parsing and presenting itself using paths appended to the pathRoot instead of query string variables. You can do so by using the @initLocationPath@ option which overrides any @initQueryString@ option.
+
+bc. epubOptions = {
+  APIKey: '<provided by eCellar>',
+  pathRoot: '/shop/',
+  initLocationPath: true
 }
 
 h2. Global Cart Presence
@@ -37,26 +45,20 @@ And then include something like this in your template's HTML @head@ area:
 
 bc. epubOptions = {
   APIKey: '<provided by eCellar>',
-  initQueryString: false, // note that this is false
-  viewAliases: {
-    cart: { forcePageLoad: 'all', pathRoot: '/shop/' },
-    signin: { forcePageLoad: 'all', pathRoot: '/shop/' },
-    signout: { forcePageLoad: 'all', pathRoot: '/shop/' }
-  }
+  pathRoot: '/shop/',
+  initQueryString: false // note that this is false
 };
 
 Followed by something like this if you are using the @initQueryString@ option:
 
-bc. if (window.location.pathname === '/shop/') {
+bc. if (window.location.pathname.indexOf('/shop/') === 0) {
   epubOptions.initQueryString = true;
-  epubOptions.pathRoot = '/shop/';
 }
 
 Or something like this if you are using the @initLocationPath@ option:
 
 bc. if (window.location.pathname.indexOf('/shop/') === 0) {
   epubOptions.initLocationPath = true;
-  epubOptions.pathRoot = '/shop/';
 }
 
 h2. Global with a few content overrides
@@ -67,12 +69,7 @@ bq. Visit the [[12 Custom Messages]] page for more info.
 
 bc. epubOptions = {
   APIKey: '<provided by eCellar>',
-  initQueryString: false,
-  viewAliases: {
-    cart: { forcePageLoad: 'all', pathRoot: '/shop/' },
-    signin: { forcePageLoad: 'all', pathRoot: '/shop/' },
-    signout: { forcePageLoad: 'all', pathRoot: '/shop/' }
-  },
+  pathRoot: '/shop/',
   addMessages: [
     {
       "en": {
@@ -100,50 +97,17 @@ bc. epubOptions = {
   ]
 };
 
-Followed by something like this if you are using the @initQueryString@ option:
-
-bc. if (window.location.pathname === '/shop/') {
-  epubOptions.initQueryString = true;
-  epubOptions.pathRoot = '/shop/';
-}
-
-Or something like this if you are using the @initLocationPath@ option:
-
-bc. if (window.location.pathname.indexOf('/shop/') === 0) {
-  epubOptions.initLocationPath = true;
-  epubOptions.pathRoot = '/shop/';
-}
-
 h2. Global with a JSON file for content overrides
 
 If you have a number of content message overrides, you may put them in a file and use the @addMessages@ option to load the file (or multiple files):
 
 bc. epubOptions = {
   APIKey: '<provided by eCellar>',
-  initQueryString: false,
-  viewAliases: {
-    cart: { forcePageLoad: 'all', pathRoot: '/shop/' },
-    signin: { forcePageLoad: 'all', pathRoot: '/shop/' },
-    signout: { forcePageLoad: 'all', pathRoot: '/shop/' }
-  },
+  pathRoot: '/shop/',
   addMessages: [
     'https://<www.yoursite.com>/files/custom-messages.json'
   ]
 };
-
-Followed by something like this if you are using the @initQueryString@ option:
-
-bc. if (window.location.pathname === '/shop/') {
-  epubOptions.initQueryString = true;
-  epubOptions.pathRoot = '/shop/';
-}
-
-Or something like this if you are using the @initLocationPath@ option:
-
-bc. if (window.location.pathname.indexOf('/shop/') === 0) {
-  epubOptions.initLocationPath = true;
-  epubOptions.pathRoot = '/shop/';
-}
 
 h2. Global with custom HTML templates
 
@@ -151,12 +115,7 @@ If you want to use any [[08 Custom Templates]], use the @addTemplates@ option to
 
 bc. epubOptions = {
   APIKey: '<provided by eCellar>',
-  initQueryString: false,
-  viewAliases: {
-    cart: { forcePageLoad: 'all', pathRoot: '/shop/' },
-    signin: { forcePageLoad: 'all', pathRoot: '/shop/' },
-    signout: { forcePageLoad: 'all', pathRoot: '/shop/' }
-  },
+  pathRoot: '/shop/',
   addTemplates: [
     { 
       "cart": {
@@ -177,20 +136,6 @@ bc. epubOptions = {
   ]
 };
 
-Followed by something like this if you are using the @initQueryString@ option:
-
-bc. if (window.location.pathname === '/shop/') {
-  epubOptions.initQueryString = true;
-  epubOptions.pathRoot = '/shop/';
-}
-
-Or something like this if you are using the @initLocationPath@ option:
-
-bc. if (window.location.pathname.indexOf('/shop/') === 0) {
-  epubOptions.initLocationPath = true;
-  epubOptions.pathRoot = '/shop/';
-}
-
 h2. Global with multiple SPA instances
 
 If you would like to enclose specific SPA views in different page wrappers on your site (for example, all club-related views in one wrapper and all shop related views in another), you may do so.
@@ -204,29 +149,33 @@ You would then use a combination of the global examples above, with some additio
 
 bc. epubOptions = {
   APIKey: '<provided by eCellar>',
-  initQueryString: false,
+  pathRoot: '/shop/',
   viewAliases: {
     account: { forcePageLoad: 'viewChange', pathRoot: '/ecellar/' },
+    allocation: { forcePageLoad: 'viewChange', pathRoot: '/shop/' },
     cart: { forcePageLoad: 'viewChange', pathRoot: '/ecellar/' },
     categories: { forcePageLoad: 'viewChange', pathRoot: '/shop/' },
+    categorieslist: { forcePageLoad: 'viewChange', pathRoot: '/shop/' },
     checkout: { forcePageLoad: 'viewChange', pathRoot: '/ecellar/' },
     joinclub: { forcePageLoad: 'viewChange', pathRoot: '/ecellar/' },
     joinlist: { forcePageLoad: 'viewChange', pathRoot: '/ecellar/' },
+    passwordreset: { forcePageLoad: 'viewChange', pathRoot: '/ecellar/' },
     product: { forcePageLoad: 'viewChange', pathRoot: '/shop/' },
     products: { forcePageLoad: 'viewChange', pathRoot: '/shop/' },
-    signin: { forcePageLoad: 'viewChange', pathRoot: '/ecellar/' },
-    signout: { forcePageLoad: 'viewChange', pathRoot: '/ecellar/' },
+    reservationlist: { forcePageLoad: 'viewChange', pathRoot: '/ecellar/' },
+    reservationsearch: { forcePageLoad: 'viewChange', pathRoot: '/ecellar/' },
+    reservationtimes: { forcePageLoad: 'viewChange', pathRoot: '/ecellar/' },
     signup: { forcePageLoad: 'viewChange', pathRoot: '/ecellar/' }
   }
 };
 
 Followed by something like this if you are using the @initQueryString@ option:
 
-bc. if (window.location.pathname === '/shop/') {
+bc. if (window.location.pathname.indexOf('/shop/') === 0) {
   epubOptions.initQueryString = true;
   epubOptions.pathRoot = '/shop/';
 }
-else if (window.location.pathname === '/ecellar/') {
+else if (window.location.pathname.indexOf('/ecellar/') === 0) {
   epubOptions.initQueryString = true;
   epubOptions.pathRoot = '/ecellar/';
 }
