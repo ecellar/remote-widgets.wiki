@@ -46,7 +46,11 @@ And then include something like this in your template's HTML @head@ area:
 bc. epubOptions = {
   APIKey: '<provided by eCellar>',
   pathRoot: '/shop/',
-  initQueryString: false // note that this is false
+  initQueryString: false, // note that this is false
+  viewAliases: {
+    account: { forcePageLoad: 'viewchange' },
+    cart: { forcePageLoad: 'viewchange' }
+  }
 };
 
 Followed by something like this if you are using the @initQueryString@ option:
