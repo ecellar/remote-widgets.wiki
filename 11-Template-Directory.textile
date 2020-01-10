@@ -28,9 +28,9 @@ These are used in the customer account management area of the SPA.
 "CreateClubSubscription__Address":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription__Address.html (added 11/4/19)
 "CreateClubSubscription__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription__PaymentMethod.html (added 11/4/19)
 "CreateClubSubscription__Tier":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription__Tier.html (added 11/4/19)
-"CreateBillingAddress":https://cdn.ecellar-rw.com/1/docs/account/CreateBillingAddress.html
+"CreateBillingAddress":https://cdn.ecellar-rw.com/1/docs/account/CreateBillingAddress.html [ADA]
 "CreatePaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/CreatePaymentMethod.html
-"CreateShippingAddress":https://cdn.ecellar-rw.com/1/docs/account/CreateShippingAddress.html
+"CreateShippingAddress":https://cdn.ecellar-rw.com/1/docs/account/CreateShippingAddress.html [ADA]
 "Dashboard":https://cdn.ecellar-rw.com/1/docs/account/Dashboard.html
 - modified 11/4/19: new club join link
 - modified 12/9/19: new allocation message and link
