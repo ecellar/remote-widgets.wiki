@@ -36,12 +36,12 @@ These are used in the customer account management area of the SPA.
 - modified 12/9/19: new allocation message and link
 "DeletePaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/DeletePaymentMethod.html
 "DeleteShippingAddress":https://cdn.ecellar-rw.com/1/docs/account/DeleteShippingAddress.html
-"EditBillingAddress":https://cdn.ecellar-rw.com/1/docs/account/EditBillingAddress.html
+"EditBillingAddress":https://cdn.ecellar-rw.com/1/docs/account/EditBillingAddress.html [ADA]
 "EditClubSubscription":https://cdn.ecellar-rw.com/1/docs/account/EditClubSubscription.html
 "EditClubSubscription__Address":https://cdn.ecellar-rw.com/1/docs/account/EditClubSubscription__Address.html
 "EditClubSubscription__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/EditClubSubscription__PaymentMethod.html
 "EditProfile":https://cdn.ecellar-rw.com/1/docs/account/EditProfile.html
-"EditShippingAddress":https://cdn.ecellar-rw.com/1/docs/account/EditShippingAddress.html
+"EditShippingAddress":https://cdn.ecellar-rw.com/1/docs/account/EditShippingAddress.html [ADA]
 "OrderDetail":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail.html
 "OrderDetail__Payment__CC":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Payment__CC.html
 "OrderDetail__Payment__Cash":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Payment__Cash.html
