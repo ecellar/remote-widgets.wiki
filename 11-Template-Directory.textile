@@ -161,7 +161,7 @@ These are used to render products and categories.
 "CategoryWithProducts":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts.html
 "CategoryWithProducts__Option":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts__Option.html
 "CategoryWithProducts__Product":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts__Product.html
-"ProductDetail":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail.html
+"ProductDetail":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail.html [ADA]
 "ProductDetail__Option":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail__Option.html
 
 h2. Reservation
