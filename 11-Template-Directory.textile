@@ -97,13 +97,13 @@ These are used for the checkout process. If you customize any of these, be sure 
 
 "Checkout__ProgressBar":https://cdn.ecellar-rw.com/1/docs/checkout/Checkout__ProgressBar.html
 "CheckoutThankYou":https://cdn.ecellar-rw.com/1/docs/checkout/CheckoutThankYou.html
-"CreateBillingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/CreateBillingAddress.html
+"CreateBillingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/CreateBillingAddress.html [ADA]
 "CreatePaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/CreatePaymentMethod.html
-"CreateShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/CreateShippingAddress.html
+"CreateShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/CreateShippingAddress.html [ADA]
 "DeletePaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/DeletePaymentMethod.html
 "DeleteShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/DeleteShippingAddress.html
-"EditBillingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/EditBillingAddress.html
-"EditShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/EditShippingAddress.html
+"EditBillingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/EditBillingAddress.html [ADA]
+"EditShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/EditShippingAddress.html [ADA]
 "OrderReview":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview.html
 - modified 12/9/19: new allocation sections
 "OrderReview__CartItem":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem.html
