@@ -126,14 +126,14 @@ h2. Login
 
 These are used for customer sign in, sign out and other authentication related functions.
 
-"AccountFound":https://cdn.ecellar-rw.com/1/docs/login/AccountFound.html
-"CreateAccount":https://cdn.ecellar-rw.com/1/docs/login/CreateAccount.html
-"ForgotPassword":https://cdn.ecellar-rw.com/1/docs/login/ForgotPassword.html
+"AccountFound":https://cdn.ecellar-rw.com/1/docs/login/AccountFound.html [ADA]
+"CreateAccount":https://cdn.ecellar-rw.com/1/docs/login/CreateAccount.html [ADA]
+"ForgotPassword":https://cdn.ecellar-rw.com/1/docs/login/ForgotPassword.html [ADA]
 "ForgotPasswordComplete":https://cdn.ecellar-rw.com/1/docs/login/ForgotPasswordComplete.html
-"LocateAccount":https://cdn.ecellar-rw.com/1/docs/login/LocateAccount.html
+"LocateAccount":https://cdn.ecellar-rw.com/1/docs/login/LocateAccount.html [ADA]
 "Logout":https://cdn.ecellar-rw.com/1/docs/login/Logout.html
 "Presence":https://cdn.ecellar-rw.com/1/docs/login/Presence.html
-"ResetPassword":https://cdn.ecellar-rw.com/1/docs/login/ResetPassword.html
+"ResetPassword":https://cdn.ecellar-rw.com/1/docs/login/ResetPassword.html [ADA]
 "ResetPasswordComplete":https://cdn.ecellar-rw.com/1/docs/login/ResetPasswordComplete.html
 
 h2. Notification
@@ -192,16 +192,16 @@ These are used for various ways of creating a new customer account.
 
 Note: the templates used for joining a club are part of a workflow and work together to lead a user through the process. If you customize any of them, be sure to fully test the signup process.
 
-"CreateCustomer":https://cdn.ecellar-rw.com/1/docs/signup/CreateCustomer.html
+"CreateCustomer":https://cdn.ecellar-rw.com/1/docs/signup/CreateCustomer.html [ADA]
 "CreateCustomerThankYou":https://cdn.ecellar-rw.com/1/docs/signup/CreateCustomerThankYou.html
 "JoinClub":https://cdn.ecellar-rw.com/1/docs/signup/JoinClub.html
 "JoinClub__ProgressBar":https://cdn.ecellar-rw.com/1/docs/signup/JoinClub__ProgressBar.html
-"JoinClubCreateBillingAddress":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateBillingAddress.html
-"JoinClubCreateCustomer":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateCustomer.html
+"JoinClubCreateBillingAddress":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateBillingAddress.html [ADA]
+"JoinClubCreateCustomer":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateCustomer.html [ADA]
 - modified 11/4/19: tweaked for username check
 "JoinClubCreateCustomer__EmailTaken":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateCustomer__EmailTaken.html (added 11/4/19)
 "JoinClubCreatePaymentMethod":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreatePaymentMethod.html
-"JoinClubCreateShippingAddress":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateShippingAddress.html
+"JoinClubCreateShippingAddress":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateShippingAddress.html [ADA]
 "JoinClubReview":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview.html
 "JoinClubReview__AccountInfo":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview__AccountInfo.html
 "JoinClubReview__BillingAddress":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview__BillingAddress.html
@@ -210,10 +210,10 @@ Note: the templates used for joining a club are part of a workflow and work toge
 "JoinClubSelectTier":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubSelectTier.html
 "JoinClubSelectTier__Tier":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubSelectTier__Tier.html
 "JoinClubThankYou":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubThankYou.html
-"JoinList":https://cdn.ecellar-rw.com/1/docs/signup/JoinList.html
-"JoinList__TagMultiple":https://cdn.ecellar-rw.com/1/docs/signup/JoinList__TagMultiple.html
-"JoinList__TagMultiple__Choice":https://cdn.ecellar-rw.com/1/docs/signup/JoinList__TagMultiple__Choice.html
-"JoinList__TagSingle":https://cdn.ecellar-rw.com/1/docs/signup/JoinList__TagSingle.html
+"JoinList":https://cdn.ecellar-rw.com/1/docs/signup/JoinList.html [ADA]
+"JoinList__TagMultiple":https://cdn.ecellar-rw.com/1/docs/signup/JoinList__TagMultiple.html [ADA]
+"JoinList__TagMultiple__Choice":https://cdn.ecellar-rw.com/1/docs/signup/JoinList__TagMultiple__Choice.html [ADA]
+"JoinList__TagSingle":https://cdn.ecellar-rw.com/1/docs/signup/JoinList__TagSingle.html [ADA]
 "JoinList__TagSingle__Choice":https://cdn.ecellar-rw.com/1/docs/signup/JoinList__TagSingle__Choice.html
 "JoinListThankYou":https://cdn.ecellar-rw.com/1/docs/signup/JoinListThankYou.html
 
