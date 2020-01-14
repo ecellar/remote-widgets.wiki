@@ -150,17 +150,17 @@ h2. Products
 
 These are used to render products and categories.
 
-"CategoriesList":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList.html
-"CategoriesList__Category":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList__Category.html
+"CategoriesList":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList.html [ADA]
+"CategoriesList__Category":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList__Category.html [ADA]
 "CategoriesList__Option":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList__Option.html
-"CategoriesList__Product":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList__Product.html
+"CategoriesList__Product":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList__Product.html [ADA]
 "CategoryDetailList":https://cdn.ecellar-rw.com/1/docs/products/CategoryDetailList.html
 "CategoryDetailList__Category":https://cdn.ecellar-rw.com/1/docs/products/CategoryDetailList__Category.html
 "CategoryList":https://cdn.ecellar-rw.com/1/docs/products/CategoryList.html
 "CategoryList__Category":https://cdn.ecellar-rw.com/1/docs/products/CategoryList__Category.html
 "CategoryWithProducts":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts.html
 "CategoryWithProducts__Option":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts__Option.html
-"CategoryWithProducts__Product":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts__Product.html
+"CategoryWithProducts__Product":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts__Product.html [ADA]
 "ProductDetail":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail.html [ADA]
 "ProductDetail__Option":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail__Option.html
 
