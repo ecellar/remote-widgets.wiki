@@ -158,7 +158,7 @@ These are used to render products and categories.
 "CategoryDetailList__Category":https://cdn.ecellar-rw.com/1/docs/products/CategoryDetailList__Category.html
 "CategoryList":https://cdn.ecellar-rw.com/1/docs/products/CategoryList.html
 "CategoryList__Category":https://cdn.ecellar-rw.com/1/docs/products/CategoryList__Category.html
-"CategoryWithProducts":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts.html
+"CategoryWithProducts":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts.html [ADA]
 "CategoryWithProducts__Option":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts__Option.html
 "CategoryWithProducts__Product":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts__Product.html [ADA]
 "ProductDetail":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail.html [ADA]
