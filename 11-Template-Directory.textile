@@ -82,11 +82,12 @@ h2. Cart
 
 These are used for shopping cart management.
 
-"GeneralCart":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart.html
+"GeneralCart":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart.html [ADA]
 - modified 12/9/19: new allocation section
+"GeneralCart__AllocatedProduct":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__AllocatedProduct.html (added 12/9/19) [ADA]
 "GeneralCart__Product__Option":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product__Option.html
-"GeneralCart__Product_A":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product_A.html
-"GeneralCart__Product_B":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product_B.html
+"GeneralCart__Product_A":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product_A.html [ADA]
+"GeneralCart__Product_B":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product_B.html [ADA]
 "GeneralCartEmpty":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCartEmpty.html
 "GeneralCartRemove":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCartRemove.html
 "MiniCart":https://cdn.ecellar-rw.com/1/docs/cart/MiniCart.html
