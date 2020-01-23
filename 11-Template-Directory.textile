@@ -90,7 +90,7 @@ These are used for shopping cart management.
 "GeneralCart__Product_B":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product_B.html [ADA]
 "GeneralCartEmpty":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCartEmpty.html
 "GeneralCartRemove":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCartRemove.html
-"MiniCart":https://cdn.ecellar-rw.com/1/docs/cart/MiniCart.html
+"MiniCart":https://cdn.ecellar-rw.com/1/docs/cart/MiniCart.html [ADA]
 
 h2. Checkout
 
@@ -110,12 +110,12 @@ These are used for the checkout process. If you customize any of these, be sure 
 "OrderReview__CartItem":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem.html
 "OrderReview__ShipMethodOption":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__ShipMethodOption.html
 "ReplacePaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/ReplacePaymentMethod.html
-"SelectPaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPaymentMethod.html
-"SelectPaymentMethod__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPaymentMethod__PaymentMethod.html
-"SelectPickupLocation":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPickupLocation.html
-"SelectPickupLocation__Location":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPickupLocation__Location.html
-"SelectShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/SelectShippingAddress.html
-"SelectShippingAddress__Address":https://cdn.ecellar-rw.com/1/docs/checkout/SelectShippingAddress__Address.html
+"SelectPaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPaymentMethod.html [ADA]
+"SelectPaymentMethod__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPaymentMethod__PaymentMethod.html [ADA]
+"SelectPickupLocation":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPickupLocation.html [ADA]
+"SelectPickupLocation__Location":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPickupLocation__Location.html [ADA]
+"SelectShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/SelectShippingAddress.html [ADA]
+"SelectShippingAddress__Address":https://cdn.ecellar-rw.com/1/docs/checkout/SelectShippingAddress__Address.html [ADA]
 
 h2. Core
 
