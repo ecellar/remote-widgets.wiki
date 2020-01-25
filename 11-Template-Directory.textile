@@ -97,9 +97,9 @@ h2. Checkout
 These are used for the checkout process. If you customize any of these, be sure to fully test your changes before putting them into production. The checkout process is a workflow and all of these templates work in concert to provide steps of the workflow.
 
 "Checkout__ProgressBar":https://cdn.ecellar-rw.com/1/docs/checkout/Checkout__ProgressBar.html
-"CheckoutThankYou":https://cdn.ecellar-rw.com/1/docs/checkout/CheckoutThankYou.html
+"CheckoutThankYou":https://cdn.ecellar-rw.com/1/docs/checkout/CheckoutThankYou.html [ADA]
 "CreateBillingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/CreateBillingAddress.html [ADA]
-"CreatePaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/CreatePaymentMethod.html
+"CreatePaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/CreatePaymentMethod.html [ADA]
 "CreateShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/CreateShippingAddress.html [ADA]
 "DeletePaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/DeletePaymentMethod.html
 "DeleteShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/DeleteShippingAddress.html
@@ -109,7 +109,7 @@ These are used for the checkout process. If you customize any of these, be sure 
 - modified 12/9/19: new allocation sections
 "OrderReview__CartItem":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem.html
 "OrderReview__ShipMethodOption":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__ShipMethodOption.html
-"ReplacePaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/ReplacePaymentMethod.html
+"ReplacePaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/ReplacePaymentMethod.html [ADA]
 "SelectPaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPaymentMethod.html [ADA]
 "SelectPaymentMethod__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPaymentMethod__PaymentMethod.html [ADA]
 "SelectPickupLocation":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPickupLocation.html [ADA]
@@ -121,7 +121,7 @@ h2. Core
 
 This is a core template and should generally not be customized.
 
-"OEPayform":https://cdn.ecellar-rw.com/1/docs/core/OEPayform.html
+"OEPayform":https://cdn.ecellar-rw.com/1/docs/core/OEPayform.html [ADA]
 
 h2. Login
 
@@ -199,15 +199,15 @@ Note: the templates used for joining a club are part of a workflow and work toge
 "JoinClubCreateCustomer":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateCustomer.html [ADA]
 - modified 11/4/19: tweaked for username check
 "JoinClubCreateCustomer__EmailTaken":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateCustomer__EmailTaken.html (added 11/4/19)
-"JoinClubCreatePaymentMethod":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreatePaymentMethod.html
+"JoinClubCreatePaymentMethod":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreatePaymentMethod.html [ADA]
 "JoinClubCreateShippingAddress":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateShippingAddress.html [ADA]
-"JoinClubReview":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview.html
+"JoinClubReview":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview.html [ADA]
 "JoinClubReview__AccountInfo":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview__AccountInfo.html
 "JoinClubReview__BillingAddress":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview__BillingAddress.html
 "JoinClubReview__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview__PaymentMethod.html
 "JoinClubReview__ShippingAddress":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview__ShippingAddress.html
-"JoinClubSelectTier":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubSelectTier.html
-"JoinClubSelectTier__Tier":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubSelectTier__Tier.html
+"JoinClubSelectTier":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubSelectTier.html [ADA]
+"JoinClubSelectTier__Tier":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubSelectTier__Tier.html [ADA]
 "JoinClubThankYou":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubThankYou.html
 "JoinList":https://cdn.ecellar-rw.com/1/docs/signup/JoinList.html [ADA]
 "JoinList__TagMultiple":https://cdn.ecellar-rw.com/1/docs/signup/JoinList__TagMultiple.html [ADA]
