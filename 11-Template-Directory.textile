@@ -76,7 +76,7 @@ These are used for email campaign related functionality.
 
 "Unsubscribe":https://cdn.ecellar-rw.com/1/docs/campaign/Unsubscribe.html
 "UnsubscribeThankYou":https://cdn.ecellar-rw.com/1/docs/campaign/UnsubscribeThankYou.html
-"WebView":https://cdn.ecellar-rw.com/1/docs/campaign/WebView.html
+"WebView":https://cdn.ecellar-rw.com/1/docs/campaign/WebView.html [ADA]
 
 h2. Cart
 
