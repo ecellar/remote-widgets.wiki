@@ -133,7 +133,7 @@ These are used for customer sign in, sign out and other authentication related f
 "ForgotPasswordComplete":https://cdn.ecellar-rw.com/1/docs/login/ForgotPasswordComplete.html
 "LocateAccount":https://cdn.ecellar-rw.com/1/docs/login/LocateAccount.html [ADA]
 "Logout":https://cdn.ecellar-rw.com/1/docs/login/Logout.html
-"Presence":https://cdn.ecellar-rw.com/1/docs/login/Presence.html
+"Presence":https://cdn.ecellar-rw.com/1/docs/login/Presence.html (deprecated)
 "ResetPassword":https://cdn.ecellar-rw.com/1/docs/login/ResetPassword.html [ADA]
 "ResetPasswordComplete":https://cdn.ecellar-rw.com/1/docs/login/ResetPasswordComplete.html
 
