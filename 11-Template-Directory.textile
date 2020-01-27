@@ -16,7 +16,7 @@ These are used in the customer account management area of the SPA.
 "AllocationCart__Option":https://cdn.ecellar-rw.com/1/docs/account/AllocationCart__Option.html (added 12/9/19)
 "AllocationCart__Product":https://cdn.ecellar-rw.com/1/docs/account/AllocationCart__Product.html (added 12/9/19)
 "AllocationUnavailable":https://cdn.ecellar-rw.com/1/docs/account/AllocationUnavailable.html (added 12/9/19)
-"ChangePassword":https://cdn.ecellar-rw.com/1/docs/account/ChangePassword.html
+"ChangePassword":https://cdn.ecellar-rw.com/1/docs/account/ChangePassword.html [ADA]
 "ChangePasswordComplete":https://cdn.ecellar-rw.com/1/docs/account/ChangePasswordComplete.html
 "ChangeUsername":https://cdn.ecellar-rw.com/1/docs/account/ChangeUsername.html (added 11/18/19)
 "ClubSubscriptionThankYou":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptionThankYou.html (added 11/4/19)
@@ -40,7 +40,7 @@ These are used in the customer account management area of the SPA.
 "EditClubSubscription":https://cdn.ecellar-rw.com/1/docs/account/EditClubSubscription.html
 "EditClubSubscription__Address":https://cdn.ecellar-rw.com/1/docs/account/EditClubSubscription__Address.html
 "EditClubSubscription__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/EditClubSubscription__PaymentMethod.html
-"EditProfile":https://cdn.ecellar-rw.com/1/docs/account/EditProfile.html
+"EditProfile":https://cdn.ecellar-rw.com/1/docs/account/EditProfile.html [ADA]
 "EditShippingAddress":https://cdn.ecellar-rw.com/1/docs/account/EditShippingAddress.html [ADA]
 "OrderDetail":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail.html
 "OrderDetail__Payment__CC":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Payment__CC.html
@@ -51,14 +51,14 @@ These are used in the customer account management area of the SPA.
 "OrderDetail__TrackingInfo":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__TrackingInfo.html
 "Orders":https://cdn.ecellar-rw.com/1/docs/account/Orders.html
 "Orders__Order":https://cdn.ecellar-rw.com/1/docs/account/Orders__Order.html
-"PaymentMethods":https://cdn.ecellar-rw.com/1/docs/account/PaymentMethods.html
-"PaymentMethods__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/PaymentMethods__PaymentMethod.html
+"PaymentMethods":https://cdn.ecellar-rw.com/1/docs/account/PaymentMethods.html [ADA]
+"PaymentMethods__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/PaymentMethods__PaymentMethod.html [ADA]
 "ReplacePaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/ReplacePaymentMethod.html
 "Reservations":https://cdn.ecellar-rw.com/1/docs/account/Reservations.html
 "Reservations__Reservation":https://cdn.ecellar-rw.com/1/docs/account/Reservations__Reservation.html
 - modified 11/18/19: removed a comment
-"ShippingAddresses":https://cdn.ecellar-rw.com/1/docs/account/ShippingAddresses.html
-"ShippingAddresses__Address":https://cdn.ecellar-rw.com/1/docs/account/ShippingAddresses__Address.html
+"ShippingAddresses":https://cdn.ecellar-rw.com/1/docs/account/ShippingAddresses.html [ADA]
+"ShippingAddresses__Address":https://cdn.ecellar-rw.com/1/docs/account/ShippingAddresses__Address.html [ADA]
 
 h2. Base
 
@@ -107,7 +107,8 @@ These are used for the checkout process. If you customize any of these, be sure 
 "EditShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/EditShippingAddress.html [ADA]
 "OrderReview":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview.html [ADA]
 - modified 12/9/19: new allocation sections
-"OrderReview__CartItem":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem.html
+"OrderReview__CartItem":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem.html [ADA]
+"OrderReview__CartItem__Allocated":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem__Allocated.html (added 12/9/19) [ADA]
 "OrderReview__ShipMethodOption":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__ShipMethodOption.html
 "ReplacePaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/ReplacePaymentMethod.html [ADA]
 "SelectPaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPaymentMethod.html [ADA]
