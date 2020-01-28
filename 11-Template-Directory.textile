@@ -175,16 +175,16 @@ __Added 11/18/19__
 "ReservationBook__Contact":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__Contact.html
 "ReservationBook__PayMethod":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__PayMethod.html
 "ReservationBook__SelectPayMethod":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__SelectPayMethod.html
-"ReservationList":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationList.html
-"ReservationList__Item":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationList__Item.html
-"ReservationSearch":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationSearch.html
-"ReservationSearch__Date":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationSearch__Date.html
-"ReservationSearch__Item":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationSearch__Item.html
-"ReservationSearch__Time":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationSearch__Time.html
+"ReservationList":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationList.html [ADA]
+"ReservationList__Item":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationList__Item.html [ADA]
+"ReservationSearch":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationSearch.html [ADA]
+"ReservationSearch__Date":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationSearch__Date.html [ADA]
+"ReservationSearch__Item":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationSearch__Item.html [ADA]
+"ReservationSearch__Time":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationSearch__Time.html [ADA]
 "ReservationThankYou":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationThankYou.html
-"ReservationTimes":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationTimes.html
-"ReservationTimes__Date":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationTimes__Date.html
-"ReservationTimes__Time":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationTimes__Time.html
+"ReservationTimes":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationTimes.html [ADA]
+"ReservationTimes__Date":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationTimes__Date.html [ADA]
+"ReservationTimes__Time":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationTimes__Time.html [ADA]
 
 h2. Signup
 
