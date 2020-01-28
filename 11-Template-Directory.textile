@@ -170,11 +170,11 @@ These are used to render reservation related functionality.
 
 __Added 11/18/19__
 
-"CreatePaymentMethod":https://cdn.ecellar-rw.com/1/docs/reservation/CreatePaymentMethod.html
-"ReservationBook":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook.html
-"ReservationBook__Contact":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__Contact.html
-"ReservationBook__PayMethod":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__PayMethod.html
-"ReservationBook__SelectPayMethod":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__SelectPayMethod.html
+"CreatePaymentMethod":https://cdn.ecellar-rw.com/1/docs/reservation/CreatePaymentMethod.html [ADA]
+"ReservationBook":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook.html [ADA]
+"ReservationBook__Contact":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__Contact.html [ADA]
+"ReservationBook__PayMethod":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__PayMethod.html [ADA]
+"ReservationBook__SelectPayMethod":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__SelectPayMethod.html [ADA]
 "ReservationList":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationList.html [ADA]
 "ReservationList__Item":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationList__Item.html [ADA]
 "ReservationSearch":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationSearch.html [ADA]
