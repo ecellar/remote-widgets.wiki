@@ -29,7 +29,7 @@ These are used in the customer account management area of the SPA.
 "CreateClubSubscription__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription__PaymentMethod.html (added 11/4/19) [ADA]
 "CreateClubSubscription__Tier":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription__Tier.html (added 11/4/19) [ADA]
 "CreateBillingAddress":https://cdn.ecellar-rw.com/1/docs/account/CreateBillingAddress.html [ADA]
-"CreatePaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/CreatePaymentMethod.html
+"CreatePaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/CreatePaymentMethod.html [ADA]
 "CreateShippingAddress":https://cdn.ecellar-rw.com/1/docs/account/CreateShippingAddress.html [ADA]
 "Dashboard":https://cdn.ecellar-rw.com/1/docs/account/Dashboard.html
 - modified 11/4/19: new club join link
@@ -53,7 +53,7 @@ These are used in the customer account management area of the SPA.
 "Orders__Order":https://cdn.ecellar-rw.com/1/docs/account/Orders__Order.html
 "PaymentMethods":https://cdn.ecellar-rw.com/1/docs/account/PaymentMethods.html [ADA]
 "PaymentMethods__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/PaymentMethods__PaymentMethod.html [ADA]
-"ReplacePaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/ReplacePaymentMethod.html
+"ReplacePaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/ReplacePaymentMethod.html [ADA]
 "Reservations":https://cdn.ecellar-rw.com/1/docs/account/Reservations.html
 "Reservations__Reservation":https://cdn.ecellar-rw.com/1/docs/account/Reservations__Reservation.html
 - modified 11/18/19: removed a comment
