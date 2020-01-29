@@ -20,9 +20,9 @@ These are used in the customer account management area of the SPA.
 "ChangePasswordComplete":https://cdn.ecellar-rw.com/1/docs/account/ChangePasswordComplete.html
 "ChangeUsername":https://cdn.ecellar-rw.com/1/docs/account/ChangeUsername.html (added 11/18/19) [ADA]
 "ClubSubscriptionThankYou":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptionThankYou.html (added 11/4/19)
-"ClubSubscriptions":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions.html
-"ClubSubscriptions__Subscription__Pickup":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions__Subscription__Pickup.html
-"ClubSubscriptions__Subscription__Shipment":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions__Subscription__Shipment.html
+"ClubSubscriptions":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions.html [ADA]
+"ClubSubscriptions__Subscription__Pickup":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions__Subscription__Pickup.html [ADA]
+"ClubSubscriptions__Subscription__Shipment":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions__Subscription__Shipment.html [ADA]
 "ClubSubscriptions__Tier":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions__Tier.html
 "CreateClubSubscription":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription.html (added 11/4/19) [ADA]
 "CreateClubSubscription__Address":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription__Address.html (added 11/4/19) [ADA]
