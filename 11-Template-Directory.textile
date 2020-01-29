@@ -8,6 +8,8 @@ All templates and sub-templates used by the SPA are listed below. Templates are 
 
 To view the actual markup used in any template, click the link to open the template in your browser. If you are going to be customizing a template, you can then save a copy of the template for editing.
 
+Templates with an asterisk (*) in the ADA column were updated with accessibility improvements for the ADA Project, released 2/5/20.
+
 h2. Account
 
 These are used in the customer account management area of the SPA.
