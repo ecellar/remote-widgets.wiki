@@ -56,6 +56,18 @@ These are used in the customer account management area of the SPA.
 "Orders__Order":https://cdn.ecellar-rw.com/1/docs/account/Orders__Order.html [ADA]
 "PaymentMethods":https://cdn.ecellar-rw.com/1/docs/account/PaymentMethods.html [ADA]
 "PaymentMethods__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/PaymentMethods__PaymentMethod.html [ADA]
+"RemixCart":https://cdn.ecellar-rw.com/1/docs/account/RemixCart.html (added 3/3/19) [ADA]
+"RemixCart__EditableItem":https://cdn.ecellar-rw.com/1/docs/account/RemixCart__EditableItem.html (added 3/3/19) [ADA]
+"RemixCart__EditableItem__Option":https://cdn.ecellar-rw.com/1/docs/account/RemixCart__EditableItem__Option.html (added 3/3/19)
+"RemixCart__ReadOnlyItem":https://cdn.ecellar-rw.com/1/docs/account/RemixCart__ReadOnlyItem.html (added 3/3/19) [ADA]
+"Remixes":https://cdn.ecellar-rw.com/1/docs/account/Remixes.html (added 3/3/19) [ADA]
+"Remixes__ClubEvent":https://cdn.ecellar-rw.com/1/docs/account/Remixes__ClubEvent.html (added 3/3/19) [ADA]
+"Remixes__ClubEvent__Pickup":https://cdn.ecellar-rw.com/1/docs/account/Remixes__ClubEvent__Pickup.html (added 3/3/19) [ADA]
+"Remixes__ClubEvent__Shipment":https://cdn.ecellar-rw.com/1/docs/account/Remixes__ClubEvent__Shipment.html (added 3/3/19) [ADA]
+"RemixReview":https://cdn.ecellar-rw.com/1/docs/account/RemixReview.html (added 3/3/19) [ADA]
+"RemixReview__CartItem":https://cdn.ecellar-rw.com/1/docs/account/RemixReview__CartItem.html (added 3/3/19) [ADA]
+"RemixReview__ShipMethodOption":https://cdn.ecellar-rw.com/1/docs/account/RemixReview__ShipMethodOption.html (added 3/3/19)
+"RemixThankYou":https://cdn.ecellar-rw.com/1/docs/account/RemixThankYou.html (added 3/3/19) [ADA]
 "ReplacePaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/ReplacePaymentMethod.html [ADA]
 "Reservations":https://cdn.ecellar-rw.com/1/docs/account/Reservations.html
 "Reservations__Reservation":https://cdn.ecellar-rw.com/1/docs/account/Reservations__Reservation.html
