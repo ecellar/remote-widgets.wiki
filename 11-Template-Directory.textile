@@ -44,15 +44,16 @@ These are used in the customer account management area of the SPA.
 "EditClubSubscription__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/EditClubSubscription__PaymentMethod.html
 "EditProfile":https://cdn.ecellar-rw.com/1/docs/account/EditProfile.html [ADA]
 "EditShippingAddress":https://cdn.ecellar-rw.com/1/docs/account/EditShippingAddress.html [ADA]
-"OrderDetail":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail.html
-"OrderDetail__Payment__CC":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Payment__CC.html
-"OrderDetail__Payment__Cash":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Payment__Cash.html
-"OrderDetail__Payment__Check":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Payment__Check.html
-"OrderDetail__Payment__PO":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Payment__PO.html
-"OrderDetail__Product":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Product.html
+"OrderDetail":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail.html [ADA]
+"OrderDetail__Payment__CC":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Payment__CC.html [ADA]
+"OrderDetail__Payment__Cash":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Payment__Cash.html [ADA]
+"OrderDetail__Payment__Check":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Payment__Check.html [ADA]
+"OrderDetail__Payment__PO":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Payment__PO.html [ADA]
+"OrderDetail__Product":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Product.html [ADA]
+"OrderDetail__Product__Requested":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Product__Requested.html (added 12/9/19) [ADA]
 "OrderDetail__TrackingInfo":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__TrackingInfo.html
-"Orders":https://cdn.ecellar-rw.com/1/docs/account/Orders.html
-"Orders__Order":https://cdn.ecellar-rw.com/1/docs/account/Orders__Order.html
+"Orders":https://cdn.ecellar-rw.com/1/docs/account/Orders.html [ADA]
+"Orders__Order":https://cdn.ecellar-rw.com/1/docs/account/Orders__Order.html [ADA]
 "PaymentMethods":https://cdn.ecellar-rw.com/1/docs/account/PaymentMethods.html [ADA]
 "PaymentMethods__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/PaymentMethods__PaymentMethod.html [ADA]
 "ReplacePaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/ReplacePaymentMethod.html [ADA]
