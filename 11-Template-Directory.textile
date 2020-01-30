@@ -202,13 +202,13 @@ These are used to render reservation related functionality.
 |"ReservationList":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationList.html|11/18/19|*|
 |"ReservationList__Item":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationList__Item.html|11/18/19|*|
 |"ReservationSearch":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationSearch.html|11/18/19|*|
-|"ReservationSearch__Date":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationSearch__Date.html|11/18/19|*|
+|"ReservationSearch__Date":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationSearch__Date.html|11/18/19||
 |"ReservationSearch__Item":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationSearch__Item.html|11/18/19|*|
-|"ReservationSearch__Time":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationSearch__Time.html|11/18/19|*|
+|"ReservationSearch__Time":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationSearch__Time.html|11/18/19||
 |"ReservationThankYou":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationThankYou.html|11/18/19||
 |"ReservationTimes":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationTimes.html|11/18/19|*|
-|"ReservationTimes__Date":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationTimes__Date.html|11/18/19|*|
-|"ReservationTimes__Time":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationTimes__Time.html|11/18/19|*|
+|"ReservationTimes__Date":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationTimes__Date.html|11/18/19||
+|"ReservationTimes__Time":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationTimes__Time.html|11/18/19||
 
 h2. Signup
 
