@@ -20,19 +20,19 @@ The eCellar ACP now includes a variety of "Magic" and "Deep" links that can be s
 
 For example, this input label in the messages.json file:
 
-"FirstNameInput": "First name",
+bc. "FirstNameInput": "First name",
 
 is now referenced in other message JSON files as:
 
-"FirstNameInput": "__GENERIC__",
+bc. "FirstNameInput": "__GENERIC__",
 
 And the related validation message is in the messages.json file as:
 
-"first_name_required": "First name is required.",
+bc. "first_name_required": "First name is required.",
 
 and referenced in other message JSON files as:
 
-"first_name_required": "__GENERIC__VALIDATION__",
+bc. "first_name_required": "__GENERIC__VALIDATION__",
 
 This provides a more simple way to change one message and have it affect all places that are using the generic version of it. It's backwards compatible with any custom messages that you may have created already.
 
