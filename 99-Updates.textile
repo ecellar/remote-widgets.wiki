@@ -34,7 +34,7 @@ and referenced in other message JSON files as:
 
 bc. "first_name_required": "__GENERIC__VALIDATION__",
 
-This provides a more simple way to change one message and have it affect all places that are using the generic version of it. It's backwards compatible with any custom messages that you may have created already.
+This provides a more simple way to change one message and have it affect all places that are using the generic version of it.
 
 2. Multiple validation conditions for the same input field no longer yield 2 validation messages. For example, when a birth date was blank the previous validations would show a message that it was required along with another message that it was not a valid date format. Now only one message is shown, conditionally.
 
