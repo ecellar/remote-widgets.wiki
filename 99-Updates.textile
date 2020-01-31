@@ -6,13 +6,19 @@ __Released 2/5/2020__
 
 The eCellar Designer Widgets system has been updated with many accessibility improvements. The changes are primarily in our HTML Templates, via additions to the HTML. All sites will automatically load the updated versions of each template.
 
-If you have customized a template and would like to include the enhancements in your custom version, compare your version to the updated version and copy the enhancements into the appropriate places in your custom version.
+If you have customized a template and would like to include the enhancements in your custom version, compare your custom version to the updated version and copy the enhancements into the appropriate places in your custom version.
 
 All updated templates are marked with an asterisk in the *ADA* column in our [[11 Template Directory]].
 
 *Magic Links:*
 
-The eCellar ACP now includes a variety of "Magic" and "Deep" links that can be sent to customers via email campaigns....
+The eCellar ACP now includes a variety of "Magic" and "Deep" links that can be sent to customers via email campaigns. To support the functionality in our Designer Widgets, we have added two new templates that appear briefly when a Magic or Deep link has been clicked in an email. They are:
+
+In the Account Widget: "DeepLink":https://cdn.ecellar-rw.com/1/docs/account/DeepLink.html
+
+In the Campaign Widget: "MagicLink":https://cdn.ecellar-rw.com/1/docs/campaign/MagicLink.html
+
+Note: these new templates are also listed in our [[11 Template Directory]].
 
 *Form Field Improvements:*
 
