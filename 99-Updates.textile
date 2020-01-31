@@ -34,7 +34,7 @@ and referenced in other message JSON files as:
 
 bc. "first_name_required": "__GENERIC__VALIDATION__",
 
-This provides a more simple way to change one message and have it affect all places that are using the generic version of it.
+This provides a way to change one message and have it affect all places that are using the generic version of it.
 
 If you want to customize these messages on a form-specific basis, you can still do that by replacing @__GENERIC__@ or @__GENERIC__VALIDATION__@ with your own wording.
 
