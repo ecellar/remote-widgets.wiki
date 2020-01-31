@@ -1,4 +1,4 @@
-h2. Accessibility Enhancements, Magic Links and More!
+h2. Accessibility, Magic Links and More!
 
 __Released 2/5/2020__
 
