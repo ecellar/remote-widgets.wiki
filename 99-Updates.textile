@@ -6,7 +6,7 @@ __Released 2/5/2020__
 
 The eCellar Designer Widgets system has been updated with many accessibility improvements. The changes are primarily in our HTML Templates, via additions to the HTML. All sites will automatically load the updated versions of each template.
 
-If you have customized a template and would like to include the enhancements in your custom version, compare your custom version to the updated version and copy the enhancements into the appropriate places in your custom version.
+If you have customized a template and would like to include the enhancements in your custom version, compare your version to the updated version and copy the enhancements into the appropriate places in your custom version.
 
 All updated templates are marked with an asterisk in the *ADA* column in our [[11 Template Directory]].
 
