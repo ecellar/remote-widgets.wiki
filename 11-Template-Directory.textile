@@ -41,6 +41,7 @@ These are used in the customer account management area of the SPA.
 |"Dashboard":https://cdn.ecellar-rw.com/1/docs/account/Dashboard.html
 Modified 11/4/19: new club join link.
 Modified 12/9/19: new allocation message and link|||
+|"DeepLink":https://cdn.ecellar-rw.com/1/docs/account/DeepLink.html|2/5/20||
 |"DeletePaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/DeletePaymentMethod.html|||
 |"DeleteShippingAddress":https://cdn.ecellar-rw.com/1/docs/account/DeleteShippingAddress.html|||
 |"EditBillingAddress":https://cdn.ecellar-rw.com/1/docs/account/EditBillingAddress.html||*|
@@ -96,6 +97,7 @@ h2. Campaign
 These are used for email campaign related functionality.
 
 |_. Template|_.Date Added|_.ADA|
+|"MagicLink":https://cdn.ecellar-rw.com/1/docs/campaign/MagicLink.html|2/5/20||
 |"Unsubscribe":https://cdn.ecellar-rw.com/1/docs/campaign/Unsubscribe.html|||
 |"UnsubscribeThankYou":https://cdn.ecellar-rw.com/1/docs/campaign/UnsubscribeThankYou.html|||
 |"WebView":https://cdn.ecellar-rw.com/1/docs/campaign/WebView.html||*|
