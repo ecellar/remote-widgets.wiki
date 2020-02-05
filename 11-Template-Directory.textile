@@ -31,7 +31,8 @@ These are used in the customer account management area of the SPA.
 |"ClubSubscriptions__Subscription__Pickup":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions__Subscription__Pickup.html||*|
 |"ClubSubscriptions__Subscription__Shipment":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions__Subscription__Shipment.html||*|
 |"ClubSubscriptions__Tier":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions__Tier.html||*|
-|"CreateClubSubscription":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription.html|11/4/19|*|
+|"CreateClubSubscription":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription.html
+Modified 2/12/20: new terms section|11/4/19|*|
 |"CreateClubSubscription__Address":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription__Address.html|11/4/19|*|
 |"CreateClubSubscription__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription__PaymentMethod.html|11/4/19|*|
 |"CreateClubSubscription__Tier":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription__Tier.html|11/4/19|*|
