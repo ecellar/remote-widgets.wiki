@@ -234,7 +234,8 @@ Modified 11/4/19: tweaked for username check||*|
 |"JoinClubCreateCustomer__EmailTaken":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateCustomer__EmailTaken.html|11/4/19||
 |"JoinClubCreatePaymentMethod":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreatePaymentMethod.html||*|
 |"JoinClubCreateShippingAddress":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateShippingAddress.html||*|
-|"JoinClubReview":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview.html||*|
+|"JoinClubReview":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview.html
+Modified 2/12/20: new terms section||*|
 |"JoinClubReview__AccountInfo":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview__AccountInfo.html|||
 |"JoinClubReview__BillingAddress":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview__BillingAddress.html|||
 |"JoinClubReview__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview__PaymentMethod.html|||
