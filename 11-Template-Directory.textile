@@ -142,7 +142,8 @@ modified 12/9/19: new allocation sections||*|
 |"SelectPickupLocation":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPickupLocation.html||*|
 |"SelectPickupLocation__Location":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPickupLocation__Location.html||*|
 |"SelectShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/SelectShippingAddress.html||*|
-|"SelectShippingAddress__Address":https://cdn.ecellar-rw.com/1/docs/checkout/SelectShippingAddress__Address.html||*|
+|"SelectShippingAddress__Address":https://cdn.ecellar-rw.com/1/docs/checkout/SelectShippingAddress__Address.html
+Modified 2/10/20: new message for missing phone||*|
 
 h2. Core
 
