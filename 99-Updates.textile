@@ -1,6 +1,6 @@
 h2. Accessibility, Magic Links and More!
 
-__Released 2/5/2020__
+__Released 2/10/2020__
 
 *Accessibility Enhancements:*
 
