@@ -48,7 +48,7 @@ If you want to customize these messages on a form-specific basis, you can still 
 
 3. Shipping address Add and Edit forms have been updated to require the recipient's phone number.
 
-4. The Checkout > Shipping Addresses list now shows a "Phone is required" message, instead of the selection button, if the address does not have a phone number. Note: users can click the (pre-existing) Edit link to add a phone number to the shipping address.
+4. The Checkout > Shipping Addresses list now shows a "Phone is required" message, instead of the selection button, if an address does not have a phone number. Note: users can click the (pre-existing) Edit link to add a phone number to a shipping address.
 
 h2. Allocations
 
