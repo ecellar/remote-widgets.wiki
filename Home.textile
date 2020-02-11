@@ -9,7 +9,6 @@ The eCellar Designer Widget system provides a way for you to easily add a full r
 - Magic Links
 - Mailing List Signups
 - Customer Account Management
-- Accessibility Features
 - and more...
 
 Designer Widgets are designed to fit nicely into your site, inheriting the site's styling. They have been tested with WordPress, Squarespace and other CMS systems, and also work great on 100% custom sites.
