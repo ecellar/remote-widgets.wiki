@@ -1,3 +1,55 @@
+h2. Accessibility, Magic Links and More!
+
+__Released 2/10/2020__
+
+*Accessibility Enhancements:*
+
+The eCellar Designer Widgets system has been updated with many accessibility improvements. The changes are primarily in our HTML Templates, via additions to the HTML. All sites will automatically load the updated versions of each template.
+
+If you have customized a template and would like to include the enhancements in your custom version, compare your custom version to the updated version and copy the enhancements into the appropriate places in your custom version.
+
+All updated templates are marked with an asterisk in the *ADA* column in our [[11 Template Directory]].
+
+*Magic Links:*
+
+The eCellar ACP now includes a variety of "Magic" and "Deep" links that can be sent to customers via email campaigns. To support the functionality in our Designer Widgets, we have added two new templates that appear briefly when a Magic or Deep link has been clicked in an email. They are:
+
+In the Account Widget: "DeepLink":https://cdn.ecellar-rw.com/1/docs/account/DeepLink.html
+
+In the Campaign Widget: "MagicLink":https://cdn.ecellar-rw.com/1/docs/campaign/MagicLink.html
+
+Note: these new templates are also listed in our [[11 Template Directory]].
+
+*Form Field Improvements:*
+
+1. The most common field label and validation messages have now been centralized in the messages.json file.
+
+For example, this input label in the messages.json file:
+
+bc. "FirstNameInput": "First name",
+
+is now referenced in other message JSON files as:
+
+bc. "FirstNameInput": "__GENERIC__",
+
+And the related validation message is in the messages.json file as:
+
+bc. "first_name_required": "First name is required.",
+
+and referenced in other message JSON files as:
+
+bc. "first_name_required": "__GENERIC__VALIDATION__",
+
+This provides a way to change one message and have it affect all places that are using the generic version of it.
+
+If you want to customize these messages on a form-specific basis, you can still do that by replacing @__GENERIC__@ or @__GENERIC__VALIDATION__@ with your own wording.
+
+2. Multiple validation conditions for the same input field no longer yield 2 validation messages. For example, when a birth date was blank the previous validations would show a message that it was required along with another message that it was not a valid date format. Now only one message is shown, conditionally.
+
+3. Shipping address Add and Edit forms have been updated to require the recipient's phone number.
+
+4. The Checkout > Shipping Addresses list now shows a "Phone is required" message, instead of the selection button, if the address does not have a phone number. Note: users can click the (pre-existing) Edit link to add a phone number to the shipping address.
+
 h2. Allocations
 
 __Released 12/9/2019__

@@ -8,57 +8,78 @@ All templates and sub-templates used by the SPA are listed below. Templates are 
 
 To view the actual markup used in any template, click the link to open the template in your browser. If you are going to be customizing a template, you can then save a copy of the template for editing.
 
+*Notes:*
+
+Templates with a date in the Date Added column were added after our initial 1.0 release.
+
+Templates with an asterisk (*) in the ADA column were updated as part of our Accessibility Improvements Project, released 2/10/20.
+
 h2. Account
 
 These are used in the customer account management area of the SPA.
 
-"AllocationCart":https://cdn.ecellar-rw.com/1/docs/account/AllocationCart.html (added 12/9/19)
-"AllocationCart__Option":https://cdn.ecellar-rw.com/1/docs/account/AllocationCart__Option.html (added 12/9/19)
-"AllocationCart__Product":https://cdn.ecellar-rw.com/1/docs/account/AllocationCart__Product.html (added 12/9/19)
-"AllocationUnavailable":https://cdn.ecellar-rw.com/1/docs/account/AllocationUnavailable.html (added 12/9/19)
-"ChangePassword":https://cdn.ecellar-rw.com/1/docs/account/ChangePassword.html
-"ChangePasswordComplete":https://cdn.ecellar-rw.com/1/docs/account/ChangePasswordComplete.html
-"ChangeUsername":https://cdn.ecellar-rw.com/1/docs/account/ChangeUsername.html (added 11/18/19)
-"ClubSubscriptionThankYou":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptionThankYou.html (added 11/4/19)
-"ClubSubscriptions":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions.html
-"ClubSubscriptions__Subscription__Pickup":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions__Subscription__Pickup.html
-"ClubSubscriptions__Subscription__Shipment":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions__Subscription__Shipment.html
-"ClubSubscriptions__Tier":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions__Tier.html
-"CreateClubSubscription":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription.html (added 11/4/19)
-"CreateClubSubscription__Address":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription__Address.html (added 11/4/19)
-"CreateClubSubscription__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription__PaymentMethod.html (added 11/4/19)
-"CreateClubSubscription__Tier":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription__Tier.html (added 11/4/19)
-"CreateBillingAddress":https://cdn.ecellar-rw.com/1/docs/account/CreateBillingAddress.html
-"CreatePaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/CreatePaymentMethod.html
-"CreateShippingAddress":https://cdn.ecellar-rw.com/1/docs/account/CreateShippingAddress.html
-"Dashboard":https://cdn.ecellar-rw.com/1/docs/account/Dashboard.html
-- modified 11/4/19: new club join link
-- modified 12/9/19: new allocation message and link
-"DeletePaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/DeletePaymentMethod.html
-"DeleteShippingAddress":https://cdn.ecellar-rw.com/1/docs/account/DeleteShippingAddress.html
-"EditBillingAddress":https://cdn.ecellar-rw.com/1/docs/account/EditBillingAddress.html
-"EditClubSubscription":https://cdn.ecellar-rw.com/1/docs/account/EditClubSubscription.html
-"EditClubSubscription__Address":https://cdn.ecellar-rw.com/1/docs/account/EditClubSubscription__Address.html
-"EditClubSubscription__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/EditClubSubscription__PaymentMethod.html
-"EditProfile":https://cdn.ecellar-rw.com/1/docs/account/EditProfile.html
-"EditShippingAddress":https://cdn.ecellar-rw.com/1/docs/account/EditShippingAddress.html
-"OrderDetail":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail.html
-"OrderDetail__Payment__CC":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Payment__CC.html
-"OrderDetail__Payment__Cash":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Payment__Cash.html
-"OrderDetail__Payment__Check":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Payment__Check.html
-"OrderDetail__Payment__PO":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Payment__PO.html
-"OrderDetail__Product":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Product.html
-"OrderDetail__TrackingInfo":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__TrackingInfo.html
-"Orders":https://cdn.ecellar-rw.com/1/docs/account/Orders.html
-"Orders__Order":https://cdn.ecellar-rw.com/1/docs/account/Orders__Order.html
-"PaymentMethods":https://cdn.ecellar-rw.com/1/docs/account/PaymentMethods.html
-"PaymentMethods__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/PaymentMethods__PaymentMethod.html
-"ReplacePaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/ReplacePaymentMethod.html
-"Reservations":https://cdn.ecellar-rw.com/1/docs/account/Reservations.html
-"Reservations__Reservation":https://cdn.ecellar-rw.com/1/docs/account/Reservations__Reservation.html
-- modified 11/18/19: removed a comment
-"ShippingAddresses":https://cdn.ecellar-rw.com/1/docs/account/ShippingAddresses.html
-"ShippingAddresses__Address":https://cdn.ecellar-rw.com/1/docs/account/ShippingAddresses__Address.html
+|_. Template|_.Date Added|_.ADA|
+|"AllocationCart":https://cdn.ecellar-rw.com/1/docs/account/AllocationCart.html|12/9/19|*|
+|"AllocationCart__Option":https://cdn.ecellar-rw.com/1/docs/account/AllocationCart__Option.html|12/9/19||
+|"AllocationCart__Product":https://cdn.ecellar-rw.com/1/docs/account/AllocationCart__Product.html|12/9/19|*|
+|"AllocationUnavailable":https://cdn.ecellar-rw.com/1/docs/account/AllocationUnavailable.html|12/9/19||
+|"ChangePassword":https://cdn.ecellar-rw.com/1/docs/account/ChangePassword.html||*|
+|"ChangePasswordComplete":https://cdn.ecellar-rw.com/1/docs/account/ChangePasswordComplete.html|||
+|"ChangeUsername":https://cdn.ecellar-rw.com/1/docs/account/ChangeUsername.html|11/18/19|*|
+|"ClubSubscriptionThankYou":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptionThankYou.html|11/4/19||
+|"ClubSubscriptions":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions.html||*|
+|"ClubSubscriptions__Subscription__Pickup":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions__Subscription__Pickup.html||*|
+|"ClubSubscriptions__Subscription__Shipment":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions__Subscription__Shipment.html||*|
+|"ClubSubscriptions__Tier":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions__Tier.html||*|
+|"CreateClubSubscription":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription.html|11/4/19|*|
+|"CreateClubSubscription__Address":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription__Address.html|11/4/19|*|
+|"CreateClubSubscription__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription__PaymentMethod.html|11/4/19|*|
+|"CreateClubSubscription__Tier":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription__Tier.html|11/4/19|*|
+|"CreateBillingAddress":https://cdn.ecellar-rw.com/1/docs/account/CreateBillingAddress.html||*|
+|"CreatePaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/CreatePaymentMethod.html||*|
+|"CreateShippingAddress":https://cdn.ecellar-rw.com/1/docs/account/CreateShippingAddress.html||*|
+|"Dashboard":https://cdn.ecellar-rw.com/1/docs/account/Dashboard.html
+Modified 11/4/19: new club join link.
+Modified 12/9/19: new allocation message and link|||
+|"DeepLink":https://cdn.ecellar-rw.com/1/docs/account/DeepLink.html|2/10/20||
+|"DeletePaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/DeletePaymentMethod.html|||
+|"DeleteShippingAddress":https://cdn.ecellar-rw.com/1/docs/account/DeleteShippingAddress.html|||
+|"EditBillingAddress":https://cdn.ecellar-rw.com/1/docs/account/EditBillingAddress.html||*|
+|"EditClubSubscription":https://cdn.ecellar-rw.com/1/docs/account/EditClubSubscription.html||*|
+|"EditClubSubscription__Address":https://cdn.ecellar-rw.com/1/docs/account/EditClubSubscription__Address.html||*|
+|"EditClubSubscription__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/EditClubSubscription__PaymentMethod.html||*|
+|"EditProfile":https://cdn.ecellar-rw.com/1/docs/account/EditProfile.html||*|
+|"EditShippingAddress":https://cdn.ecellar-rw.com/1/docs/account/EditShippingAddress.html||*|
+|"OrderDetail":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail.html||*|
+|"OrderDetail__Payment__CC":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Payment__CC.html||*|
+|"OrderDetail__Payment__Cash":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Payment__Cash.html||*|
+|"OrderDetail__Payment__Check":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Payment__Check.html||*|
+|"OrderDetail__Payment__PO":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Payment__PO.html||*|
+|"OrderDetail__Product":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Product.html||*|
+|"OrderDetail__Product__Requested":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Product__Requested.html|12/9/19|*|
+|"OrderDetail__TrackingInfo":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__TrackingInfo.html|||
+|"Orders":https://cdn.ecellar-rw.com/1/docs/account/Orders.html||*|
+|"Orders__Order":https://cdn.ecellar-rw.com/1/docs/account/Orders__Order.html||*|
+|"PaymentMethods":https://cdn.ecellar-rw.com/1/docs/account/PaymentMethods.html||*|
+|"PaymentMethods__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/PaymentMethods__PaymentMethod.html||*|
+|"RemixCart":https://cdn.ecellar-rw.com/1/docs/account/RemixCart.html|3/3/19|*|
+|"RemixCart__EditableItem":https://cdn.ecellar-rw.com/1/docs/account/RemixCart__EditableItem.html|3/3/19|*|
+|"RemixCart__EditableItem__Option":https://cdn.ecellar-rw.com/1/docs/account/RemixCart__EditableItem__Option.html|3/3/19||
+|"RemixCart__ReadOnlyItem":https://cdn.ecellar-rw.com/1/docs/account/RemixCart__ReadOnlyItem.html|3/3/19|*|
+|"Remixes":https://cdn.ecellar-rw.com/1/docs/account/Remixes.html|3/3/19|*|
+|"Remixes__ClubEvent":https://cdn.ecellar-rw.com/1/docs/account/Remixes__ClubEvent.html|3/3/19|*|
+|"Remixes__ClubEvent__Pickup":https://cdn.ecellar-rw.com/1/docs/account/Remixes__ClubEvent__Pickup.html|3/3/19|*|
+|"Remixes__ClubEvent__Shipment":https://cdn.ecellar-rw.com/1/docs/account/Remixes__ClubEvent__Shipment.html|3/3/19|*|
+|"RemixReview":https://cdn.ecellar-rw.com/1/docs/account/RemixReview.html|3/3/19|*|
+|"RemixReview__CartItem":https://cdn.ecellar-rw.com/1/docs/account/RemixReview__CartItem.html|3/3/19|*|
+|"RemixReview__ShipMethodOption":https://cdn.ecellar-rw.com/1/docs/account/RemixReview__ShipMethodOption.html|3/3/19||
+|"RemixThankYou":https://cdn.ecellar-rw.com/1/docs/account/RemixThankYou.html|3/3/19|*|
+|"ReplacePaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/ReplacePaymentMethod.html||*|
+|"Reservations":https://cdn.ecellar-rw.com/1/docs/account/Reservations.html||*|
+|"Reservations__Reservation":https://cdn.ecellar-rw.com/1/docs/account/Reservations__Reservation.html
+Modified 11/18/19: removed a comment||*|
+|"ShippingAddresses":https://cdn.ecellar-rw.com/1/docs/account/ShippingAddresses.html||*|
+|"ShippingAddresses__Address":https://cdn.ecellar-rw.com/1/docs/account/ShippingAddresses__Address.html||*|
 
 h2. Base
 
@@ -66,125 +87,135 @@ These are used as sub-templates in more than one template.
 
 Note: typically there would be no reason to create custom versions of these.
 
-"Address__CountryOption":https://cdn.ecellar-rw.com/1/docs/base/Address__CountryOption.html
-"Address__StateOption":https://cdn.ecellar-rw.com/1/docs/base/Address__StateOption.html
-"wrapper":https://cdn.ecellar-rw.com/1/docs/base/wrapper.html
+|_. Template|_.Date Added|_.ADA|
+|"Address__CountryOption":https://cdn.ecellar-rw.com/1/docs/base/Address__CountryOption.html|||
+|"Address__StateOption":https://cdn.ecellar-rw.com/1/docs/base/Address__StateOption.html|||
+|"wrapper":https://cdn.ecellar-rw.com/1/docs/base/wrapper.html|||
 
 h2. Campaign
 
 These are used for email campaign related functionality.
 
-"Unsubscribe":https://cdn.ecellar-rw.com/1/docs/campaign/Unsubscribe.html
-"UnsubscribeThankYou":https://cdn.ecellar-rw.com/1/docs/campaign/UnsubscribeThankYou.html
-"WebView":https://cdn.ecellar-rw.com/1/docs/campaign/WebView.html
+|_. Template|_.Date Added|_.ADA|
+|"MagicLink":https://cdn.ecellar-rw.com/1/docs/campaign/MagicLink.html|2/10/20||
+|"Unsubscribe":https://cdn.ecellar-rw.com/1/docs/campaign/Unsubscribe.html|||
+|"UnsubscribeThankYou":https://cdn.ecellar-rw.com/1/docs/campaign/UnsubscribeThankYou.html|||
+|"WebView":https://cdn.ecellar-rw.com/1/docs/campaign/WebView.html||*|
 
 h2. Cart
 
 These are used for shopping cart management.
 
-"GeneralCart":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart.html
-- modified 12/9/19: new allocation section
-"GeneralCart__Product__Option":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product__Option.html
-"GeneralCart__Product_A":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product_A.html
-"GeneralCart__Product_B":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product_B.html
-"GeneralCartEmpty":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCartEmpty.html
-"GeneralCartRemove":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCartRemove.html
-"MiniCart":https://cdn.ecellar-rw.com/1/docs/cart/MiniCart.html
+|_. Template|_.Date Added|_.ADA|
+|"GeneralCart":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart.html
+Modified 12/9/19: new allocation section||*|
+|"GeneralCart__AllocatedProduct":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__AllocatedProduct.html|12/9/19|*|
+|"GeneralCart__Product__Option":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product__Option.html|||
+|"GeneralCart__Product_A":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product_A.html||*|
+|"GeneralCart__Product_B":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product_B.html||*|
+|"GeneralCartEmpty":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCartEmpty.html|||
+|"GeneralCartRemove":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCartRemove.html|||
+|"MiniCart":https://cdn.ecellar-rw.com/1/docs/cart/MiniCart.html||*|
 
 h2. Checkout
 
 These are used for the checkout process. If you customize any of these, be sure to fully test your changes before putting them into production. The checkout process is a workflow and all of these templates work in concert to provide steps of the workflow.
 
-"Checkout__ProgressBar":https://cdn.ecellar-rw.com/1/docs/checkout/Checkout__ProgressBar.html
-"CheckoutThankYou":https://cdn.ecellar-rw.com/1/docs/checkout/CheckoutThankYou.html
-"CreateBillingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/CreateBillingAddress.html
-"CreatePaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/CreatePaymentMethod.html
-"CreateShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/CreateShippingAddress.html
-"DeletePaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/DeletePaymentMethod.html
-"DeleteShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/DeleteShippingAddress.html
-"EditBillingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/EditBillingAddress.html
-"EditShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/EditShippingAddress.html
-"OrderReview":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview.html
-- modified 12/9/19: new allocation sections
-"OrderReview__CartItem":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem.html
-"OrderReview__ShipMethodOption":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__ShipMethodOption.html
-"ReplacePaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/ReplacePaymentMethod.html
-"SelectPaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPaymentMethod.html
-"SelectPaymentMethod__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPaymentMethod__PaymentMethod.html
-"SelectPickupLocation":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPickupLocation.html
-"SelectPickupLocation__Location":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPickupLocation__Location.html
-"SelectShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/SelectShippingAddress.html
-"SelectShippingAddress__Address":https://cdn.ecellar-rw.com/1/docs/checkout/SelectShippingAddress__Address.html
+|_. Template|_.Date Added|_.ADA|
+|"Checkout__ProgressBar":https://cdn.ecellar-rw.com/1/docs/checkout/Checkout__ProgressBar.html|||
+|"CheckoutThankYou":https://cdn.ecellar-rw.com/1/docs/checkout/CheckoutThankYou.html||*|
+|"CreateBillingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/CreateBillingAddress.html||*|
+|"CreatePaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/CreatePaymentMethod.html||*|
+|"CreateShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/CreateShippingAddress.html||*|
+|"DeletePaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/DeletePaymentMethod.html|||
+|"DeleteShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/DeleteShippingAddress.html|||
+|"EditBillingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/EditBillingAddress.html||*|
+|"EditShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/EditShippingAddress.html||*|
+|"OrderReview":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview.html
+modified 12/9/19: new allocation sections||*|
+|"OrderReview__CartItem":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem.html||*|
+|"OrderReview__CartItem__Allocated":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem__Allocated.html|12/9/19|*|
+|"OrderReview__ShipMethodOption":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__ShipMethodOption.html|||
+|"ReplacePaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/ReplacePaymentMethod.html||*|
+|"SelectPaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPaymentMethod.html||*|
+|"SelectPaymentMethod__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPaymentMethod__PaymentMethod.html||*|
+|"SelectPickupLocation":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPickupLocation.html||*|
+|"SelectPickupLocation__Location":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPickupLocation__Location.html||*|
+|"SelectShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/SelectShippingAddress.html||*|
+|"SelectShippingAddress__Address":https://cdn.ecellar-rw.com/1/docs/checkout/SelectShippingAddress__Address.html
+Modified 2/10/20: new message for missing phone||*|
 
 h2. Core
 
 This is a core template and should generally not be customized.
 
-"OEPayform":https://cdn.ecellar-rw.com/1/docs/core/OEPayform.html
+|_. Template|_.Date Added|_.ADA|
+|"OEPayform":https://cdn.ecellar-rw.com/1/docs/core/OEPayform.html||*|
 
 h2. Login
 
 These are used for customer sign in, sign out and other authentication related functions.
 
-"AccountFound":https://cdn.ecellar-rw.com/1/docs/login/AccountFound.html
-"CreateAccount":https://cdn.ecellar-rw.com/1/docs/login/CreateAccount.html
-"ForgotPassword":https://cdn.ecellar-rw.com/1/docs/login/ForgotPassword.html
-"ForgotPasswordComplete":https://cdn.ecellar-rw.com/1/docs/login/ForgotPasswordComplete.html
-"LocateAccount":https://cdn.ecellar-rw.com/1/docs/login/LocateAccount.html
-"Logout":https://cdn.ecellar-rw.com/1/docs/login/Logout.html
-"Presence":https://cdn.ecellar-rw.com/1/docs/login/Presence.html
-"ResetPassword":https://cdn.ecellar-rw.com/1/docs/login/ResetPassword.html
-"ResetPasswordComplete":https://cdn.ecellar-rw.com/1/docs/login/ResetPasswordComplete.html
+|_. Template|_.Date Added|_.ADA|
+|"AccountFound":https://cdn.ecellar-rw.com/1/docs/login/AccountFound.html||*|
+|"CreateAccount":https://cdn.ecellar-rw.com/1/docs/login/CreateAccount.html||*|
+|"ForgotPassword":https://cdn.ecellar-rw.com/1/docs/login/ForgotPassword.html||*|
+|"ForgotPasswordComplete":https://cdn.ecellar-rw.com/1/docs/login/ForgotPasswordComplete.html|||
+|"LocateAccount":https://cdn.ecellar-rw.com/1/docs/login/LocateAccount.html||*|
+|"Logout":https://cdn.ecellar-rw.com/1/docs/login/Logout.html|||
+|"Presence":https://cdn.ecellar-rw.com/1/docs/login/Presence.html
+Deprecated|||
+|"ResetPassword":https://cdn.ecellar-rw.com/1/docs/login/ResetPassword.html||*|
+|"ResetPasswordComplete":https://cdn.ecellar-rw.com/1/docs/login/ResetPasswordComplete.html|||
 
 h2. Notification
 
 These are used by the SPA core to render informative messages as needed; typically to notify a user if an error or an unexpected condition occurs.
 
-"drawer":https://cdn.ecellar-rw.com/1/docs/notify/drawer.html
-"drawer_item":https://cdn.ecellar-rw.com/1/docs/notify/drawer_item.html
-"inform":https://cdn.ecellar-rw.com/1/docs/notify/inform.html
-- modified 11/18/19: layout tweaks
-"inform_item":https://cdn.ecellar-rw.com/1/docs/notify/inform_item.html (added 11/18/19)
+|_. Template|_.Date Added|_.ADA|
+|"drawer":https://cdn.ecellar-rw.com/1/docs/notify/drawer.html|||
+|"drawer_item":https://cdn.ecellar-rw.com/1/docs/notify/drawer_item.html|||
+|"inform":https://cdn.ecellar-rw.com/1/docs/notify/inform.html
+Modified 11/18/19: layout tweaks|||
+|"inform_item":https://cdn.ecellar-rw.com/1/docs/notify/inform_item.html|11/18/19||
 
 h2. Products
 
 These are used to render products and categories.
 
-"CategoriesList":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList.html
-"CategoriesList__Category":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList__Category.html
-"CategoriesList__Option":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList__Option.html
-"CategoriesList__Product":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList__Product.html
-"CategoryDetailList":https://cdn.ecellar-rw.com/1/docs/products/CategoryDetailList.html
-"CategoryDetailList__Category":https://cdn.ecellar-rw.com/1/docs/products/CategoryDetailList__Category.html
-"CategoryList":https://cdn.ecellar-rw.com/1/docs/products/CategoryList.html
-"CategoryList__Category":https://cdn.ecellar-rw.com/1/docs/products/CategoryList__Category.html
-"CategoryWithProducts":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts.html
-"CategoryWithProducts__Option":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts__Option.html
-"CategoryWithProducts__Product":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts__Product.html
-"ProductDetail":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail.html
-"ProductDetail__Option":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail__Option.html
+|_. Template|_.Date Added|_.ADA|
+|"CategoriesList":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList.html||*|
+|"CategoriesList__Category":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList__Category.html||*|
+|"CategoriesList__Option":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList__Option.html|||
+|"CategoriesList__Product":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList__Product.html||*|
+|"CategoryDetailList":https://cdn.ecellar-rw.com/1/docs/products/CategoryDetailList.html|||
+|"CategoryDetailList__Category":https://cdn.ecellar-rw.com/1/docs/products/CategoryDetailList__Category.html|||
+|"CategoryWithProducts":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts.html||*|
+|"CategoryWithProducts__Option":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts__Option.html|||
+|"CategoryWithProducts__Product":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts__Product.html||*|
+|"ProductDetail":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail.html||*|
+|"ProductDetail__Option":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail__Option.html|||
 
 h2. Reservation
 
 These are used to render reservation related functionality.
 
-__Added 11/18/19__
-
-"CreatePaymentMethod":https://cdn.ecellar-rw.com/1/docs/reservation/CreatePaymentMethod.html
-"ReservationBook":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook.html
-"ReservationBook__Contact":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__Contact.html
-"ReservationBook__PayMethod":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__PayMethod.html
-"ReservationBook__SelectPayMethod":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__SelectPayMethod.html
-"ReservationList":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationList.html
-"ReservationList__Item":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationList__Item.html
-"ReservationSearch":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationSearch.html
-"ReservationSearch__Date":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationSearch__Date.html
-"ReservationSearch__Item":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationSearch__Item.html
-"ReservationSearch__Time":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationSearch__Time.html
-"ReservationThankYou":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationThankYou.html
-"ReservationTimes":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationTimes.html
-"ReservationTimes__Date":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationTimes__Date.html
-"ReservationTimes__Time":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationTimes__Time.html
+|_. Template|_.Date Added|_.ADA|
+|"CreatePaymentMethod":https://cdn.ecellar-rw.com/1/docs/reservation/CreatePaymentMethod.html|11/18/19|*|
+|"ReservationBook":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook.html|11/18/19|*|
+|"ReservationBook__Contact":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__Contact.html|11/18/19|*|
+|"ReservationBook__PayMethod":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__PayMethod.html|11/18/19|*|
+|"ReservationBook__SelectPayMethod":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__SelectPayMethod.html|11/18/19|*|
+|"ReservationList":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationList.html|11/18/19|*|
+|"ReservationList__Item":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationList__Item.html|11/18/19|*|
+|"ReservationSearch":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationSearch.html|11/18/19|*|
+|"ReservationSearch__Date":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationSearch__Date.html|11/18/19||
+|"ReservationSearch__Item":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationSearch__Item.html|11/18/19|*|
+|"ReservationSearch__Time":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationSearch__Time.html|11/18/19||
+|"ReservationThankYou":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationThankYou.html|11/18/19||
+|"ReservationTimes":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationTimes.html|11/18/19|*|
+|"ReservationTimes__Date":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationTimes__Date.html|11/18/19||
+|"ReservationTimes__Time":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationTimes__Time.html|11/18/19||
 
 h2. Signup
 
@@ -192,28 +223,28 @@ These are used for various ways of creating a new customer account.
 
 Note: the templates used for joining a club are part of a workflow and work together to lead a user through the process. If you customize any of them, be sure to fully test the signup process.
 
-"CreateCustomer":https://cdn.ecellar-rw.com/1/docs/signup/CreateCustomer.html
-"CreateCustomerThankYou":https://cdn.ecellar-rw.com/1/docs/signup/CreateCustomerThankYou.html
-"JoinClub":https://cdn.ecellar-rw.com/1/docs/signup/JoinClub.html
-"JoinClub__ProgressBar":https://cdn.ecellar-rw.com/1/docs/signup/JoinClub__ProgressBar.html
-"JoinClubCreateBillingAddress":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateBillingAddress.html
-"JoinClubCreateCustomer":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateCustomer.html
-- modified 11/4/19: tweaked for username check
-"JoinClubCreateCustomer__EmailTaken":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateCustomer__EmailTaken.html (added 11/4/19)
-"JoinClubCreatePaymentMethod":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreatePaymentMethod.html
-"JoinClubCreateShippingAddress":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateShippingAddress.html
-"JoinClubReview":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview.html
-"JoinClubReview__AccountInfo":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview__AccountInfo.html
-"JoinClubReview__BillingAddress":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview__BillingAddress.html
-"JoinClubReview__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview__PaymentMethod.html
-"JoinClubReview__ShippingAddress":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview__ShippingAddress.html
-"JoinClubSelectTier":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubSelectTier.html
-"JoinClubSelectTier__Tier":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubSelectTier__Tier.html
-"JoinClubThankYou":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubThankYou.html
-"JoinList":https://cdn.ecellar-rw.com/1/docs/signup/JoinList.html
-"JoinList__TagMultiple":https://cdn.ecellar-rw.com/1/docs/signup/JoinList__TagMultiple.html
-"JoinList__TagMultiple__Choice":https://cdn.ecellar-rw.com/1/docs/signup/JoinList__TagMultiple__Choice.html
-"JoinList__TagSingle":https://cdn.ecellar-rw.com/1/docs/signup/JoinList__TagSingle.html
-"JoinList__TagSingle__Choice":https://cdn.ecellar-rw.com/1/docs/signup/JoinList__TagSingle__Choice.html
-"JoinListThankYou":https://cdn.ecellar-rw.com/1/docs/signup/JoinListThankYou.html
-
+|_. Template|_.Date Added|_.ADA|
+|"CreateCustomer":https://cdn.ecellar-rw.com/1/docs/signup/CreateCustomer.html||*|
+|"CreateCustomerThankYou":https://cdn.ecellar-rw.com/1/docs/signup/CreateCustomerThankYou.html|||
+|"JoinClub":https://cdn.ecellar-rw.com/1/docs/signup/JoinClub.html|||
+|"JoinClub__ProgressBar":https://cdn.ecellar-rw.com/1/docs/signup/JoinClub__ProgressBar.html|||
+|"JoinClubCreateBillingAddress":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateBillingAddress.html||*|
+|"JoinClubCreateCustomer":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateCustomer.html
+Modified 11/4/19: tweaked for username check||*|
+|"JoinClubCreateCustomer__EmailTaken":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateCustomer__EmailTaken.html|11/4/19||
+|"JoinClubCreatePaymentMethod":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreatePaymentMethod.html||*|
+|"JoinClubCreateShippingAddress":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateShippingAddress.html||*|
+|"JoinClubReview":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview.html||*|
+|"JoinClubReview__AccountInfo":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview__AccountInfo.html|||
+|"JoinClubReview__BillingAddress":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview__BillingAddress.html|||
+|"JoinClubReview__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview__PaymentMethod.html|||
+|"JoinClubReview__ShippingAddress":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview__ShippingAddress.html|||
+|"JoinClubSelectTier":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubSelectTier.html||*|
+|"JoinClubSelectTier__Tier":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubSelectTier__Tier.html||*|
+|"JoinClubThankYou":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubThankYou.html|||
+|"JoinList":https://cdn.ecellar-rw.com/1/docs/signup/JoinList.html||*|
+|"JoinList__TagMultiple":https://cdn.ecellar-rw.com/1/docs/signup/JoinList__TagMultiple.html||*|
+|"JoinList__TagMultiple__Choice":https://cdn.ecellar-rw.com/1/docs/signup/JoinList__TagMultiple__Choice.html||*|
+|"JoinList__TagSingle":https://cdn.ecellar-rw.com/1/docs/signup/JoinList__TagSingle.html||*|
+|"JoinList__TagSingle__Choice":https://cdn.ecellar-rw.com/1/docs/signup/JoinList__TagSingle__Choice.html|||
+|"JoinListThankYou":https://cdn.ecellar-rw.com/1/docs/signup/JoinListThankYou.html|||
