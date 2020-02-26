@@ -1,8 +1,3 @@
-TODO: decide what to do about ^ items that were changed for viewAlias link fixes
-
-----
-
-
 The Designer Widgets SPA uses HTML templates to render everything that your site visitor sees.
 
 For general information about how templates work, see our [[10 HTML Templates]] page.
@@ -24,14 +19,17 @@ h2. Account
 These are used in the customer account management area of the SPA.
 
 |_. Template|_.Date Added|_.ADA|
-|"^AllocationCart":https://cdn.ecellar-rw.com/1/docs/account/AllocationCart.html|12/9/19|*|
+|"AllocationCart":https://cdn.ecellar-rw.com/1/docs/account/AllocationCart.html
+Modified 2/25/20: new cancel link href value|12/9/19|*|
 |"AllocationCart__Option":https://cdn.ecellar-rw.com/1/docs/account/AllocationCart__Option.html|12/9/19||
 |"AllocationCart__Product":https://cdn.ecellar-rw.com/1/docs/account/AllocationCart__Product.html|12/9/19|*|
 |"AllocationUnavailable":https://cdn.ecellar-rw.com/1/docs/account/AllocationUnavailable.html|12/9/19||
 |"ChangePassword":https://cdn.ecellar-rw.com/1/docs/account/ChangePassword.html||*|
-|"^ChangePasswordComplete":https://cdn.ecellar-rw.com/1/docs/account/ChangePasswordComplete.html|||
+|"ChangePasswordComplete":https://cdn.ecellar-rw.com/1/docs/account/ChangePasswordComplete.html
+Modified 2/25/20: new account home link href value|||
 |"ChangeUsername":https://cdn.ecellar-rw.com/1/docs/account/ChangeUsername.html|11/18/19|*|
-|"^ClubSubscriptionThankYou":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptionThankYou.html|11/4/19||
+|"ClubSubscriptionThankYou":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptionThankYou.html
+Modified 2/25/20: new manage account link href value|11/4/19||
 |"ClubSubscriptions":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions.html||*|
 |"ClubSubscriptions__Subscription__Pickup":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions__Subscription__Pickup.html||*|
 |"ClubSubscriptions__Subscription__Shipment":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions__Subscription__Shipment.html||*|
@@ -44,9 +42,10 @@ Modified 2/25/20: added fee confirmation|11/4/19|*|
 |"CreateBillingAddress":https://cdn.ecellar-rw.com/1/docs/account/CreateBillingAddress.html||*|
 |"CreatePaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/CreatePaymentMethod.html||*|
 |"CreateShippingAddress":https://cdn.ecellar-rw.com/1/docs/account/CreateShippingAddress.html||*|
-|"^Dashboard":https://cdn.ecellar-rw.com/1/docs/account/Dashboard.html
+|"Dashboard":https://cdn.ecellar-rw.com/1/docs/account/Dashboard.html
 Modified 11/4/19: new club join link.
-Modified 12/9/19: new allocation message and link|||
+Modified 12/9/19: new allocation message and link
+Modified 2/25/20: new allocation link href value|||
 |"DeepLink":https://cdn.ecellar-rw.com/1/docs/account/DeepLink.html|2/10/20||
 |"DeletePaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/DeletePaymentMethod.html|||
 |"DeleteShippingAddress":https://cdn.ecellar-rw.com/1/docs/account/DeleteShippingAddress.html|||
@@ -113,9 +112,11 @@ h2. Cart
 These are used for shopping cart management.
 
 |_. Template|_.Date Added|_.ADA|
-|"^GeneralCart":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart.html
-Modified 12/9/19: new allocation section||*|
-|"^GeneralCart__AllocatedProduct":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__AllocatedProduct.html|12/9/19|*|
+|"GeneralCart":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart.html
+Modified 12/9/19: new allocation section
+Modified 2/25/20: new allocation link href value||*|
+|"GeneralCart__AllocatedProduct":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__AllocatedProduct.html
+Modified 2/25/20: new allocation link(s) href value|12/9/19|*|
 |"GeneralCart__Product__Option":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product__Option.html|||
 |"GeneralCart__Product_A":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product_A.html||*|
 |"GeneralCart__Product_B":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product_B.html||*|
@@ -137,8 +138,11 @@ These are used for the checkout process. If you customize any of these, be sure 
 |"DeleteShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/DeleteShippingAddress.html|||
 |"EditBillingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/EditBillingAddress.html||*|
 |"EditShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/EditShippingAddress.html||*|
-|"^OrderReview":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview.html
-modified 12/9/19: new allocation sections||*|
+|"OrderReview":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview.html
+Modified 12/9/19: new allocation sections
+Modified 2/25/20: 
+- new allocation link href value
+- changes to cart items CHANGE link||*|
 |"OrderReview__CartItem":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem.html||*|
 |"OrderReview__CartItem__Allocated":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem__Allocated.html|12/9/19|*|
 |"OrderReview__ShipMethodOption":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__ShipMethodOption.html|||
@@ -231,7 +235,8 @@ Note: the templates used for joining a club are part of a workflow and work toge
 
 |_. Template|_.Date Added|_.ADA|
 |"CreateCustomer":https://cdn.ecellar-rw.com/1/docs/signup/CreateCustomer.html||*|
-|"^CreateCustomerThankYou":https://cdn.ecellar-rw.com/1/docs/signup/CreateCustomerThankYou.html|||
+|"CreateCustomerThankYou":https://cdn.ecellar-rw.com/1/docs/signup/CreateCustomerThankYou.html
+Modified 2/25/20: new manage account link href value|||
 |"JoinClub":https://cdn.ecellar-rw.com/1/docs/signup/JoinClub.html|||
 |"JoinClub__ProgressBar":https://cdn.ecellar-rw.com/1/docs/signup/JoinClub__ProgressBar.html|||
 |"JoinClubCreateBillingAddress":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateBillingAddress.html||*|
@@ -248,10 +253,12 @@ Modified 2/25/20: added fee confirmation||*|
 |"JoinClubReview__ShippingAddress":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview__ShippingAddress.html|||
 |"JoinClubSelectTier":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubSelectTier.html||*|
 |"JoinClubSelectTier__Tier":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubSelectTier__Tier.html||*|
-|"^JoinClubThankYou":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubThankYou.html|||
+|"JoinClubThankYou":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubThankYou.html
+Modified 2/25/20: new manage account link href value|||
 |"JoinList":https://cdn.ecellar-rw.com/1/docs/signup/JoinList.html||*|
 |"JoinList__TagMultiple":https://cdn.ecellar-rw.com/1/docs/signup/JoinList__TagMultiple.html||*|
 |"JoinList__TagMultiple__Choice":https://cdn.ecellar-rw.com/1/docs/signup/JoinList__TagMultiple__Choice.html||*|
 |"JoinList__TagSingle":https://cdn.ecellar-rw.com/1/docs/signup/JoinList__TagSingle.html||*|
 |"JoinList__TagSingle__Choice":https://cdn.ecellar-rw.com/1/docs/signup/JoinList__TagSingle__Choice.html|||
-|"^JoinListThankYou":https://cdn.ecellar-rw.com/1/docs/signup/JoinListThankYou.html|||
+|"JoinListThankYou":https://cdn.ecellar-rw.com/1/docs/signup/JoinListThankYou.html
+Modified 2/25/20: new manage account link href value|||
