@@ -1,3 +1,24 @@
+h2. New Features and Improvements
+
+__Released 2/25/2020__
+ 
+*NEW: Club Subscription Fee Confirmation*
+
+A recurring fee information section and confirmation checkbox has been added above the submit button in both subscription signup workflows: 
+
+1. The @view=joinclub@ wizard used by new customers.
+2. The My Account > Join a Club form used by existing customers.
+
+The ACP will show the fee confirmation date in the customer's club subscription.
+
+*IMPROVED:*
+
+1. The joinlist and signup views have improved error handling when attempting to use an email address that is already in use by a registered customer.
+2. The payform used for adding and replacing credit cards now handles additional error conditions.
+3. Cart rehydration (which takes place when a customer logs in) now omits cart items that are no longer available for the customer's customer type.
+
+Note: updated HTML Templates are noted in the [[11 Template Directory]].
+
 h2. Accessibility, Magic Links and More!
 
 __Released 2/10/2020__
