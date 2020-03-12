@@ -35,7 +35,11 @@ Modified 2/25/20: new manage account link href value|11/4/19||
 |"ClubSubscriptions__Subscription__Shipment":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions__Subscription__Shipment.html||*|
 |"ClubSubscriptions__Tier":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions__Tier.html||*|
 |"CreateClubSubscription":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription.html
-Modified 2/25/20: added fee confirmation|11/4/19|*|
+Modified 2/25/20: added fee confirmation
+Modified 3/16/20: added custom club support|11/4/19|*|
+|"CreateClubSubscription__CustomTier":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription__CustomTier.html|3/16/20|*|
+|"CreateClubSubscription__Product":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription__Product.html|3/16/20|*|
+|"CreateClubSubscription__Product__MinSpend":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription__Product__MinSpend.html|3/16/20|*|
 |"CreateClubSubscription__Address":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription__Address.html|11/4/19|*|
 |"CreateClubSubscription__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription__PaymentMethod.html|11/4/19|*|
 |"CreateClubSubscription__Tier":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription__Tier.html|11/4/19|*|
