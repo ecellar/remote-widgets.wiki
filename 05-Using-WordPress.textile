@@ -52,7 +52,7 @@ The following instructions are for using that plugin.
 
 You will now see a new block on the main page. In the content area, add this:
 
-bc. <link rel="stylesheet" type="text/css" href="https://cdn.ecellar-rw.com/1/css/ecp-theme.css" lazyload />
+bc. <link rel="stylesheet" type="text/css" href="https://cdn.ecellar-rw.com/1/css/ecp-theme.css"/>
 
 To the right of the content area you will see some tabs. Open the "Page" tab and check the checkbox next to the name of the page that you made for the SPA.
 
