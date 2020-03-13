@@ -31,7 +31,7 @@ The following pages have been updated with information about the new release:
 
 [[07 Themes]]
 
-New CSS classes have been added to our default theme. The new section can be seen in our "source file":https://cdn.ecellar-rw.com/1/docs/css/ecp-theme.css near the bottom, starting with:
+New CSS classes have been added to our default theme. The new section can be seen in our "source file":https://cdn.ecellar-rw.com/1/docs/css/ecp-theme.css in two places, labeled with:
 
 pre. /* === CUSTOM CLUB RELEASE === */
 
