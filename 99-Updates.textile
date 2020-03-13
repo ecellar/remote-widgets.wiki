@@ -18,12 +18,12 @@ We have added new club-related functionality to the ACP and Designer Widgets.
 
 * The ACP's "Deep Links" functionality now allows the creation of deep links for specific club tiers. The My Account club signup form now shows only the deep linked tier (not a set of all available club tiers).
 
-The following changes have been made in this WIKI:
+The following pages have been updated with information about the new release:
 
 [[11 Template Directory]]
 
 * Added new templates to the "Account":https://github.com/ecellar/remote-widgets/wiki/11-Template-Directory#account section.
-* Added new templates to the "Signup":https://github.com/ecellar/remote-widgets/wiki/11-Template-Directory#signup section.
+* Noted modified templates in the "Account":https://github.com/ecellar/remote-widgets/wiki/11-Template-Directory#account section.
 
 [[12 Custom Messages]]
 
@@ -33,16 +33,13 @@ The following changes have been made in this WIKI:
 
 New CSS classes have been added to our default theme. The new section can be seen in our "source file":https://cdn.ecellar-rw.com/1/docs/css/ecp-theme.css near the bottom, starting with:
 
-pre. /* === MY ACCOUNT > CLUB SIGNUP RELEASE === */
+pre. /* === CUSTOM CLUB RELEASE === */
 
 Note: if you are not loading our default theme in your site, you will need the new styles to format the new features.
 
 *Requirements*
 
-Your client must have the eCellar Club module and at least one club tier configured for My Account signups.
-
-
-
+Your client must have the eCellar Club module and at least one club tier configured for Public or My Account signups.
 
 h2. New Features and Improvements
 
