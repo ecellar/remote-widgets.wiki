@@ -14,9 +14,11 @@ We have added new club-related functionality to the ACP and Designer Widgets.
 
 * Custom Club Product Types can now be given a max allowed quantity, enforced in My Account custom club signups and subscription edits.
 
-* Custom Club Tiers can be given a minimum annual spend and Custom Club products can be given an estimated value. When both are set, they are used in combination in My Account custom club signups and subscription edits.
+* Custom Club Tiers can be given a minimum annual spend and Custom Club Product Types can be given an estimated value. When both are set, they are used in combination in My Account custom club signups and subscription edits.
 
+* The ACP's "Deep Links" functionality now allows the creation of deep links for specific club tiers. The My Account club signup form now shows only the deep linked tier (not a set of all available club tiers).
 
+The following changes have been made in this WIKI:
 
 [[11 Template Directory]]
 
