@@ -4,7 +4,7 @@ __Released 3/16/2020__
 
 We have added new club-related functionality to the ACP and Designer Widgets.
 
-* Club Tiers can now be set to allow signups by new customers (via the @joinclub@ view), existing customers (via My Account) or both.
+* Club Tiers can now be set to allow signups by new customers via the @joinclub@ view, existing customers via My Account or both.
 
 * Club Tier signups via My Account can now be restricted by Customer Type.
 
