@@ -10,7 +10,7 @@ We have added new club-related functionality to the ACP and Designer Widgets.
 
 * Custom Club signups are now supported in My Account.
 
-* Custom Club subscription product quantities may now be edited in My Account, if edits are enabled for the Club Tier in the ACP.
+* Custom Club subscriptions may now be edited in My Account if enabled in the ACP.
 
 * Custom Club Product Types can now be given a max allowed quantity, enforced in My Account custom club signups and subscription edits.
 
