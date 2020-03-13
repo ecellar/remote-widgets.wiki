@@ -32,7 +32,7 @@ Your page should include the typical trimmings of your site: page header, footer
 
 Add a link to our default CSS theme:
 
-bc. <link rel="stylesheet" type="text/css" href="https://cdn.ecellar-rw.com/1/css/ecp-theme.css" lazyload />
+bc. <link rel="stylesheet" type="text/css" href="https://cdn.ecellar-rw.com/1/css/ecp-theme.css"/>
 
 Add a script tag containing [[Initialization Options]] for loading the SPA. We recommend starting with the options shown below. You can use other options after things are up and running.
 
