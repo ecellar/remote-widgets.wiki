@@ -47,7 +47,7 @@ In the PAGE popup that opens, check that everything on the Basic tab is as you w
 
 While still in the PAGE popup, go to the Advanced tab. Add these to the CODE HEADER INJECTION field:
 
-bc. <link rel="stylesheet" type="text/css" href="https://cdn.ecellar-rw.com/1/css/ecp-theme.css" lazyload />
+bc. <link rel="stylesheet" type="text/css" href="https://cdn.ecellar-rw.com/1/css/ecp-theme.css"/>
 
 bc. <script>
   epubOptions = {

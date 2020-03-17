@@ -1,3 +1,46 @@
+h2. New Club Functionality
+
+__Released 3/16/2020__
+
+We have added new club-related functionality to the ACP and Designer Widgets.
+
+* Club Tiers can now be set to allow signups by new customers via the @joinclub@ view, existing customers via My Account or both.
+
+* Club signups via My Account can now be restricted by Customer Type.
+
+* Custom Club signups are now supported in My Account.
+
+* Custom Club subscriptions may now be edited in My Account if enabled in the ACP.
+
+* Custom Club Product Types can now be given a max allowed quantity, enforced in My Account custom club signups and subscription edits.
+
+* Custom Club Tiers can be given a minimum annual spend and Custom Club Product Types can be given an estimated value. When both are set, they are used in combination in My Account custom club signups and subscription edits.
+
+* The ACP's "Deep Links" functionality now allows the creation of deep links for specific club tiers. The My Account club signup form now shows only the deep linked tier (not a set of all available club tiers).
+
+The following pages have been updated with information about the new release:
+
+[[11 Template Directory]]
+
+* Added new templates to the "Account":https://github.com/ecellar/remote-widgets/wiki/11-Template-Directory#account section.
+* Noted modified templates in the "Account":https://github.com/ecellar/remote-widgets/wiki/11-Template-Directory#account section.
+
+[[12 Custom Messages]]
+
+* Added new messages to the Account "message set":https://cdn.ecellar-rw.com/1/docs/messages/messages-account.json.html.
+
+[[07 Themes]]
+
+New CSS classes have been added to our default theme. The new section can be seen in our "source file":https://cdn.ecellar-rw.com/1/docs/css/ecp-theme.css in two places, labeled with:
+
+pre. /* === CUSTOM CLUB RELEASE === */
+
+Note: if you are not loading our default theme in your site, you will need the new styles to format the new features.
+
+*Requirements*
+
+Your client must have the eCellar Club module and at least one club tier configured for Public or My Account signups.
+
 h2. New Features and Improvements
 
 __Released 2/25/2020__
