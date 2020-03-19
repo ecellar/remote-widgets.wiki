@@ -1,4 +1,4 @@
-h2. Express Checkout, Add To Cart Sidekick and more!
+h2. Express Checkout, Sidekick and more!
 
 __Released 3/24/2020__
 
