@@ -1,11 +1,71 @@
+h2. Overview
 
-***
+h2. PRODUCTS
 
-NOTE: as of 2/19/19, use the new ACP Content > DW Site Map feature for organizing the product hierarchy for your site, instead of Product > Category assignments.
+Before products can be displayed in your store, they must be setup for use by Designer Widgets. Two areas of the ACP are used:
 
-More information coming soon.
+1. The Product Editor
 
-***
+2. The Site Map Editor
+
+We'll cover Product Editor settings first, then explain how the Site Map works.
+
+h3. General
+
+The Product Editor has a tab-based design. Each tab contains a variety of settings that are used throughout the eCellar system.
+
+On the General tab, there is a checkbox setting titled:
+
+@Display on Web?@
+
+When checked, the product becomes eligible to display in your site, as long as all other required data points are in place (see below).
+
+h3. Web Info
+
+There are a number of settings on the Web Info tab that come into play in the Designer Widgets. They are:
+
+* @URL Slug@: used in Designer Widget URLS, required
+* @CSS Class@: may be used for product-specific styling, optional
+* @Feature Text@: displayed in product detail and product list views, optional
+* @Short Description@: displayed in product lists, recommended
+* @Long Description@: displayed in the product detail view, recommended
+* @Technical Notes@: displayed in the product detail view, optional
+* @Secondary Notes@: displayed in the product detail view, optional
+* @Reviews@: displayed in the product detail view, optional
+
+h3. Images
+
+Three different image sizes are made available in the Designer Widgets. They are:
+
+* @Header Image@: typically a large image, displayed in the product detail view
+* @Image 1@: typically a small image, displayed in product lists
+* @Thumbnail Image@: typically smaller than Image 1, displayed in cart views
+
+bq. IMPORTANT: If your client already has a live “legacy” site hosted by us, you should not modify images that are being used by that site. Instead, you should create a few “dummy” products for use during development.
+
+h3. Availability
+
+//here
+
+h2. SITE MAP
+
+h2. TEST YOUR STORE
+
+h2. MY ACCOUNT
+
+h2. CLUB
+
+h2. RESERVATIONS
+
+h2. ALLOCATION
+
+
+
+-- ========================
+-- ========================
+-- OLD
+-- ========================
+-- ========================
 
 h2. Overview
 
@@ -189,8 +249,4 @@ h2. Getting Help
 Please visit our online forum for tips and discussions:
 
 "eCellar Designer Widgets Forum":https://rw-forum.ecellar1.com/
-
-
-
-
 
