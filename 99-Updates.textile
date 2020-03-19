@@ -37,9 +37,9 @@ The Sidekick uses these new HTML Templates:
 
 And new CSS that can be found in our default theme by looking for this:
 
-bc. CART SIDEKICK RELEASE
+pre. /* === CART SIDEKICK RELEASE
 
-
+Note: if you are not loading our default theme in your site, you will need the new styles to format the new features.
 
 h2. New Club Functionality
 
