@@ -6,7 +6,7 @@ __Released 3/24/2020__
 
 The Checkout workflow now automatically bypasses all steps leading up to the Review step, depending on information already in the customer's account. 
 
-When available, these will be used:
+When available, these are used:
 
 * The customer's default shipping address.
 
@@ -14,7 +14,7 @@ When available, these will be used:
 
 * The customer's most recently added payment method.
 
-If any of those items are not available, the workflow will start at the first unavailable item and then continue to the next unavailable item or directly to the Review step.
+If any items are not available, the workflow starts at the first unavailable item and then continues to the next unavailable item or directly to the Review step.
 
 Note: the Review step has not changed: customers may use it to make changes to any of the above items prior to placing their order.
 
