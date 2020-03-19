@@ -1,3 +1,25 @@
+h2. Express Checkout, Add To Cart Sidekick and more!
+
+__Released 3/24/2020__
+
+*Express Checkout:*
+
+The Checkout workflow will now automatically bypass all steps leading up to the Review step, depending on information already in the customer's account. 
+
+When available, these will be used:
+
+* The customer's default shipping address.
+
+* The customer's billing address (if it passes the SPA's validation rules).
+
+* The customer's most recently added payment method.
+
+If any of those items are not available, the workflow will start at the first unavailable item and then continue to the next unavailable item or directly to the Review step if all other items are available.
+
+Note: the Review step has not changed: customers may use it to make changes to any of the above items prior to placing their order.
+
+
+
 h2. New Club Functionality
 
 __Released 3/16/2020__
