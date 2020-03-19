@@ -39,7 +39,7 @@ New CSS classes have been added to our default theme. The new class can be seen 
 
 pre. /* === CART SIDEKICK RELEASE
 
-Note: if you are not loading our default theme in your site, you will need the new styles to format the new features and to provide the CSS transitions that are used to slide the Slidekick into view.
+Note: if you are not loading our default theme in your site, you will need the new classes to format the new features and to provide the CSS transitions that are used to slide the Slidekick into view.
 
 *Payment Gateway improvements:*
 
