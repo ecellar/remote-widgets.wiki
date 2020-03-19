@@ -14,7 +14,7 @@ When available, these will be used:
 
 * The customer's most recently added payment method.
 
-If any of those items are not available, the workflow will start at the first unavailable item and then continue to the next unavailable item or directly to the Review step if all other items are available.
+If any of those items are not available, the workflow will start at the first unavailable item and then continue to the next unavailable item or directly to the Review step.
 
 Note: the Review step has not changed: customers may use it to make changes to any of the above items prior to placing their order.
 
