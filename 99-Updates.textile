@@ -20,7 +20,7 @@ Note: the Review step has not changed: customers may use it to make changes to a
 
 *Sidekick:*
 
-Sidekick is a new, optional, feature that will display an "Added To Cart" view that slides out from the right edge of the browser viewport when a site visitor adds an item to their cart.
+Sidekick is a new, optional, feature that will display an "Added To Cart" view that slides out from the right edge of the browser viewport when a user adds an item to their cart.
 
 The Sidekick view includes information about the item that was added to the cart (product name, price, quantity in cart) and, depending on settings in the ACP, up to two suggested products. Users may close the view to continue shopping or click a button to view their cart.
 
