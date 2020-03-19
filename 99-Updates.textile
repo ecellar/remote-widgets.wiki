@@ -35,7 +35,7 @@ The Sidekick uses these new Cart Widget HTML Templates:
 "AddedToCart":https://cdn.ecellar-rw.com/1/docs/cart/AddedToCart.html
 "AddedToCart__Suggestion":https://cdn.ecellar-rw.com/1/docs/cart/AddedToCart__Suggestion.html
 
-New CSS classes have been added to our default theme. The new section can be seen in our "source file":https://cdn.ecellar-rw.com/1/docs/css/ecp-theme.css in two places, labeled with:
+New CSS classes have been added to our default theme. The new class can be seen in our "source file":https://cdn.ecellar-rw.com/1/docs/css/ecp-theme.css in two places, labeled with:
 
 pre. /* === CART SIDEKICK RELEASE
 
