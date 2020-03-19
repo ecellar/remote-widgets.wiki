@@ -8,13 +8,13 @@ The Checkout workflow now automatically bypasses all steps leading up to the Rev
 
 When available, these are used:
 
-* The customer's default shipping address.
+* The customer's default shipping address (if the SPA considers it usable).
 
 * The customer's billing address (if it passes the SPA's validation rules).
 
 * The customer's most recently added payment method.
 
-If any items are not available, the workflow starts at the first unavailable item and then continues to the next unavailable item or goes directly to the Review step.
+If any items are not available, the workflow starts at the first unavailable item and then continues to the next unavailable item or proceeds to the Review step.
 
 Note: the Review step has not changed: customers may use it to make changes to any of the above items prior to placing their order.
 
