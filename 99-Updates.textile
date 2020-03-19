@@ -47,7 +47,7 @@ For clients using the OpenEdge payment gateway, we have made a few changes:
 
 1. Bug fix for error conditions that did not reload the payform, but should have.
 
-2. Enhanced cross-origin capability, allowing "handler" file to be served from our SPA CDN. If you have run into any payform cross-origin issues, please contact us via the Forum for additional information. 
+2. Enhanced cross-origin capability, allowing "handler" file to be served from our SPA CDN. If you have run into any payform cross-origin issues, please contact us via the "Designer Widgets Forum":https://rw-forum.ecellar1.com/ for additional information. 
 
 h2. New Club Functionality
 
