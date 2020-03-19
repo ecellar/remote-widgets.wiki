@@ -30,7 +30,7 @@ bc. <div data-ecp-sidekick></div>
 
 Then go to one of the product views (@products@, @product@ or @categorieslist@) and add a product to your cart. You should see the Sidekick slide into view. If your browser viewport is wide (like a desktop browser), the Sidekick will cover a portion of the screen. On smaller devices (500px wide or less) the Sidekick will cover the full screen.
 
-The Sidekick uses these new HTML Templates:
+The Sidekick uses these new Cart Widget HTML Templates:
 
 "AddedToCart":https://cdn.ecellar-rw.com/1/docs/cart/AddedToCart.html
 "AddedToCart__Suggestion":https://cdn.ecellar-rw.com/1/docs/cart/AddedToCart__Suggestion.html
