@@ -41,6 +41,14 @@ pre. /* === CART SIDEKICK RELEASE
 
 Note: if you are not loading our default theme in your site, you will need the new CSS classes to style the new functionality and to provide the CSS transitions that are used to slide the Sidekick into view.
 
+*Payment Gateway improvements:*
+
+For clients using the OpenEdge payment gateway, we have made a few changes:
+
+1. Bug fix for error conditions that should have reloaded the payment method data entry form, but did not.
+
+2. Enhanced cross-origin capability, allowing "handler" file to be served from our SPA CDN. If you have run into any payform cross-origin issues, please contact us via the Forum for additional information. 
+
 h2. New Club Functionality
 
 __Released 3/16/2020__
