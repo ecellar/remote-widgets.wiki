@@ -4,7 +4,7 @@ __Released 3/24/2020__
 
 *Express Checkout:*
 
-The Checkout workflow will now automatically bypass all steps leading up to the Review step, depending on information already in the customer's account. 
+The Checkout workflow now automatically bypasses all steps leading up to the Review step, depending on information already in the customer's account. 
 
 When available, these will be used:
 
