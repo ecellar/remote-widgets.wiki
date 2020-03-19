@@ -45,7 +45,7 @@ Note: if you are not loading our default theme in your site, you will need the n
 
 For clients using the OpenEdge payment gateway, we have made a few changes:
 
-1. Bug fix for error conditions that should have reloaded the payment method data entry form, but did not.
+1. Bug fix for error conditions that did not reload the payform, but should have.
 
 2. Enhanced cross-origin capability, allowing "handler" file to be served from our SPA CDN. If you have run into any payform cross-origin issues, please contact us via the Forum for additional information. 
 
