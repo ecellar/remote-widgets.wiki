@@ -43,7 +43,7 @@ Note: if you are not loading our default theme in your site, you will need the n
 
 *Payment Gateway improvements:*
 
-For clients using the OpenEdge payment gateway, we have made a few changes:
+We have made some changes to how payment gateway transactions are handled.
 
 1. Bug fix for error conditions that did not reload the payform, but should have.
 
