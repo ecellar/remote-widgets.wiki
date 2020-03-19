@@ -39,7 +39,7 @@ And new CSS that can be found in our default theme by looking for this:
 
 pre. /* === CART SIDEKICK RELEASE
 
-Note: if you are not loading our default theme in your site, you will need the new styles to format the new features.
+Note: if you are not loading our default theme in your site, you will need the new styles not only to style the new functionality, but also to support the new transitions that are used to slide the Sidekick into view.
 
 h2. New Club Functionality
 
