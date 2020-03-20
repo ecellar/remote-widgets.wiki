@@ -4,6 +4,7 @@ Yadda yada ya, maybe Site URLs will get it's own page... these are covered below
 
 * Products
 * Site Map
+* Test Your Store
 * My Account
 * Club
 * Reservations
