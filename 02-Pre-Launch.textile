@@ -26,7 +26,7 @@ The Product Editor has a tab-based design. Each tab contains a variety of settin
 
 On the General tab, there is a checkbox setting titled:
 
-@Display on Web?@
+*Display on Web?* [ X ]
 
 When checked, the product becomes eligible to display in your site as long as all other required data points are in place (see below).
 
@@ -34,47 +34,65 @@ h3. Web Info
 
 There are a number of settings on the Web Info tab that come into play in the Designer Widgets. They are:
 
-* @URL Slug@: used in Designer Widget URLS, required
-* @CSS Class@: may be used for product-specific styling, optional
-* @Feature Text@: displayed in product detail and product list views, optional
-* @Short Description@: displayed in product lists, recommended
-* @Long Description@: displayed in the product detail view, recommended
-* @Technical Notes@: displayed in the product detail view, optional
-* @Secondary Notes@: displayed in the product detail view, optional
-* @Reviews@: displayed in the product detail view, optional
+*URL Slug*: used in Designer Widget URLS, required.
+*CSS Class*: may be used for product-specific styling, optional.
+*Feature Text*: displayed in product detail and product list views, optional.
+*Short Description*: displayed in product lists, recommended.
+*Long Description*: displayed in the product detail view, recommended.
+*Technical Notes*: displayed in the product detail view, optional.
+*Secondary Notes*: displayed in the product detail view, optional.
+*Reviews*: displayed in the product detail view, optional.
 
 h3. Images
 
 Three different image sizes are made available in the Designer Widgets. They are:
 
-* @Header Image@: typically a large image, displayed in the product detail view
-* @Image 1@: typically a small image, displayed in product lists
-* @Thumbnail Image@: typically smaller than Image 1, displayed in cart views
+*Header Image*: typically a large image, displayed in the product detail view.
+*Image 1*: typically a small image, displayed in product lists.
+*Thumbnail Image*: typically smaller than Image 1, displayed in cart views.
+
+You must decide what size each image should be, based on the needs of your site.
 
 bq. IMPORTANT: If your client already has a live “legacy” site hosted by us, you should not modify images that are being used by that site. Instead, you should create a few “dummy” products for use during development.
 
 h3. Quantity
 
-These 3 quantity settings are used by the Designer Widgets to populate the dropdown list that accompanies each Add to Cart button.
+These 3 quantity settings are used by the Designer Widgets to populate the dropdown list that accompanies each "Add to Cart" button.
 
-* @Min Quantity@: the lowest quantity (greater than 0) that a site visitor may choose
-* @Max Quantity@: the highest quantity that a site visitor may choose
-* @Quantity Increment@: the increment to use for rendering numbers between the lowest and highest quantity
+*Min Quantity*: the lowest quantity (greater than 0) that a site visitor may select.
+*Max Quantity*: the highest quantity that a site visitor may select.
+*Quantity Increment*: the numerical difference between each option.
 
-Examples:
+Example A:
 
-A. @Min Quantity@ = 1, @Max Quantity@ = 6, @Quantity Increment@ = 1
+Min Quantity = 1, Max Quantity = 6, Quantity Increment@ = 1
 
-Results in these options: 1,2,3,4,5,6
+Results in these options:
 
-B. @Min Quantity@ = 2, @Max Quantity@ = 12, @Quantity Increment@ = 2
+1
+2
+3
+4
+5
+6
 
-Results in these options: 2,4,6,8,10,12
+Example B:
+
+Min Quantity = 2, Max Quantity = 12, Quantity Increment = 2
+
+Results in these options:
+
+2
+4
+6
+8
+10
+12
 
 Notes: 
 
-# A zero option is always included first by the Designer Widgets.
-# A product's available max is always reduced by the amount in the cart.
+# The Designer Widgets always insert a 0 option first.
+# If the product is in the cart, the max is reduced by the quantity in the cart.
 
 h3. Availability
 
