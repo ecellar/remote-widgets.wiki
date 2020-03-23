@@ -173,7 +173,7 @@ If either of the above are set the Designer Widgets will use them instead of the
 
 h4. Notes
 
-1. You may want to take advantage of the fact that the club tier Description accepts HTML. You can use it to create detailed descriptions, including @<img> tags pointing at assets hosted by your client.
+1. You may want to take advantage of the fact that the club tier Description accepts HTML. You can use it to create detailed descriptions, including @<img>@ tags pointing at assets hosted by your client.
 
 2. The @joinclub@ wizard provides an option to bypass the first two steps of the wizard (overview and tier list), jumping straight to step 3, the first form in the workflow. For more information, see the Deep Links section in the [[01 Getting Started]] page.
 
