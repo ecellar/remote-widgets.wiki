@@ -130,7 +130,7 @@ B. Other categories (aka "sub categories")
 *** Product 6
 *** Product 7
 
-.bq Tip: a product may be placed into more than one category.
+bq. Tip: a product may be placed into more than one category.
 
 Each category must have a slug, which is used by the SPA for navigation.
 
