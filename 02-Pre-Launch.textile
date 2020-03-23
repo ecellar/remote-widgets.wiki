@@ -132,13 +132,13 @@ OR
 
 Each category must have a slug, which is used by the SPA for navigation.
 
-For example:
+*For example:*
 
-*a)* If the "Current Releases" slug is "current-releases"
-*b)* and your SPA's @pathRoot@ is "/store/"
-*c)* and you want to view the products in the Current Releases category
-*d)* using the @products@ view
-*e)* you should see them at:
+a. If the "Current Releases" slug is "current-releases"
+b. and your SPA's @pathRoot@ is "/store/"
+c. and you want to view the products in the Current Releases category
+d. using the @products@ view
+e. you should see them at:
 
 bc. https://<www.yoursite.com>/store/?view=products&slug=current-releases
 
