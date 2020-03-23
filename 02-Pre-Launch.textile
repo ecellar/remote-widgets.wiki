@@ -4,8 +4,6 @@ Yadda yada ya, maybe Site URLs will get it's own page... these are covered below
 
 # Products
 # Site Map
-# Test Your Store
-# My Account
 # Club
 # Reservations
 # Allocation
@@ -135,7 +133,7 @@ Each category must have a slug, which is used by the SPA for navigation.
 *For example:*
 
 a. If the "Current Releases" slug is "current-releases"
-b. and your SPA's @pathRoot@ is "/store/"
+b. and your SPA's @pathRoot@ is '/store/'
 c. and you want to view the products in the Current Releases category
 d. using the @products@ view
 e. you should see them at:
