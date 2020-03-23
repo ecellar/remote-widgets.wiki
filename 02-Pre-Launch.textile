@@ -28,7 +28,7 @@ On the General tab, there is a checkbox setting titled:
 
 @Display on Web?@
 
-When checked, the product becomes eligible to display in your site, as long as all other required data points are in place (see below).
+When checked, the product becomes eligible to display in your site as long as all other required data points are in place (see below).
 
 h3. Web Info
 
@@ -52,6 +52,29 @@ Three different image sizes are made available in the Designer Widgets. They are
 * @Thumbnail Image@: typically smaller than Image 1, displayed in cart views
 
 bq. IMPORTANT: If your client already has a live “legacy” site hosted by us, you should not modify images that are being used by that site. Instead, you should create a few “dummy” products for use during development.
+
+h3. Quantity
+
+These 3 quantity settings are used by the Designer Widgets to populate the dropdown list that accompanies each Add to Cart button.
+
+* @Min Quantity@: the lowest quantity (greater than 0) that a site visitor may choose
+* @Max Quantity@: the highest quantity that a site visitor may choose
+* @Quantity Increment@: the increment to use for rendering numbers between the lowest and highest quantity
+
+Examples:
+
+A. @Min Quantity@ = 1, @Max Quantity@ = 6, @Quantity Increment@ = 1
+
+Results in these options: 1,2,3,4,5,6
+
+B. @Min Quantity@ = 2, @Max Quantity@ = 12, @Quantity Increment@ = 2
+
+Results in these options: 2,4,6,8,10,12
+
+Notes: 
+
+# A zero option is always included first by the Designer Widgets.
+# A product's available max is always reduced by the amount in the cart.
 
 h3. Availability
 
