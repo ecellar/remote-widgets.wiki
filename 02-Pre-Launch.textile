@@ -75,10 +75,11 @@ Min Quantity = 2, Max Quantity = 12, Quantity Increment = 2
 
 Results in these options: 2, 4, 6, 8, 10, 12
 
-*Notes:*
+h4. Notes
 
-1. The Designer Widgets always insert a 0 option first.
-2. If the product is in the cart, the max is reduced by the quantity in the cart.
+1. The Designer Widgets automatically include a first option of "0".
+
+2. If a product is in the cart, it's max is reduced by the quantity in the cart.
 
 h3. Availability
 
@@ -94,9 +95,11 @@ Each customer type has it's own set of "Can Buy" options for the product. If "Av
 *Pre-ordered*: "This item is pre-ordered"
 *Call*: "Currently unavailable: please call"
 
-If you are using a customer account during development, you should make sure that the availabilities for your account's customer type are set as desired.
+h4. Notes
 
-Note: when a site visitor is not logged in, the Designer Widgets will use the availabilities for the client's "New Customer Type" (specified by the client in their Company > General Info > Web Store Settings in the ACP).
+1. If you are using a customer account during development, you should make sure that the availability for your account's customer type is set as desired.
+
+2. When a site visitor is not logged in, the Designer Widgets will use the availability for the client's "New Customer Type" (specified by the client in their Company > General Info > Web Store Settings in the ACP).
 
 h2. SITE MAP
 
