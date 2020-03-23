@@ -63,42 +63,44 @@ These 3 quantity settings are used by the Designer Widgets to populate the dropd
 *Max Quantity*: the highest quantity that a site visitor may select.
 *Quantity Increment*: the numerical difference between each option.
 
-Example A:
+*Example A:*
 
 Min Quantity = 1, Max Quantity = 6, Quantity Increment@ = 1
 
-Results in these options:
+Results in these options: 1, 2, 3, 4, 5, 6
 
-1
-2
-3
-4
-5
-6
-
-Example B:
+*Example B:*
 
 Min Quantity = 2, Max Quantity = 12, Quantity Increment = 2
 
-Results in these options:
+Results in these options: 2, 4, 6, 8, 10, 12
 
-2
-4
-6
-8
-10
-12
+*Notes:*
 
-Notes: 
-
-# The Designer Widgets always insert a 0 option first.
-# If the product is in the cart, the max is reduced by the quantity in the cart.
+1. The Designer Widgets always insert a 0 option first.
+2. If the product is in the cart, the max is reduced by the quantity in the cart.
 
 h3. Availability
 
-//here
+These settings allow a client to specify, on a per customer type basis, which customers can see a product, which can buy it, and which will see a message instead of the option to buy.
+
+Each customer type has it's own set of "Can Buy" options for the product. If "Available" is selected, the Designer Widgets will show the product's "Add to Cart" button and accompanying quantity dropdown. If any other option is selected, a message is show instead. The messages can be customized using [[12 Custom Messages]], but in general the default messages for each "Can Buy" option are:
+
+*Restricted - Wine Club*: "This item is for club members"
+*Restricted - Allocated*: "This item is allocated"
+*Sold Out*: "This item is sold out"
+*Discontinued*: "This item has been discontinued"
+*Back-ordered*: "This item is back-ordered"
+*Pre-ordered*: "This item is pre-ordered"
+*Call*: "Currently unavailable: please call"
+
+If you are using a customer account during development, you should make sure that the availabilities for your account's customer type are set as desired.
+
+Note: when a site visitor is not logged in, the Designer Widgets will use the availabilities for the client's "New Customer Type" (specified by the client in their Company > General Info > Web Store Settings in the ACP).
 
 h2. SITE MAP
+
+
 
 h2. TEST YOUR STORE
 
