@@ -1,6 +1,10 @@
 h2. Overview
 
-Yadda yada ya, maybe Site URLs will get it's own page... these are covered below...
+Creating a Designer Widgets enabled site requires a coordinated effort between the designer/developer and the winery client.
+
+The client will have access to the eCellar ACP (Admin Control Panel), where they can manage various datapoints and images that will be used in the Designer Widgets site. Some clients may opt to give the designer/developer limited access to some part of their ACP.
+
+The following areas of setup are explained below:
 
 # Products
 # Site Map
@@ -8,19 +12,11 @@ Yadda yada ya, maybe Site URLs will get it's own page... these are covered below
 # Reservations
 # Allocation
 
-h2. OVERVIEW
+h2. Products
 
-Before products can be displayed in your store, they must be setup for use by Designer Widgets. Two areas of the ACP are used:
+Products are setup using the Product Editor in the ACP. The Product Editor has a tab-based design. Each tab contains a variety of settings that are used throughout the eCellar system. 
 
-1. The Product Editor
-
-2. The Site Map Editor
-
-We'll cover Product Editor settings first, then explain how the Site Map works.
-
-h2. PRODUCT EDITOR
-
-The Product Editor has a tab-based design. Each tab contains a variety of settings that are used throughout the eCellar system. The information below focuses on specific settings used by Designer Widgets.
+The information below focuses on specific settings used by Designer Widgets.
 
 h3. General Tab
 
@@ -160,11 +156,11 @@ These club tier settings are used:
 *Public Tier Name*: shown to site visitors.
 *Display Order*: position for the tier when viewed in lists.
 *Description*: shown to site visitors, HTML is allowed.
-*Public Signups*: when checked the tier is available in the @joinclub@ wizard.
+*Public Signups*: when checked the tier is available in the @joinclub@ workflow.
 *My Account Signups*: when checked the tier is available in My Account.
 *Custom Tier*: when checked additional settings are available.
 
-In addition to the above settings, there are two optional settings that can be used to specify the customer type and customer source new customers will be given when they sign up using the @joinclub@ wizard:
+In addition to the above settings, there are two optional settings that can be used to specify the customer type and customer source new customers will be given when they sign up using the @joinclub@ workflow:
 
 *New Customer Type*: dropdown list of customer types
 *New Customer Source*: dropdown lsit of customer sources
@@ -173,214 +169,45 @@ If either of the above are set the Designer Widgets will use them instead of the
 
 h4. Notes
 
-1. You may want to take advantage of the fact that the club tier Description accepts HTML. You can use it to create detailed descriptions, including @<img>@ tags pointing at assets hosted by your client.
+1. You may want to take advantage of the fact that the club tier Description accepts HTML. You can use it to create detailed descriptions, include images hosted by your client, etc.
 
-2. The @joinclub@ wizard provides an option to bypass the first two steps of the wizard (overview and tier list), jumping straight to step 3, the first form in the workflow. For more information, see the Deep Links section in the [[01 Getting Started]] page.
+2. The @joinclub@ workflow provides an option to bypass the first two steps of the workflow (overview and tier list), jumping straight to step 3: the first form in the workflow. For more information, see the Deep Links section in the [[01 Getting Started]] page.
 
 h2. RESERVATIONS
 
+If your client is using the eCellar Reservations module, they can use the Booking Agent editor to setup reservation types for use by the Designer Widgets.
 
+Each Booking Agent is comprised of high-level data that is seen by site visitors and lower-level data that is used by timeslot search functionality.
 
-h2. ALLOCATION
+Fields that are visible to site visitors are:
 
+*Public Name*: the name of the reservation type.
+*Location*: the physical address for the visit.
+*Slug*: used in SPA URLs.
+*Sort Order*: position for the reservation type in lists.
+*Description*: full description, HTML is allowed.
+*Min Party Size*: minimum number of guests required.
+*Max Party Size*: maximum number of guests allowed.
+*Duration*: length of the reservation, in minutes
 
+These views are used for reservations:
 
--- ========================
--- ========================
--- OLD
--- ========================
--- ========================
+*reservationlist*: list of available reservation types
+*reservationsearch*: form to search for available reservation types
+*reservationtimes*: reservation detail view with timeslot search
 
-h2. Overview
-
-An eCellar Designer Widgets launch requires you to:
-
-1) Obtain access rights from eCellar.
-2) Setup Designer Widgets in your web site.
-3) Prepare winery data in the eCellar ACP (Admin Control Panel).
-4) Provide eCellar with specific URLs used by your site.
-
-To obtain access rights, contact us at 866-575-4500.
-
-To setup Designer Widgets, see our [[01 Getting Started]] page.
-
-h2. Preparing Product Data
-
-The Designer Widgets SPA (Single Page Application) provides functionality for displaying products in your site.
-
-Product data is managed via the ACP. All products must be setup to suit your needs.
-
-Below are the main things to setup.
-
-h3. Category Assignments
-
-Products are grouped by categories. If your storefront is using any of the "drill down" navigation provided by the SPA (consisting of category and product lists), you will need to assign each product to one or more categories.
-
-Categories can be arranged in a hierarchy. For example:
-
-* Wine
-** Current Releases
-** Red Wines
-*** Cabernet Sauvignon
-*** Merlot
-*** Pinot Noir
-*** Zinfandel
-** White Wines
-*** Chardonnay
-*** Sauvignon Blanc
-* Merchandise
-
-. a
-.. b
-.c
-.. c
-.. e
-
-A product may be assigned to one or more bottom-level categories. A bottom-level category is one that has no categories below it. 
-
-For example, a @2017 Chardonnay@ may be assigned to the @Wine > Current Releases@ category and to the @Wine > White Wines > Chardonnay@ category.
-
-In the example above the @Red Wines@ category is not a bottom-level category, because it has categories below it (Cabernet Sauvignon, Merlot, etc). Products assigned to that category would not appear in your site.
-
-bq. TIP: If a product is not appearing where you expect it to be in your site, check it's category assignments.
-
-h3. Slugs
-
-The SPA uses "slugs" to fetch products and categories from the winery database. A slug is a name that acts as a unique id for a product or category. Every product and category used by your site must have a slug provided for it in the ACP.
-
-The SPA uses slugs in URLs. For example, if you have a category named "Red Wine" and the slug for it is @red-wine@, the URL to a display the categories under Red Wine would be something like this:
-
-bc. https://<www.yoursite.com/store/?view=categories&slug=red-wine
-
-If your site is using [[URL Rewrites]], the URL would look like this:
-
-bc. https://<www.yoursite.com/store/categories/red-wine/
-
-The SPA will parse the view name and slug out of the path.
-
-For products, slugs are usually the same as product names, which is already unique. For categories, slugs are sometimes the same as category names, but because category names do not have to be unique, you must make sure that each slug is unique among categories.
-
-*Note:* if you change a slug after it has already been used by your site, the product or category will no longer load using the previous slug.
-
-h3. Product Images
-
-The ACP allows 5 different images per product. When images are uploaded, the filename is changed to adhere to an internal naming convention. The full URL for each image is made available as a data point for use in any HTML template that displays product data.
-
-The product image types are:
-
-|_.Name in ACP|_.Naming Convention|_.Data Point|
-|Header Image|prod_header_[product_id].[ext]|header_image|
-|Image 1|prod_image1_[product_id].[ext]|image_1|
-|Image 2|prod_image2_[product_id].[ext]|image_2|
-|Image 3|prod_image3_[product_id].[ext]|image_3|
-|Thumbnail|prod_thumbnail_[product_id].[ext]|thumbnail|
-
-For Designer Widget integrations, typically:
-
-- Header Image is a large image displayed by a "product detail" template.
-- Image 1 is a smaller image displayed by a "product list" template.
-- Thumbnail is a small image displayed in the shopping cart template.
-
-You may be interested in:
-
-[[10 HTML Templates]]
-[[08 Custom Templates]]
-
-h3. Category Images
-
-The ACP allows 3 different images per category. Like product images, category image files are renamed when uploaded and full URLs are made available as data points for use in templates that display category data.
-
-The category image types are:
-
-|_.Name in ACP|_.Naming Convention|_.Data Point|
-|Header Image|prodcat_img2_[category_id].[ext]|header_image|
-|Image|prodcat_img1_[category_id].[ext]|image|
-|Thumbnail|prodcatthumb_[category_id].[ext]|thumbnail_image|
-
-Typically only the @header_image@ is used in a template, but you may use any of them in custom templates.
-
-h3. Display Order
-
-When products and categories are displayed as lists on your site they are sorted using a display order number given to them in the ACP, lowest to highest.
-
-For example, products are sorted like this:
-
-|_.Display Order|_.Product Name|
-|1|2017 Reserve Chardonnay|
-|2|2015 Napa Cabernet Sauvignon|
-|3|2016 Merlot|
-
-And categories are sorted like this:
-
-|_.Display Order|_.Product Name|
-|1|Current Releases|
-|2|Red Wines|
-|3|White Wines|
-
-If more than one item has the same display order, a secondary alphabetic sort by name is applied.
+The @reservationtimes@ view requires a slug, which allows you to link directly to a specific reservation type.
 
 For example:
 
-|_.Display Order|_.Product Name|
-|1|Current Releases|
-|2|Cabernet Sauvignon|
-|2|Chardonnay|
-|3|Zinfandel|
+bc. https://<www.yoursite.com>/store/?view=reservationtimes&slug=bar-tasting
 
-h3. Product Availability
+If you are using @initLocationPath: true@ and URL Rewrites on your site, the URL would be something like:
 
-The ACP provides a way to specify the "availability" of a product on a per-customer-type basis.
+bc. https://<www.yoursite.com>/store/reservationtimes/bar-tasting/
 
-For example:
+h4. Notes
 
-|_.Customer Type|_.Availability|
-|Employee|Available|
-|General Consumer|Restricted - Wine Club|
-|Wine Club|Available|
+1. The ACP has features for sending "magic" and "deep" links to customers via the eCellar Campaigns module. If your client will be sending reservation-related links, you should make sure that your @reservationtimes@ view looks the way you want it to.
 
-The customer type for your site visitor is determined by one of two things:
-
-# If the visitor is not signed in, their customer type is the one specified in the ACP as the site's "New Customer Type". Often that is "General Consumer".
-# If the visitor is signed in, their customer type is the one assigned to their customer account.
-
-If a product is @Available@ for the visitor's customer type they will be able to add it to their cart.
-
-If it is not available they will see a message instead of being able to add it to their cart. The wording for each message comes from your site's [[09 Content]].
-
-The ACP also allows a product to be marked for no display at all, by customer type.
-
-bq. TIP: If a product is not appearing when you expect it to, check the product's availabilities.
-
-h2. Club Memberships
-
-The SPA provides a series of views that allow your site user to sign up for a club membership. You may create a link to the signup process by using a "Deep Link":https://github.com/ecellar/remote-widgets/wiki/01-Getting-Started#use-deep-linking .
-
-bq. To make a membership type available for signup, go to the Club Tiers list in the ACP, click the edit icon for your selected membership, then check the "My Account Signups" checkbox in the Club Tier editor and save your changes.
-
-h2. Site URLs
-
-bq. *Important: we must receive this information before your site goes live.*
-
-The eCellar system must know where certain SPA components are installed on your web site. 
-
-We will need a full URL to the entry point for your storefront. Typically it will be the same as a menu item that you have created to go to the store part of your site.
-
-If you are using more than one instance of the SPA or are using the @viewAliases@ initialization option, we will also need to know the SPA @pathRoot@ and @viewAliases@ alias for each of following:
-
-|_.Item|_.View Name|
-|Campaign Unsubscribe Form|unsubscribe|
-|Campaign Email Web View|webview|
-|Password Reset Form|passwordreset|
-
-bq. Visit our [[01 Getting Started]] page to learn about @pathRoot@ and @viewAliases@.
-
-h2. Getting Help
-
-Please visit our online forum for tips and discussions:
-
-"eCellar Designer Widgets Forum":https://rw-forum.ecellar1.com/
-
-
-
-
-
+2. You will probably need to work with your client on the *Description* for each reservation type: the ACP UI allows HTML and does not have a WYSIWYG editor.
