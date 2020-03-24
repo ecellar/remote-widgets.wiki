@@ -102,7 +102,7 @@ h4. Notes
 
 1. If you are using a customer account during development, you should make sure that the availability for your account's customer type is set as desired.
 
-2. When a site visitor is not logged in, the Designer Widgets will use the availability for the client's "New Customer Type", specified in their Company > General Info > Web Store Settings in the ACP.
+2. When a site visitor is not logged in, the Designer Widgets will use the availability for the customer type specified in the client's Company > General Info > Web Store Settings > New Customer Type setting in the ACP.
 
 h2. SITE MAP EDITOR
 
