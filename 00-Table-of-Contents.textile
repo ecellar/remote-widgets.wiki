@@ -10,6 +10,7 @@
 [[10 HTML Templates]]
 [[11 Template Directory]]
 [[12 Custom Messages]]
+[[99 Updates]]
 
 [[Initialization Options]]
 [[Product Specific CSS Classes]]
