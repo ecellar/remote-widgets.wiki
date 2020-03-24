@@ -150,7 +150,7 @@ You may be interested in:
 
 h2. CLUB
 
-If your client is using the eCellar Wine Clubs module, they can use the Club Tier editor to setup their club tiers for use by Designer Widgets.
+If your client is using the eCellar Wine Clubs module, the Club Tier editor can be used to setup club tiers for use by Designer Widgets.
 
 These settings are used:
 
