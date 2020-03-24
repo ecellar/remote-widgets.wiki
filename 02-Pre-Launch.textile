@@ -229,6 +229,8 @@ etc...
 Bob Smith > Tier 1
 Sally Jones > Tier 2
 
+Note: Allocation Tier names are not displayed in the Designer Widgets.
+
 *An Allocation Event is comprised of two fundamental things:*
 
 1. Event-specific information like event name, start/end date, description, etc.
@@ -243,10 +245,12 @@ Sally Jones > Tier 2
 
 When an allocation is available to a customer, their My Account dashboard will include a link to view their allocation. The link will load the SPA's @allocation@ view.
 
-*The @allocation@ view includes functionality that is controlled by these optional items in the Allocation Event's settings:*
+The @allocation@ view includes functionality that is controlled by these optional items in the Allocation Event's settings:
 
 *Description*: full description, HTML is allowed.
+
 *Minimum Order Quantity*: if set, customer must order this amount.
+
 *Buying Preset*: determines whether allocated max quantities are auto-selected when the view loads and whether a button to select max quantities is shown.
 
 In addition, each available product is listed, along with corresponding controls for selecting quantity to buy and, optionally, quantity to request. Messages are displayed to show customers how many of each product they may buy or request and, if applicable, have already bought/requested in prior orders.
