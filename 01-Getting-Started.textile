@@ -164,7 +164,7 @@ Every Designer Widgets installation requires coordination between the web site a
 
 Some of this work may have already been completed for you.
 
-See our [[02 Pre Launch]] page to learn more.
+See our [[02 Prepare Data]] page to learn more.
 
 h2. You May Also Be Interested In
 

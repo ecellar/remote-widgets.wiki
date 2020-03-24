@@ -109,7 +109,7 @@ If that works, great! You're on your way!
 You may now want to visit one of these pages:
 
 [[01 Getting Started]]
-[[02 Pre Launch]]
+[[02 Prepare Data]]
 [[Initialization Options]]
 [[URL Rewrites]]
 

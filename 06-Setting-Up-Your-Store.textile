@@ -33,7 +33,7 @@ Each of those view names must also be passed a product or category "slug" that t
 
 By default, product and category names are used as slugs, but they may be changed to anything via the eCellar Admin Control Panel (ACP).
 
-bq. For complete information about setting up products in the ACP, please see our [[02 Pre Launch]] page.
+bq. For complete information about setting up products in the ACP, please see our [[02 Prepare Data]] page.
 
 To create a URL with query string that will load a specific view with a specific slug, follow this format:
 
@@ -75,7 +75,7 @@ Everything that the SPA renders gets its styling from:
 
 If you have been able to get some products and categories to load, you may wonder what control you have over how things look. You have many options for tweaking the layout and styling as-needed.
 
-Primarily, you should focus on the data related to your products and categories: wording and images. You can find a lot of information about that at our [[02 Pre Launch]] page.
+Primarily, you should focus on the data related to your products and categories: wording and images. You can find a lot of information about that at our [[02 Prepare Data]] page.
 
 After getting at least one product list, one product detail view and, optionally (if your store needs it), one category list working and displaying sufficient data and images from the database, you can start thinking about whether to create any customizations.
 

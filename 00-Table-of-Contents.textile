@@ -1,5 +1,5 @@
 [[01 Getting Started]]
-[[02 Pre Launch]]
+[[02 Prepare Data]]
 [[03 SPA Quick Launch]]
 [[04 Initialization Examples]]
 [[05 Using WordPress]]

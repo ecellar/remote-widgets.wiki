@@ -70,7 +70,7 @@ h2. To learn more
 You may find these of value:
 
 [[01 Getting Started]]
-[[02 Pre Launch]]
+[[02 Prepare Data]]
 [[Initialization Options]]
 [[Using SquareSpace]]
 [[05 Using WordPress]]
