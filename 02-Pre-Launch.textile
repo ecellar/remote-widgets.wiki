@@ -166,7 +166,7 @@ In addition to the above settings, there are two optional settings that can be u
 *New Customer Type*: dropdown list of customer types
 *New Customer Source*: dropdown lsit of customer sources
 
-If either of the above are set the Designer Widgets will use them instead of the same-named settings from your client's Company > General Info > Web Store Settings.
+If either of the above are set, the Designer Widgets will use them instead of the same-named settings from the client's Company > General Info > Web Store Settings.
 
 h4. Notes
 
@@ -187,15 +187,15 @@ Fields that are visible to site visitors are:
 *Slug*: used in SPA URLs.
 *Sort Order*: position for the reservation type in lists.
 *Description*: full description, HTML is allowed.
-*Min Party Size*: minimum number of guests required.
-*Max Party Size*: maximum number of guests allowed.
+*Min Party Size*: minimum number of guests required for a reservation.
+*Max Party Size*: maximum number of guests allowed for a reservation.
 *Duration*: length of the reservation, in minutes
 
-These views are used for reservations:
+These SPA views are used for reservations:
 
 *reservationlist*: list of available reservation types
 *reservationsearch*: form to search for available reservation types
-*reservationtimes*: reservation detail view with timeslot search
+*reservationtimes*: reservation detail view with availability search
 
 The @reservationtimes@ view requires a slug, which allows you to link directly to a specific reservation type.
 
