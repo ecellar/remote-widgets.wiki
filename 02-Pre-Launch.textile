@@ -104,7 +104,7 @@ h4. Notes
 
 2. When a site visitor is not logged in, the Designer Widgets will use the product availability for the customer type specified in your client's Company > General Info > Web Store Settings > New Customer Type setting in the ACP.
 
-h2. SITE MAP EDITOR
+h2. Site Map Editor
 
 The Site Map Editor provides a way to establish a hierarchy of products for display in your site. Products must be in the Site Map to appear in your site.
 
@@ -148,7 +148,7 @@ You may be interested in:
 [[01 Getting Started]]
 [[06 Setting Up Your Store]]
 
-h2. CLUB
+h2. Club
 
 If your client is using the eCellar Wine Clubs module, the Club Tier editor can be used to setup club tiers for use by Designer Widgets.
 
@@ -174,7 +174,7 @@ h4. Notes
 
 2. The @joinclub@ workflow provides an option to bypass the first two steps of the workflow (overview and tier list), jumping straight to step 3: the first form in the workflow. For more information, see the Deep Links section in the [[01 Getting Started]] page.
 
-h2. RESERVATIONS
+h2. Reservations
 
 If your client is using the eCellar Reservations module, they can use the Booking Agent editor to setup reservation types for use by the Designer Widgets.
 
@@ -213,7 +213,7 @@ h4. Notes
 
 2. You will probably need to work with your client on the *Description* for each reservation type: the ACP UI allows HTML and is a freeform textarea.
 
-h2. ALLOCATION
+h2. Allocation
 
 If your client is using the eCellar Allocation module, they can use the ACP to setup Allocation Tiers and Allocation Events for use by the Designer Widgets.
 
