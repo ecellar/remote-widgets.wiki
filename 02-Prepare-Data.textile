@@ -12,6 +12,8 @@ The following areas of setup are explained below:
 # Reservations
 # Allocation
 
+You will also need to provide some URLs to the eCellar support team both during your development cycle and before you go live with your site. Please see the [[03 Site URLs]] page for more information.
+
 h2. Products
 
 Products are setup using the Product Editor in the ACP. The Product Editor has a tab-based design. Each tab contains a variety of settings that are used throughout the eCellar system. 
