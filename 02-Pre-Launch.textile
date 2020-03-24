@@ -217,25 +217,25 @@ h2. ALLOCATION
 
 If your client is using the eCellar Allocation module, they can use the ACP to setup Allocation Tiers and Allocation Events for use by the Designer Widgets.
 
-An Allocation Tier is mainly just a name, like:
+*An Allocation Tier is mainly just a name, like:*
 
 Tier 1
 Tier 2
 Tier 3
 etc...
 
-Allocation Tiers are assigned to customers. For example:
+*Allocation Tiers are assigned to customers. For example:*
 
 Bob Smith > Tier 1
 Sally Jones > Tier 2
 
-An Allocation Event is comprised of two fundamental things:
+*An Allocation Event is comprised of two fundamental things:*
 
 1. Event-specific information like event name, start/end date, description, etc.
 
 2. Tier-specific product allocations. For example, Tier 1 may be able to purchase up to 2 each of 3 specific Cabernet Sauvignons and Tier 2 may be able to purchase up to 6 each of the same Cabernet's, plus 2 additional wines.
 
-In combination, allocation tiers and events work in tandem to determine:
+*In combination, allocation tiers and events work in tandem to determine:*
 
 1. Whether or not an allocation is currently available to a customer.
 
@@ -243,7 +243,7 @@ In combination, allocation tiers and events work in tandem to determine:
 
 When an allocation is available to a customer, their My Account dashboard will include a link to view their allocation. The link will load the SPA's @allocation@ view.
 
-The @allocation@ view includes functionality that is controlled by these optional items in the Allocation Event's settings:
+*The @allocation@ view includes functionality that is controlled by these optional items in the Allocation Event's settings:*
 
 *Description*: full description, HTML is allowed.
 *Minimum Order Quantity*: if set, customer must order this amount.
