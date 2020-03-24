@@ -150,9 +150,9 @@ You may be interested in:
 
 h2. CLUB
 
-If your client is using the eCellar Wine Clubs module, they can setup their club tiers for use by Designer Widgets.
+If your client is using the eCellar Wine Clubs module, they can use the Club Tier editor to setup their club tiers for use by Designer Widgets.
 
-These club tier settings are used:
+These settings are used:
 
 *Public Tier Name*: shown to site visitors.
 *Display Order*: position for the tier when viewed in lists.
