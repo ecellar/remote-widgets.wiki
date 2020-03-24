@@ -255,7 +255,9 @@ The @allocation@ view includes functionality that is controlled by these optiona
 
 In addition, each available product is listed, along with corresponding controls for selecting quantity to buy and, optionally, quantity to request. Messages are displayed to show customers how many of each product they may buy or request and, if applicable, have already bought/requested in prior orders.
 
-The @allocation@ view displays the same product image that is typically used in product list views: the *Image 1* image (see Product setup above). Your client should ensure that every product they include in an Allocation Event has an *Image 1* uploaded.
+The @allocation@ view displays the same product image that is typically used in product list views: the *Image 1* image (see Product setup above). 
+
+bq. IMPORTANT: Your client should ensure that every product they include in an Allocation Event has an *Image 1* uploaded.
 
 You may also be interest in:
 
