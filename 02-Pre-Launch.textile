@@ -94,15 +94,15 @@ Each customer type has it's own set of "Can Buy" options for the product. Each o
 *Pre-ordered*: "This item is pre-ordered"
 *Call*: "Currently unavailable: please call"
 
-If "Available" is selected, the Designer Widgets will show the product's "Add to Cart" button and accompanying quantity dropdown. If any other option is selected, the corresponding message is show instead. 
+If "Available" is selected, the Designer Widgets will show the product's "Add to Cart" button and accompanying quantity dropdown. If any other option is selected, the corresponding message is shown instead. 
 
 The messages can be customized using [[12 Custom Messages]].
 
 h4. Notes
 
-1. If you are using a customer account during development, you should make sure that the availability for your account's customer type is set as desired.
+1. If you are using a customer account during development, you should make sure that the product availability for your account's customer type is set as desired.
 
-2. When a site visitor is not logged in, the Designer Widgets will use the availability for the customer type specified in your client's Company > General Info > Web Store Settings > New Customer Type setting in the ACP.
+2. When a site visitor is not logged in, the Designer Widgets will use the product availability for the customer type specified in your client's Company > General Info > Web Store Settings > New Customer Type setting in the ACP.
 
 h2. SITE MAP EDITOR
 
@@ -125,7 +125,7 @@ At minimum, a Site Map must have at least one top-level category, but it may hav
 *** Product 6
 *** Product 7
 
-*Each category must have a slug, used by the SPA for navigation.*
+*Each category must have a slug, used by the SPA for view loading and navigation.*
 
 For example:
 
@@ -189,7 +189,7 @@ Fields that are visible to site visitors are:
 *Description*: full description, HTML is allowed.
 *Min Party Size*: minimum number of guests required for a reservation.
 *Max Party Size*: maximum number of guests allowed for a reservation.
-*Duration*: length of the reservation, in minutes
+*Duration*: length of the reservation, in minutes.
 
 These SPA views are used for reservations:
 
@@ -211,7 +211,44 @@ h4. Notes
 
 1. The ACP has features for sending "magic" and "deep" links to customers via the eCellar Campaigns module. If your client will be sending reservation-related links, you should make sure that your @reservationtimes@ view looks the way you want it to.
 
-2. You will probably need to work with your client on the *Description* for each reservation type: the ACP UI allows HTML and does not have a WYSIWYG editor.
+2. You will probably need to work with your client on the *Description* for each reservation type: the ACP UI allows HTML and is a freeform textarea.
 
 h2. ALLOCATION
 
+If your client is using the eCellar Allocation module, they can use the ACP to setup Allocation Tiers and Allocation Events for use by the Designer Widgets.
+
+An Allocation Tier is mainly just a name, like:
+
+Tier 1
+Tier 2
+Tier 3
+etc...
+
+Allocation Tiers are assigned to customers. For example:
+
+Bob Smith > Tier 1
+Sally Jones > Tier 2
+
+An Allocation Event is comprised of two fundamental things:
+
+1. Event-specific information like event name, start/end date, description, etc.
+
+2. Tier-specific product allocations. For example, Tier 1 may be able to purchase up to 2 each of 3 specific Cabernet Sauvignons and Tier 2 may be able to purchase up to 6 each of the same Cabernet's, plus 2 additional wines.
+
+In combination, allocation tiers and events work in tandem to determine:
+
+1. Whether or not an allocation is currently available to a customer.
+
+2. Which allocated products the customer may purchase (or request).
+
+When an allocation is available to a customer, their My Account dashboard will include a link to view their allocation. The link will load the SPA's @allocation@ view.
+
+The @allocation@ view includes functionality that is controlled by these optional items in the Allocation Event's settings:
+
+*Description*: full description, HTML is allowed.
+*Minimum Order Quantity*: if set, customer must order this amount.
+*Buying Preset*: determines whether allocated max quantities are auto-selected when the view loads and whether a button to select max quantities is shown.
+
+In addition, each available product is listed, along with corresponding controls for selecting quantity to buy and, optionally, quantity to request. Messages are displayed to show customers how many of each product they may buy or request and, if applicable, have already bought/requested in prior orders.
+
+The @allocation@ view displays the same product image that is typically used in product list views: the "Image 1" image (see Product setup above). Your client should ensure that every product they include in an Allocation Event has an "Image 1" uploaded.
