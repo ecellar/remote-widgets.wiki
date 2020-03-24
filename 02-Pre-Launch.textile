@@ -85,7 +85,7 @@ These settings allow a client to specify, on a per customer type basis, which cu
 
 Each customer type has it's own set of "Can Buy" options for the product. Each option has a related message in the Designer Widgets. The options and their default messages are:
 
-*Available*: <see below for explanation>
+*Available*: (see below for explanation)
 *Restricted - Wine Club*: "This item is for club members"
 *Restricted - Allocated*: "This item is allocated"
 *Sold Out*: "This item is sold out"
