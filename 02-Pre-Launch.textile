@@ -2,7 +2,7 @@ h2. Overview
 
 Setting up a Designer Widgets site requires a coordinated effort between the designer/developer and the winery client.
 
-The client will have access to the eCellar ACP (Admin Control Panel), where they can manage various datapoints and images that will be used in the Designer Widgets site. Some clients may opt to give the designer/developer limited access to some part of their ACP.
+Your client will have access to the eCellar ACP (Admin Control Panel), where they can manage various datapoints and images that will be used in the Designer Widgets site. Some clients may opt to give the designer/developer limited access to some part of their ACP.
 
 The following areas of setup are explained below:
 
@@ -24,7 +24,7 @@ On the General tab, there is a checkbox setting titled:
 
 *Display on Web?* [ X ]
 
-When checked, the product becomes eligible to display in the site as long as all other required data points are in place (see below).
+When checked, the product becomes eligible to display in your site as long as all other required data points are in place (see below).
 
 h3. Web Info Tab
 
@@ -47,9 +47,9 @@ Three different image sizes are made available in the Designer Widgets. They are
 *Image 1*: typically a small image, displayed in product lists.
 *Thumbnail Image*: typically smaller than Image 1, displayed in cart views.
 
-You must decide what size each image should be, based on the needs of the site.
+You must decide what size each image should be, based on the needs of your site.
 
-bq. IMPORTANT: If the client already has a live “legacy” site hosted by us, you should not modify images that are being used by that site. Instead, you should create a few “dummy” products for use during development.
+bq. IMPORTANT: If your client already has a live “legacy” site hosted by us, you should not modify images that are being used by that site. Instead, you should create a few “dummy” products for use during development.
 
 h3. Quantity Tab
 
@@ -102,11 +102,11 @@ h4. Notes
 
 1. If you are using a customer account during development, you should make sure that the availability for your account's customer type is set as desired.
 
-2. When a site visitor is not logged in, the Designer Widgets will use the availability for the customer type specified in the client's Company > General Info > Web Store Settings > New Customer Type setting in the ACP.
+2. When a site visitor is not logged in, the Designer Widgets will use the availability for the customer type specified in your client's Company > General Info > Web Store Settings > New Customer Type setting in the ACP.
 
 h2. SITE MAP EDITOR
 
-The Site Map Editor provides a way to establish a hierarchy of products for display in the site. Products must be in the Site Map to appear in the site.
+The Site Map Editor provides a way to establish a hierarchy of products for display in your site. Products must be in the Site Map to appear in your site.
 
 At minimum, a Site Map must have at least one top-level category, but it may have more. Categories can contain Products OR other categories (aka "sub categories").
 
@@ -166,7 +166,7 @@ In addition to the above settings, there are two optional settings that can be u
 *New Customer Type*: dropdown list of customer types
 *New Customer Source*: dropdown lsit of customer sources
 
-If either of the above are set the Designer Widgets will use them instead of the same-named settings from the client's Company > General Info > Web Store Settings.
+If either of the above are set the Designer Widgets will use them instead of the same-named settings from your client's Company > General Info > Web Store Settings.
 
 h4. Notes
 
