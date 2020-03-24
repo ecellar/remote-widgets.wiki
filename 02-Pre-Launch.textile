@@ -108,13 +108,7 @@ h2. SITE MAP EDITOR
 
 The Site Map Editor provides a way to establish a hierarchy of products for display in the site. Products must be in the Site Map to appear in the site.
 
-At minimum, a Site Map must have at least one top-level category, but it may have more. Categories can contain:
-
-*A. Products*
-
-OR
-
-*B. Other categories* (aka "sub categories")
+At minimum, a Site Map must have at least one top-level category, but it may have more. Categories can contain Products OR other categories (aka "sub categories").
 
 *For example:*
 
@@ -131,9 +125,9 @@ OR
 *** Product 6
 *** Product 7
 
-Each category must have a slug, which is used by the SPA for navigation.
+*Each category must have a slug, used by the SPA for navigation.*
 
-*For example:*
+For example:
 
 a. If the "Current Releases" slug is "current-releases"
 b. and your SPA's @pathRoot@ is '/store/'
