@@ -1,6 +1,6 @@
 h2. Overview
 
-Setting up a Designer Widgets site requires a coordinated effort between the designer/developer and the winery client.
+Setting up a Designer Widgets site requires a coordinated effort between you, your client and the eCellar support team.
 
 Your client will have access to the eCellar ACP (Admin Control Panel), where they can manage various datapoints and images that will be used in the Designer Widgets site. Some clients may opt to give the designer/developer limited access to some part of their ACP.
 
