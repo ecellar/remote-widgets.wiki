@@ -47,9 +47,9 @@ Three different image sizes are made available in the Designer Widgets. They are
 *Image 1*: typically a small image, displayed in product lists.
 *Thumbnail Image*: typically smaller than Image 1, displayed in cart views.
 
-You must decide what size each image should be, based on the needs of your site.
+You must decide what size each image should be, based on the needs of the site.
 
-bq. IMPORTANT: If your client already has a live “legacy” site hosted by us, you should not modify images that are being used by that site. Instead, you should create a few “dummy” products for use during development.
+bq. IMPORTANT: If the client already has a live “legacy” site hosted by us, you should not modify images that are being used by that site. Instead, you should create a few “dummy” products for use during development.
 
 h3. Quantity Tab
 
@@ -106,7 +106,7 @@ h4. Notes
 
 h2. SITE MAP EDITOR
 
-The Site Map Editor allows your client to establish a hierarchy of products for display in their site. In order for products to appear in the site, they must be included in the Site Map.
+The Site Map Editor provides a way to establish a hierarchy of products for display in the site. Products must be in the Site Map to appear in the site.
 
 At minimum, a Site Map must have at least one top-level category, but it may have more. Categories can contain:
 
