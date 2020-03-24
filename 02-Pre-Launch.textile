@@ -259,6 +259,6 @@ The @allocation@ view displays the same product image that is typically used in 
 
 bq. IMPORTANT: Your client should ensure that every product they include in an Allocation Event has an *Image 1* uploaded.
 
-You may also be interest in:
+You may also be interested in:
 
 [[08 Custom Templates]]
