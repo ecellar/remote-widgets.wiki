@@ -53,7 +53,7 @@ bq. IMPORTANT: If your client already has a live “legacy” site hosted by us,
 
 h3. Quantity Tab
 
-These 3 quantity settings are used to populate the dropdown list that accompanies each "Add to Cart" button in the Designer Widgets site:
+Three quantity settings are used to populate the dropdown list that accompanies each "Add to Cart" button in the Designer Widgets site:
 
 *Min Quantity*: the lowest quantity (greater than 0) that a site visitor may select.
 *Max Quantity*: the highest quantity that a site visitor may select.
@@ -83,9 +83,9 @@ h3. Availability Tab
 
 These settings allow a client to specify, on a per customer type basis, which customers can see a product, which can buy it, and which will see a message instead of the option to buy.
 
-Each customer type has it's own set of "Can Buy" options for the product. Each option has a related message in the Designer Widgets. The options are:
+Each customer type has it's own set of "Can Buy" options for the product. Each option has a related message in the Designer Widgets. The options and their default messages are:
 
-*Available*: see below for explanation
+*Available*: <see below for explanation>
 *Restricted - Wine Club*: "This item is for club members"
 *Restricted - Allocated*: "This item is allocated"
 *Sold Out*: "This item is sold out"
