@@ -1,3 +1,54 @@
+h2. Express Checkout, Sidekick and more!
+
+__Released 3/24/2020__
+
+*Express Checkout:*
+
+The Checkout workflow now automatically bypasses all steps leading up to the Review step, depending on information already in the customer's account. 
+
+When available, these are used:
+
+* The customer's default shipping address (if the SPA considers it usable).
+
+* The customer's billing address (if it passes the SPA's validation rules).
+
+* The customer's most recently added payment method.
+
+If any items are not available, the workflow starts at the first unavailable item and then continues to the next unavailable item or proceeds to the Review step.
+
+Note: the Review step has not changed: customers may use it to make changes to any of the above items prior to placing their order.
+
+*Sidekick:*
+
+Sidekick is a new, optional, feature that will display an "Added To Cart" view that slides out from the right edge of the browser viewport when a user adds an item to their cart.
+
+The Sidekick shows information about the item that was added to the cart (product name, price, quantity in cart) and, depending on settings in the ACP, up to two suggested products. Users may close the view to continue shopping, click a button to view their cart or click on a suggested product to go to the @product@ view of the suggested product.
+
+To add the Sidekick to your site, add this div to your SPA page:
+
+bc. <div data-ecp-sidekick></div>
+
+Then go to one of the product views (@products@, @product@ or @categorieslist@) and add a product to your cart. You should see the Sidekick slide into view. If your browser viewport is wide (like a desktop browser), the Sidekick will cover a portion of the screen. On smaller devices (500px wide or less) the Sidekick will cover the full screen.
+
+The Sidekick uses these new Cart Widget HTML Templates:
+
+"AddedToCart":https://cdn.ecellar-rw.com/1/docs/cart/AddedToCart.html
+"AddedToCart__Suggestion":https://cdn.ecellar-rw.com/1/docs/cart/AddedToCart__Suggestion.html
+
+New CSS classes have been added to our default theme. The new class can be seen in our "source file":https://cdn.ecellar-rw.com/1/docs/css/ecp-theme.css in two places, labeled with:
+
+pre. /* === CART SIDEKICK RELEASE
+
+Note: if you are not loading our default theme in your site, you will need the new classes to format the new features and to provide the CSS transitions that are used to slide the Slidekick into view.
+
+*Payment Gateway improvements:*
+
+We have made some changes to how payment gateway transactions are handled.
+
+1. Bug fix for error conditions that did not reload the payform, but should have.
+
+2. Enhanced cross-origin capability, allowing "handler" file to be served from our SPA CDN. If you have run into any payform cross-origin issues, please contact us via the "Designer Widgets Forum":https://rw-forum.ecellar1.com/ for additional information. 
+
 h2. New Club Functionality
 
 __Released 3/16/2020__
