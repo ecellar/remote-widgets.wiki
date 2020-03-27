@@ -1,0 +1,79 @@
+h2. Overview
+
+bc. https://<www.yoursite.com>/<spa-root>/
+
+bc. initQueryString: true:
+
+or
+
+bc. initLocationPath: true
+
+h2. Store URL
+
+Query String:
+
+bc. <spa-path>/?view=products&slug=current-releases
+
+Rewrite:
+
+bc. <spa-path>/products/current-releases/
+
+h2. Password Reset URL	
+
+Must include specific view name (or viewAlias value) and token placeholder:
+
+Query String:
+
+bc. <spa-path>/?view=passwordreset&token={0}
+
+Rewrite:
+
+bc. <spa-path>/passwordreset/{0}/
+
+h2. Unsubscribe URL	
+
+Must include specific view name (or viewAlias value) and token placeholder:
+
+Query String:
+
+bc. <spa-path>/?view=unsubscribe&unsubscribe_token={0}
+
+Rewrite:
+
+bc. <spa-path>/unsubscribe/{0}/
+
+h2. Web View URL	
+
+Must include specific view name (or viewAlias value) and token placeholder:
+
+Query String:
+
+bc. <spa-path>/?view=webview&campaign_token={0}
+
+Rewrite:
+
+bc. <spa-path>/webview/{0}/
+
+h2. Magic Link URL	
+
+Must include specific view name (or viewAlias value) and token placeholder:
+
+Query String:
+
+bc. <spa-path>/?view=magiclink&campaign_token={0}
+
+Rewrite:
+
+bc. <spa-path>/magiclink/{0}/
+
+h2. Deep Link URL
+
+Must include specific view name (or viewAlias value) and slug placeholder:
+
+Query String:
+
+bc. <spa-path>/?view=link&slug={0}
+
+Rewrite:
+
+bc. <spa-path>/link/{0}/
