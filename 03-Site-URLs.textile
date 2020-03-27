@@ -1,41 +1,38 @@
+h2. Overview
 
-h2. Store URL
+Splainer splainer... spa location = [site]/[pathRoot]
 
-blah blah...
 
-h2. Email Links
 
 Must include specific view name (or viewAlias value) and token placeholder.
 
 Explain token...
 
+*Store URL*: main landing page for your store
 *Password Reset URL*: link in Forgot Password emails
 *Unsubscribe URL*: Campaign footer unsubscribe link
 *Web View URL*: Campaign [[webview]] merge field
-
-h2. Magic/Deep Links
-
 *Magic Link URL*: pass-through handler for ACP magic links
 *Deep Link URL*: pass-throug handler for ACP deep links
 
 h2. Query String Examples:
 
-bq. spa: https://www.yoursite.com/shop/
+*SPA*: https://www.yoursite.com/shop/
 
-bc. Store URL: <spa>/?view=products&slug=current-releases
-Password Reset URL: <spa>/?view=passwordreset&token={0}
-Unsubscribe URL: <spa>/?view=unsubscribe&unsubscribe_token={0}
-Web View URL: <spa>/?view=webview&campaign_token={0}
-Magic Link URL: <spa>/?view=magiclink&campaign_token={0}
-Deep Link URL: <spa>/?view=link&slug={0}
+bc. Store URL: SPA + ?view=products&slug=current-releases
+Password Reset URL: SPA + ?view=passwordreset&token={0}
+Unsubscribe URL: SPA + ?view=unsubscribe&unsubscribe_token={0}
+Web View URL: SPA + ?view=webview&campaign_token={0}
+Magic Link URL: SPA + ?view=magiclink&campaign_token={0}
+Deep Link URL: SPA + ?view=link&slug={0}
 
 h2. URL Rewrite Examples:
 
-bq. spa: https://www.yoursite.com/shop/
+*SPA*: https://www.yoursite.com/shop/
 
-bc. Store URL: <spa>/products/current-releases/
-Password Reset URL: <spa>/passwordreset/{0}/
-Unsubscribe URL: <spa>/unsubscribe/{0}/
-Web View URL: <spa>/webview/{0}/
-Magic Link URL: <spa>/magiclink/{0}/
-Deep Link URL: <spa>/link/{0}/
+bc. Store URL: SPA + products/current-releases/
+Password Reset URL: SPA + passwordreset/{0}/
+Unsubscribe URL: SPA + unsubscribe/{0}/
+Web View URL: SPA + webview/{0}/
+Magic Link URL: SPA + magiclink/{0}/
+Deep Link URL: SPA + link/{0}/
