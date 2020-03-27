@@ -1,5 +1,12 @@
 h2. Overview
 
+* Store URL
+* Password Reset URL	
+* Unsubscribe URL	
+* Web View URL	
+* Magic Link URL	
+* Deep Link URL
+
 bc. https://<www.yoursite.com>/<spa-root>/
 
 bc. initQueryString: true:
