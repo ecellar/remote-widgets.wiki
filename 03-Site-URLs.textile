@@ -1,86 +1,41 @@
-h2. Overview
-
-* Store URL
-* Password Reset URL	
-* Unsubscribe URL	
-* Web View URL	
-* Magic Link URL	
-* Deep Link URL
-
-bc. https://<www.yoursite.com>/<spa-root>/
-
-bc. initQueryString: true:
-
-or
-
-bc. initLocationPath: true
 
 h2. Store URL
 
-Query String:
+blah blah...
 
-bc. <spa-path>/?view=products&slug=current-releases
+h2. Email Links
 
-Rewrite:
+Must include specific view name (or viewAlias value) and token placeholder.
 
-bc. <spa-path>/products/current-releases/
+Explain token...
 
-h2. Password Reset URL	
+*Password Reset URL*: link in Forgot Password emails
+*Unsubscribe URL*: Campaign footer unsubscribe link
+*Web View URL*: Campaign [[webview]] merge field
 
-Must include specific view name (or viewAlias value) and token placeholder:
+h2. Magic/Deep Links
 
-Query String:
+*Magic Link URL*: pass-through handler for ACP magic links
+*Deep Link URL*: pass-throug handler for ACP deep links
 
-bc. <spa-path>/?view=passwordreset&token={0}
+h2. Query String Examples:
 
-Rewrite:
+bq. spa: https://www.yoursite.com/shop/
 
-bc. <spa-path>/passwordreset/{0}/
+bc. Store URL: <spa>/?view=products&slug=current-releases
+Password Reset URL: <spa>/?view=passwordreset&token={0}
+Unsubscribe URL: <spa>/?view=unsubscribe&unsubscribe_token={0}
+Web View URL: <spa>/?view=webview&campaign_token={0}
+Magic Link URL: <spa>/?view=magiclink&campaign_token={0}
+Deep Link URL: <spa>/?view=link&slug={0}
 
-h2. Unsubscribe URL	
+h2. URL Rewrite Examples:
 
-Must include specific view name (or viewAlias value) and token placeholder:
+bq. spa: https://www.yoursite.com/shop/
 
-Query String:
-
-bc. <spa-path>/?view=unsubscribe&unsubscribe_token={0}
-
-Rewrite:
-
-bc. <spa-path>/unsubscribe/{0}/
-
-h2. Web View URL	
-
-Must include specific view name (or viewAlias value) and token placeholder:
-
-Query String:
-
-bc. <spa-path>/?view=webview&campaign_token={0}
-
-Rewrite:
-
-bc. <spa-path>/webview/{0}/
-
-h2. Magic Link URL	
-
-Must include specific view name (or viewAlias value) and token placeholder:
-
-Query String:
-
-bc. <spa-path>/?view=magiclink&campaign_token={0}
-
-Rewrite:
-
-bc. <spa-path>/magiclink/{0}/
-
-h2. Deep Link URL
-
-Must include specific view name (or viewAlias value) and slug placeholder:
-
-Query String:
-
-bc. <spa-path>/?view=link&slug={0}
-
-Rewrite:
-
-bc. <spa-path>/link/{0}/
+bc. Store URL: <spa>/products/current-releases/
+Password Reset URL: <spa>/passwordreset/{0}/
+Unsubscribe URL: <spa>/unsubscribe/{0}/
+Web View URL: <spa>/webview/{0}/
+Magic Link URL: <spa>/magiclink/{0}/
+Deep Link URL: <spa>/link/{0}/
