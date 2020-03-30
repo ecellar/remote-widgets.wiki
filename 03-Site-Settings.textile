@@ -28,14 +28,18 @@ Note: you may use any URL, but typically this is a SPA-based URL.
 
 h2. URL Formatters
 
-These are used for generating links in emails sent to customers. Each formatter includes:
+These are used by the system to generate links in emails sent to customers. 
+
+Formatters must include:
 
 * Your site's location (ie: https://yoursite.com ).
 * The pathRoot for a SPA instance.
 * The name of a SPA view.
 * A parameter with a {0} placeholder that will be replaced by the system.
 
-h3. Password Reset URL
+Each formatter is applied to support a specific type of functionality.
+
+h3. Password Reset
 
 Sent to customers in Forgot Password emails. Customer clicks link to go to the next step of the process.
 
