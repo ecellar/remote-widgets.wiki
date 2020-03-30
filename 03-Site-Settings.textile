@@ -2,17 +2,17 @@ h2. Overview
 
 The Designer Widgets system requires some site-specific settings that you must provide to eCellar’s support team during your development cycle in order to have a fully-functioning Designer Widgets integration.
 
-We will need two sets of Site Settings from you:
+*We will need two sets of settings from you:*
 
-1. A set that is valid for your development environment.
-2. A set that will be valid for your production environment.
+* One for your development environment.
+* One for your production environment.
 
-The settings fall into 2 categories:
+*The settings fall into 2 categories:*
 
 # Static URLs
 # URL Formatters
 
-Each type is explained below, followed by some examples to make it easier for you to collect and send us the required information.
+Each type is explained below, followed by some examples to make it easier for you to collect the required information.
 
 h2. Static URLs
 
@@ -30,7 +30,7 @@ h2. URL Formatters
 
 These are used for generating links in emails sent to customers. Each formatter includes your site's location, a SPA @pathRoot@, a view name and an additional parameter with a @{0}@ placeholder that will be replaced by the system.
 
-You may use different @pathRoot@ values for different URL Formatters if you have more than one SPA instance.
+If you have more than one SPA instance, you may use different @pathRoot@ values for different URL Formatters.
 
 If you are using @viewAliases@ to override any default view names, you should replace the view names in the examples below with the alias names that you are using.
 
@@ -89,6 +89,3 @@ Unsubscribe URL: pathRoot + unsubscribe/{0}/
 Web View URL: pathRoot + webview/{0}/
 Magic Link URL: pathRoot + magiclink/{0}/
 Deep Link URL: pathRoot + link/{0}/
-
-
-
