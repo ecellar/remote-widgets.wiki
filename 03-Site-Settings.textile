@@ -39,31 +39,31 @@ Formatters must include:
 
 Each formatter supports a specific type of functionality. The types are itemizied below.
 
-h3. Password Reset
+h3. Password Reset Link Formatter
 
 Sent to customers in Forgot Password emails. Customer clicks link to go to the next step of the process.
 
 *Format:* @pathRoot + ?view=passwordreset&token={0}@
 
-h3. Campaign Unsubscribe URL
+h3. Campaign Unsubscribe Link Formatter
 
 Automatically placed in the footer of every campaign email. Customer may click the link if they wish to unsubscribe.
 
 *Format:* @pathRoot + ?view=unsubscribe&unsubscribe_token={0}@
 
-h3. Campaign Web View URL
+h3. Campaign Web View Link Formatter
 
 Generated when your client uses the @[[webview]]@ merge field in a campaign email. Customer may click the link to view an embedded (iframe) view of their email at your client's site.
 
 *Format:* @pathRoot + ?view=webview&campaign_token={0}@
 
-h3. Magic Link URL
+h3. Magic Link Formatter
 
 In the ACP, a client may define different kinds of Magic Links and then use them as merge fields in Campaign Emails. When a customer clicks a Magic Link a brief interstitial appears, then the customer is automatically authenticated and taken to the Magic Link's destination.
 
 *Format:* @pathRoot + ?view=magiclink&campaign_token={0}@
 
-h3. Deep Link URL
+h3. Deep Link Formatter
 
 In the ACP, a client may define different kinds of Deep Links and then use them as merge fields in Campaign Emails. When a customer clicks a Deep Link a brief interstitial appears, then the customer is taken to the Deep Link's destination.
 
@@ -71,26 +71,24 @@ In the ACP, a client may define different kinds of Deep Links and then use them 
 
 h2. Site Setting Examples
 
-Below are some examples showing different possibilities for your site settings.
-
-h3. Simple Query String Example
+h3. Query String Example
 
 *Store URL:* pathRoot + ?view=products&slug=current-releases
 
-Email URLs:
+URL Formatters:
 
-bc. Password Reset URL: pathRoot + ?view=passwordreset&token={0}
-Unsubscribe URL: pathRoot + ?view=unsubscribe&unsubscribe_token={0}
-Web View URL: pathRoot + ?view=webview&campaign_token={0}
-Magic Link URL: pathRoot + ?view=magiclink&campaign_token={0}
-Deep Link URL: pathRoot + ?view=link&slug={0}
+bc. Password Reset Link: pathRoot + ?view=passwordreset&token={0}
+Unsubscribe Link: pathRoot + ?view=unsubscribe&unsubscribe_token={0}
+Web View Link: pathRoot + ?view=webview&campaign_token={0}
+Magic Link: pathRoot + ?view=magiclink&campaign_token={0}
+Deep Link: pathRoot + ?view=link&slug={0}
 
-h3. Simple URL Rewrite Example:
+h3. URL Rewrite Example:
 
 *Store URL:* pathRoot + products/current-releases/
 
-bc.Password Reset URL: pathRoot + passwordreset/{0}/
-Unsubscribe URL: pathRoot + unsubscribe/{0}/
-Web View URL: pathRoot + webview/{0}/
-Magic Link URL: pathRoot + magiclink/{0}/
-Deep Link URL: pathRoot + link/{0}/
+bc.Password Reset Link: pathRoot + passwordreset/{0}/
+Unsubscribe Link: pathRoot + unsubscribe/{0}/
+Web View Link: pathRoot + webview/{0}/
+Magic Link Link: pathRoot + magiclink/{0}/
+Deep Link Link: pathRoot + link/{0}/
