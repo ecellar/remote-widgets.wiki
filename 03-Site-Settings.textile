@@ -71,24 +71,28 @@ In the ACP, a client may define different kinds of Deep Links and then use them 
 
 h2. Site Settings Examples
 
+Let's say that your SPA location is: 
+
+bq. https://mywinerysite.com/store/
+
 h3. Query String
 
-*Store URL:* pathRoot + ?view=products&slug=current-releases
+*Store URL:* SPA + ?view=products&slug=current-releases
 
 URL Formatters:
 
-bc. Password Reset Link: pathRoot + ?view=passwordreset&token={0}
-Unsubscribe Link: pathRoot + ?view=unsubscribe&unsubscribe_token={0}
-Web View Link: pathRoot + ?view=webview&campaign_token={0}
-Magic Link: pathRoot + ?view=magiclink&campaign_token={0}
-Deep Link: pathRoot + ?view=link&slug={0}
+bc. Password Reset Link: SPA + ?view=passwordreset&token={0}
+Unsubscribe Link: SPA + ?view=unsubscribe&unsubscribe_token={0}
+Web View Link: SPA + ?view=webview&campaign_token={0}
+Magic Link: SPA + ?view=magiclink&campaign_token={0}
+Deep Link: SPA + ?view=link&slug={0}
 
 h3. URL Rewrite Example:
 
-*Store URL:* pathRoot + products/current-releases/
+*Store URL:* SPA + products/current-releases/
 
-bc.Password Reset Link: pathRoot + passwordreset/{0}/
-Unsubscribe Link: pathRoot + unsubscribe/{0}/
-Web View Link: pathRoot + webview/{0}/
-Magic Link Link: pathRoot + magiclink/{0}/
-Deep Link Link: pathRoot + link/{0}/
+bc.Password Reset Link: SPA + passwordreset/{0}/
+Unsubscribe Link: SPA + unsubscribe/{0}/
+Web View Link: SPA + webview/{0}/
+Magic Link Link: SPA + magiclink/{0}/
+Deep Link Link: SPA + link/{0}/
