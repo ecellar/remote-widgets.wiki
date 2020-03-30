@@ -1,38 +1,94 @@
 h2. Overview
 
-Splainer splainer... spa location = [site]/[pathRoot]
+The Designer Widgets system requires some site-specific settings that you must provide to eCellar’s support team during your development cycle in order to have a fully-functioning Designer Widgets integration.
+
+We will need two sets of Site Settings from you:
+
+1. A set that is valid for your development environment.
+2. A set that will be valid for your production environment.
+
+The settings fall into 2 categories:
+
+# Static URLs
+# URL Formatters
+
+Each type is explained below, followed by some examples to make it easier for you to collect and send us the required information.
+
+h2. Static URLs
+
+There is currently one Static URL that we need from you:
+
+*Store URL*: The full URL for your store's main landing page URL. This will be used for all "Continue Shopping" links in Designer Widget views.
+
+For example:
+
+bc. https://<yoursite>/store/?view=products&slug=current-releases
+
+Note: you may use any URL, but typically this is a SPA-based URL.
+
+h2. URL Formatters
+
+These are used for generating links in emails sent to customers. Each formatter includes your site's location, a SPA @pathRoot@, a view name and an additional parameter with a @{0}@ placeholder that will be replaced by the system.
+
+You may use different @pathRoot@ values for different URL Formatters if you have more than one SPA instance.
+
+If you are using @viewAliases@ to override any default view names, you should replace the view names in the examples below with the alias names that you are using.
+
+h3. Password Reset URL
+
+Sent to customers in Forgot Password emails. Customer clicks link to go to the next step of the process.
+
+*URL Format:* @pathRoot + ?view=passwordreset&token={0}@
+
+h3. Campaign Unsubscribe URL
+
+Automatically placed in the footer of every campaign email. Customer may click the link if they wish to unsubscribe.
+
+*URL Format:* @pathRoot + ?view=unsubscribe&unsubscribe_token={0}@
+
+h3. Campaign Web View URL
+
+Generated when your client uses the @[[webview]]@ merge field in a campaign email. Customer may click the link to view an embedded (iframe) view of their email at your client's site.
+
+*URL Format:* @pathRoot + ?view=webview&campaign_token={0}@
+
+h3. Magic Link URL
+
+In the ACP, a client may define different kinds of Magic Links and then use them as merge fields in Campaign Emails. When a customer clicks a Magic Link a brief interstitial appears, then the customer is automatically authenticated and taken to the Magic Link's destination.
+
+*URL Format:* @pathRoot + ?view=magiclink&campaign_token={0}@
+
+h3. Deep Link URL
+
+In the ACP, a client may define different kinds of Deep Links and then use them as merge fields in Campaign Emails. When a customer clicks a Deep Link a brief interstitial appears, then the customer is taken to the Deep Link's destination.
+
+*URL Format:* @pathRoot + ?view=link&slug={0}@
+
+h2. Site Setting Examples
+
+Below are some examples showing different possibilities for your site settings.
+
+h3. Simple Query String Example
+
+*Store URL:* pathRoot + ?view=products&slug=current-releases
+
+Email URLs:
+
+bc. Password Reset URL: pathRoot + ?view=passwordreset&token={0}
+Unsubscribe URL: pathRoot + ?view=unsubscribe&unsubscribe_token={0}
+Web View URL: pathRoot + ?view=webview&campaign_token={0}
+Magic Link URL: pathRoot + ?view=magiclink&campaign_token={0}
+Deep Link URL: pathRoot + ?view=link&slug={0}
+
+h3. Simple URL Rewrite Example:
+
+*Store URL:* pathRoot + products/current-releases/
+
+bc.Password Reset URL: pathRoot + passwordreset/{0}/
+Unsubscribe URL: pathRoot + unsubscribe/{0}/
+Web View URL: pathRoot + webview/{0}/
+Magic Link URL: pathRoot + magiclink/{0}/
+Deep Link URL: pathRoot + link/{0}/
 
 
 
-Must include specific view name (or viewAlias value) and token placeholder.
-
-Explain token...
-
-*Store URL*: main landing page for your store
-*Password Reset URL*: link in Forgot Password emails
-*Unsubscribe URL*: Campaign footer unsubscribe link
-*Web View URL*: Campaign [[webview]] merge field
-*Magic Link URL*: pass-through handler for ACP magic links
-*Deep Link URL*: pass-throug handler for ACP deep links
-
-h2. Query String Examples:
-
-*SPA*: https://www.yoursite.com/shop/
-
-bc. Store URL: SPA + ?view=products&slug=current-releases
-Password Reset URL: SPA + ?view=passwordreset&token={0}
-Unsubscribe URL: SPA + ?view=unsubscribe&unsubscribe_token={0}
-Web View URL: SPA + ?view=webview&campaign_token={0}
-Magic Link URL: SPA + ?view=magiclink&campaign_token={0}
-Deep Link URL: SPA + ?view=link&slug={0}
-
-h2. URL Rewrite Examples:
-
-*SPA*: https://www.yoursite.com/shop/
-
-bc. Store URL: SPA + products/current-releases/
-Password Reset URL: SPA + passwordreset/{0}/
-Unsubscribe URL: SPA + unsubscribe/{0}/
-Web View URL: SPA + webview/{0}/
-Magic Link URL: SPA + magiclink/{0}/
-Deep Link URL: SPA + link/{0}/
