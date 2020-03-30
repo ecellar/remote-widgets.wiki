@@ -35,9 +35,9 @@ These are used for generating links in emails sent to customers. Each formatter 
 * a view name
 * an additional parameter with a {0} placeholder that will be replaced by the system.
 
-If you have more than one SPA instance, you may use different pathRoot values for different URL Formatters. 
+If you have more than one SPA instance, you may use different @pathRoot@ values for different URL Formatters. 
 
-If you are using viewAliases to override any default view names, you should replace the view names in the examples below with the alias names that you are using.
+If you are using @viewAliases@ to override any default view names, you should replace the view names in the examples below with the alias names that you are using.
 
 bq. Visit our [[01 Getting Started]] page to learn about @pathRoot@ and @viewAliases@.
 
