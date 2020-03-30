@@ -71,28 +71,43 @@ In the ACP, a client may define different kinds of Deep Links and then use them 
 
 h2. Site Settings Examples
 
-Let's say that your SPA location is: 
+h3. Example A
 
-bq. https://mywinerysite.com/store/
+Let's say that you are using one SPA instance for everything and are not using viewAliases to override default view names. You could simply tell us this and we will use your store's SPA for the formatters:
 
-h3. Query String
+Store URL: https://mysite.com/store/?view=products&slug=current-releases
+Formatters: use defaults
 
-*Store URL:* SPA + ?view=products&slug=current-releases
+h3. Example B:
 
-URL Formatters:
+Let's say that you are using two SPA instances, one for the store, one for everything else, and you are not using viewAliases to override default view names. You could tell us this:
 
-bc. Password Reset Link: SPA + ?view=passwordreset&token={0}
-Unsubscribe Link: SPA + ?view=unsubscribe&unsubscribe_token={0}
-Web View Link: SPA + ?view=webview&campaign_token={0}
-Magic Link: SPA + ?view=magiclink&campaign_token={0}
-Deep Link: SPA + ?view=link&slug={0}
+Store URL: https://mysite.com/store/?view=products&slug=current-releases
 
-h3. URL Rewrite Example:
+Password Reset Link: 
+https://mysite.com/account/?view=passwordreset&token={0}
 
-*Store URL:* SPA + products/current-releases/
+Unsubscribe Link:
+https://mysite.com/account/?view=unsubscribe&unsubscribe_token={0}
 
-bc.Password Reset Link: SPA + passwordreset/{0}/
+Web View Link:
+https://mysite.com/account/?view=webview&campaign_token={0}
+
+Magic Link:
+https://mysite.com/account/?view=magiclink&campaign_token={0}
+
+Deep Link:
+https://mysite.com/account/?view=link&slug={0}
+
+*Example C:*
+
+If you are using URL Rewrites for your site, the URL structure would be like this:
+
+bc. Store URL: SPA + products/current-releases/
+Password Reset Link: SPA + passwordreset/{0}/
 Unsubscribe Link: SPA + unsubscribe/{0}/
 Web View Link: SPA + webview/{0}/
 Magic Link Link: SPA + magiclink/{0}/
 Deep Link Link: SPA + link/{0}/
+
+[todo] finish rewwrites
