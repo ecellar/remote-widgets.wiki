@@ -69,9 +69,9 @@ In the ACP, a client may define different kinds of Deep Links and then use them 
 
 *Format:* @pathRoot + ?view=link&slug={0}@
 
-h2. Site Setting Examples
+h2. Site Settings Examples
 
-h3. Query String Example
+h3. Query String
 
 *Store URL:* pathRoot + ?view=products&slug=current-releases
 
