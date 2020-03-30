@@ -32,7 +32,7 @@ These are used for generating links in emails sent to customers. Each formatter 
 
 * your site's location (ie: https://yoursite.com )
 * a SPA pathRoot (from your epubOptions)
-* a vie@ name 
+* a view name
 * an additional parameter with a {0} placeholder that will be replaced by the system.
 
 If you have more than one SPA instance, you may use different pathRoot values for different URL Formatters. 
