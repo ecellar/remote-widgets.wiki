@@ -37,7 +37,7 @@ Formatters must include:
 * The name of a SPA view.
 * A parameter with a {0} placeholder that will be replaced by the system.
 
-Each formatter is applied to support a specific type of functionality.
+Each formatter supports a specific type of functionality. The types are itemizied below.
 
 h3. Password Reset
 
