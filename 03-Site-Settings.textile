@@ -83,6 +83,11 @@ h3. Example B:
 Let's say that you are using two SPA instances, one for the store, one at /account/ for everything else, and you are not using viewAliases to override default view names. You could tell us this:
 
 Store URL: https://mysite.com/store/?view=products&slug=current-releases
+Formatter root: https://mysite.com/account/
+
+h3. Example C:
+
+You are using more than one SPA, with...
 
 Password Reset Link: 
 https://mysite.com/account/?view=passwordreset&token={0}
