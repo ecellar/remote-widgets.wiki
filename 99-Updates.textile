@@ -2,15 +2,37 @@ h2. New! Declined Payment Updater
 
 __Released 4/7/2020__
 
-*Declined Payment Updater:*
-
 The My Account Dashboard now displays a message and related link to customers who have declined payments. Clicking the link will show the customer order information and options for updating the payment method. If the orders are club orders, payment info is also updated on related subscriptions.
 
 In the ACP, a new "Declined Orders" target for Magic and Deep links has been added, making it easy for clients to send email campaigns to notify customers of orders that need updating.
 
+*Technical Information:*
+
+The Declined Payment Updater uses these Account Widget HTML Templates:
+
+* "DeclinedOrders":https://cdn.ecellar-rw.com/1/docs/account/DeclinedOrders.html
+* "DeclinedOrders__Order":https://cdn.ecellar-rw.com/1/docs/account/DeclinedOrders__Order.html
+* "DeclinedOrders__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/DeclinedOrders__PaymentMethod.html
+* "DeclinedOrdersThankYou":https://cdn.ecellar-rw.com/1/docs/account/DeclinedOrdersThankYou.html
+
+New content has been added to this HTML Template:
+
+* "Dashboard":https://cdn.ecellar-rw.com/1/docs/account/Dashboard.html
+
+New messages have been added to this message set:
+
+* "Account":https://cdn.ecellar-rw.com/1/docs/messages/messages-account.json.html.
+
+New CSS classes have been added to our default theme. The new classes can be seen in our "source file":https://cdn.ecellar-rw.com/1/docs/css/ecp-theme.css in three places, labeled with:
+
+pre. /* === CARD UPDATER RELEASE === */
+
+Note: if you are not loading our default theme in your site, you will need the new classes to format the new features.
+
 *Other Improvements:*
 
 * Reservation searches are now faster.
+* My Account > Order History > Order Detail now displays payment information more clearly.
 * Fix: previous steps can now be navigated to from the "Add Payment Method" step of Checkout.
 
 h2. Express Checkout, Sidekick and more!
