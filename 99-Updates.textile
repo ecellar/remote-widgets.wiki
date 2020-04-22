@@ -32,7 +32,7 @@ Note: if you are not loading our default theme in your site, you will need the n
 *Other Improvements:*
 
 * Reservation searches are now faster.
-* My Account > Order History > Order Detail now displays payment information more clearly.
+* My Account > Order History > Order Detail now displays payment information more clearly. Modified templates are itemized in the [[11 Template Directory]], marked with the date @12/9/19@.
 * Fix: previous steps can now be navigated to from the "Add Payment Method" step of Checkout.
 
 h2. Express Checkout, Sidekick and more!
