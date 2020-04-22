@@ -1,6 +1,6 @@
 h2. New! Declined Payment Updater
 
-__Released 4/7/2020__
+__Released 4/27/2020__
 
 The My Account Dashboard now displays a message and related link to customers who have declined payments. Clicking the link displays order information and options for updating the payment method. If the orders are club orders, payment info is also updated on related subscriptions.
 
