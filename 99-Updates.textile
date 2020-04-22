@@ -2,7 +2,7 @@ h2. New! Declined Payment Updater
 
 __Released 4/7/2020__
 
-The My Account Dashboard now displays a message and related link to customers who have declined payments. Clicking the link will show the customer order information and options for updating the payment method. If the orders are club orders, payment info is also updated on related subscriptions.
+The My Account Dashboard now displays a message and related link to customers who have declined payments. Clicking the link displays order information and options for updating the payment method. If the orders are club orders, payment info is also updated on related subscriptions.
 
 In the ACP, a new "Declined Orders" target for Magic and Deep links has been added, making it easy for clients to send email campaigns to notify customers of orders that need updating.
 
