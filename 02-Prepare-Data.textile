@@ -155,6 +155,24 @@ You may be interested in:
 
 h2. Campaigns
 
+If your client is using the eCellar Campaign module, they may have hardcoded URLs in their campaign templates and/or campaign email bodies that will no longer work after their Designer Widgets site is launched.
+
+Some things to check for:
+
+1. If the client's site was running at a subdomain, like:
+
+bc. https://shop.<clientdomain>.com
+
+The templates/bodies should be checked for hardcoded links that will need to be changed to the domain being used for the Designer Widgets site.
+
+2. If the templates/bodies contain hardcoded urls for images or other assets hosted by eCellar, they may need to be updated. The Designer Widget system makes all eCellar-hosted assets available via a virtual directory in our asset hosting system. The virtual directory name typically matches the domain name for the client.
+
+For example, if your client's domain is www.clientdomain.com, then the virtual directory for their assets will be located at:
+
+bc. https://client-assets.ecellar1.com/clientdomain/
+
+In general, we recommend that most assets be hosted via the client's hosting system, and linked to accordingly.
+
 h2. Club
 
 If your client is using the eCellar Wine Clubs module, the Club Tier editor can be used to setup club tiers for use by Designer Widgets.
