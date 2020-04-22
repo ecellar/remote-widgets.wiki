@@ -8,6 +8,7 @@ The following areas of setup are explained below:
 
 # Products
 # Site Map
+# Campaigns
 # Club
 # Reservations
 # Allocation
@@ -151,6 +152,8 @@ You may be interested in:
 
 [[01 Getting Started]]
 [[06 Setting Up Your Store]]
+
+h2. Campaigns
 
 h2. Club
 
