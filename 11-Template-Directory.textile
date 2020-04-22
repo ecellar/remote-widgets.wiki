@@ -51,7 +51,12 @@ Modified 3/16/20: added custom club support|11/4/19|*|
 |"Dashboard":https://cdn.ecellar-rw.com/1/docs/account/Dashboard.html
 Modified 11/4/19: new club join link.
 Modified 12/9/19: new allocation message and link
-Modified 2/25/20: new allocation link href value|||
+Modified 2/25/20: new allocation link href value
+Modified 4/27/20: new declined orders message and link|||
+|"DeclinedOrders":https://cdn.ecellar-rw.com/1/docs/account/DeclinedOrders.html|4/27/20||
+|"DeclinedOrders__Order":https://cdn.ecellar-rw.com/1/docs/account/DeclinedOrders__Order.html|4/27/20||
+|"DeclinedOrders__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/DeclinedOrders__PaymentMethod.html|4/27/20||
+|"DeclinedOrdersThankYou":https://cdn.ecellar-rw.com/1/docs/account/DeclinedOrdersThankYou.html|4/27/20||
 |"DeepLink":https://cdn.ecellar-rw.com/1/docs/account/DeepLink.html|2/10/20||
 |"DeletePaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/DeletePaymentMethod.html|||
 |"DeleteShippingAddress":https://cdn.ecellar-rw.com/1/docs/account/DeleteShippingAddress.html|||
