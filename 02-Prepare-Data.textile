@@ -47,7 +47,7 @@ Three different image sizes are made available in the Designer Widgets. They are
 
 *Header Image*: typically a large image, displayed in the product detail view.
 *Image 1*: typically a small image, displayed in product lists.
-*Thumbnail Image*: typically smaller than Image 1, displayed in cart views.
+*Thumbnail Image*: typically smaller than Image 1, displayed in cart views and the cart sidekick (for the product that was just added and for suggested products).
 
 You must decide what size each image should be, based on the needs of your site.
 
