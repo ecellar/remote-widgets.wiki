@@ -1,118 +1,64 @@
 h2. Overview
 
-The Designer Widgets system requires some site-specific settings that you must provide to eCellar’s support team during your development cycle in order to have a fully-functioning Designer Widgets integration.
+The Designer Widgets requires a few site-specific settings that you must supply to the eCellar support team during your development cycle. Without these, you will not have a fully functional integration.
 
-*We will need two sets of settings from you:*
+We must know the following for each of your environments: development and production:
 
-* One for your development environment.
-* One for your production environment.
+*1. The full URL for your store's main landing page URL.*
 
-*The settings fall into 2 categories:*
+This will be used for all "Continue Shopping" links in Designer Widget views. For example:
 
-# Static URLs
-# URL Formatters
+bc. https://<yoursite>.com/shop/?view=products&slug=current-releases
 
-Each type is explained below, followed by some examples to make it easier for you to collect the required information.
+Typically this is a SPA-enabled page, but it does not have to be.
 
-h2. Static URLs
+*2. The default SPA instance to handle system-generated links.*
 
-There is currently one Static URL that we need from you:
+This will be used for things like Password Reset links, Campaign Unsubscribe links, etc. For example:
 
-*Store URL*: The full URL for your store's main landing page URL. This will be used for all "Continue Shopping" links in Designer Widget views.
+bc. https://<yoursite>.com/shop/
 
-For example:
+Optionally, you may use different SPA instances for different system-generated links. For example, if you have one SPA instance at:
 
-bc. https://<yoursite>/store/?view=products&slug=current-releases
+bc. https://<yoursite>.com/shop/
 
-Note: you may use any URL, but typically this is a SPA-based URL.
+and another SPA instance at:
 
-h2. URL Formatters
+bc. https://<yoursite>.com/account/
 
-These are used by the system to generate links in emails sent to customers. 
+you may want to have some/all of the system-generated links use your '/account/' SPA instance. In most cases, the decision is made based on whether different SPA instances use different page wrappers in your site.
 
-Formatters must include:
+bq. Tip: For information about setting up multiple SPA instances, visit our [[04-Initialization-Examples]] page.
 
-* Your site's location (ie: https://yoursite.com ).
-* The pathRoot for a SPA instance.
-* The name of a SPA view.
-* A parameter with a {0} placeholder that will be replaced by the system.
+h2. System-Generated Links
 
-Each formatter supports a specific type of functionality. The types are itemizied below.
+Below is a table describing all system-generated links and their default URL formatters. If you are only using one SPA instance you do not need to know about these: our defaults will typically work fine.
 
-h3. Password Reset Link Formatter
+If you are using more than one SPA instance or are overriding our default view names using viewAliases, you should study this list and let us know which SPA instance to use for each one and what, if any, alias you are using for the associated view.
 
-Sent to customers in Forgot Password emails. Customer clicks link to go to the next step of the process.
+Note: each URL formatter includes a query string name/value pair that includes a {0} placeholder that is replaced with data from the system. Those name/value pairs may not be customized.
 
-*Format:* @pathRoot + ?view=passwordreset&token={0}@
+|_.Link Type|_.Description|
+|PasswordReset|Sent to customers in Forgot Password emails. Customer clicks link to go to the next step of the process.
+<p>Formatter: ?view=passwordreset&token={0}</p>|
+|Unsubscribe|Automatically placed in the footer of every campaign email. Customer may click the link if they wish to unsubscribe.
+<p>Formatter: ?view=unsubscribe&unsubscribe_token={0}</p>|
+|WebView|Generated when your client uses the @[[webview]]@ merge field in a campaign email. Customer may click the link to view an embedded (iframe) view of their email at your client's site.
+<p>Formatter: ?view=webview&campaign_token={0}</p>|
+|MagicLink|In the ACP, a client may define different kinds of Magic Links and then use them as merge fields in Campaign Emails. When a customer clicks a Magic Link a brief interstitial appears, then the customer is automatically authenticated and taken to the Magic Link's destination.
+<p>Formatter: ?view=magiclink&campaign_token={0}</p>|
+|DeepLink|In the ACP, a client may define different kinds of Deep Links and then use them as merge fields in Campaign Emails. When a customer clicks a Deep Link a brief interstitial appears, then the customer is taken to the Deep Link's destination.
+<p>Formatter: ?view=link&slug={0}</p>|
 
-h3. Campaign Unsubscribe Link Formatter
+h2. URL Rewrites
 
-Automatically placed in the footer of every campaign email. Customer may click the link if they wish to unsubscribe.
+If you are using URL Rewrites for your site, the default formatters are:
 
-*Format:* @pathRoot + ?view=unsubscribe&unsubscribe_token={0}@
+*PasswordReset*: /passwordreset/{0}/
+*Unsubscribe*: /unsubscribe/{0}/
+*WebView*: /webview/{0}/
+*MagicLink*: /magiclink/{0}/
+*DeepLink*: /link/{0}/
 
-h3. Campaign Web View Link Formatter
+You will need to be sure that these paths can operate correctly when appended to your specified SPA instance(s).
 
-Generated when your client uses the @[[webview]]@ merge field in a campaign email. Customer may click the link to view an embedded (iframe) view of their email at your client's site.
-
-*Format:* @pathRoot + ?view=webview&campaign_token={0}@
-
-h3. Magic Link Formatter
-
-In the ACP, a client may define different kinds of Magic Links and then use them as merge fields in Campaign Emails. When a customer clicks a Magic Link a brief interstitial appears, then the customer is automatically authenticated and taken to the Magic Link's destination.
-
-*Format:* @pathRoot + ?view=magiclink&campaign_token={0}@
-
-h3. Deep Link Formatter
-
-In the ACP, a client may define different kinds of Deep Links and then use them as merge fields in Campaign Emails. When a customer clicks a Deep Link a brief interstitial appears, then the customer is taken to the Deep Link's destination.
-
-*Format:* @pathRoot + ?view=link&slug={0}@
-
-h2. Site Settings Examples
-
-h3. Example A
-
-Let's say that you are using one SPA instance for everything and are not using viewAliases to override default view names. You could simply tell us this and we will use your store's SPA for the formatters:
-
-Store URL: https://mysite.com/store/?view=products&slug=current-releases
-Formatters: use defaults
-
-h3. Example B:
-
-Let's say that you are using two SPA instances, one for the store, one at /account/ for everything else, and you are not using viewAliases to override default view names. You could tell us this:
-
-Store URL: https://mysite.com/store/?view=products&slug=current-releases
-Formatter root: https://mysite.com/account/
-
-h3. Example C:
-
-You are using more than one SPA, with...
-
-Password Reset Link: 
-https://mysite.com/account/?view=passwordreset&token={0}
-
-Unsubscribe Link:
-https://mysite.com/account/?view=unsubscribe&unsubscribe_token={0}
-
-Web View Link:
-https://mysite.com/account/?view=webview&campaign_token={0}
-
-Magic Link:
-https://mysite.com/account/?view=magiclink&campaign_token={0}
-
-Deep Link:
-https://mysite.com/account/?view=link&slug={0}
-
-*Example C:*
-
-If you are using URL Rewrites for your site, the URL structure would be like this:
-
-bc. Store URL: SPA + products/current-releases/
-Password Reset Link: SPA + passwordreset/{0}/
-Unsubscribe Link: SPA + unsubscribe/{0}/
-Web View Link: SPA + webview/{0}/
-Magic Link Link: SPA + magiclink/{0}/
-Deep Link Link: SPA + link/{0}/
-
-[todo] finish rewwrites
