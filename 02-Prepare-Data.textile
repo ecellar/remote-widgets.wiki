@@ -53,6 +53,8 @@ You must decide what size each image should be, based on the needs of your site.
 
 bq. IMPORTANT: If your client already has a live “legacy” site hosted by us, you should not modify images that are being used by that site. Instead, you should create a few “dummy” products for use during development.
 
+Note: the Site Map Review page in the ACP has an indicator for each image, showing which are present for each product.
+
 h3. Quantity Tab
 
 Three quantity settings are used to populate the dropdown list that accompanies each "Add to Cart" button in the Designer Widgets site:
