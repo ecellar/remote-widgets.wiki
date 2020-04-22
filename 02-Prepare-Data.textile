@@ -157,7 +157,7 @@ h2. Campaigns
 
 If your client is using the eCellar Campaign module, they may have hardcoded URLs in their campaign templates and/or campaign email bodies that will no longer work after their Designer Widgets site is launched.
 
-Some things to check for:
+*Some things to check for:*
 
 1. If the client's site was running at a subdomain, like:
 
