@@ -23,7 +23,7 @@ New messages have been added to this message set:
 
 * "Account":https://cdn.ecellar-rw.com/1/docs/messages/messages-account.json.html
 
-New CSS classes have been added to our default theme. The new classes can be seen in our "source file":https://cdn.ecellar-rw.com/1/docs/css/ecp-theme.css in three places, labeled with:
+New CSS classes have been added to our default theme. The new classes can be seen in our "source file":https://cdn.ecellar-rw.com/1/docs/css/ecp-theme.css in two places, labeled with:
 
 pre. /* === CARD UPDATER RELEASE === */
 
