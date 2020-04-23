@@ -8,7 +8,7 @@ h2. JSON Data
 
 All messages are contained in sets of JSON-formatted data, one set for each Widget name (widget names are used for grouping messages and HTML Templates in the Designer Widget system). Message sets are loaded as needed by the SPA.
 
-Our current message sets are:
+The message sets are:
 
 "Account":https://cdn.ecellar-rw.com/1/docs/messages/messages-account.json.html
 "Campaign":https://cdn.ecellar-rw.com/1/docs/messages/messages-campaign.json.html
