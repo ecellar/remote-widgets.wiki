@@ -69,7 +69,7 @@ h2. Global with a few content overrides
 
 This example shows how to use the @addMessages@ option to add some content message overrides. This is handy when you only have a few messages to override.
 
-bq. Visit the [[12 Custom Messages]] page for more info.
+bq. Visit the [[11 Custom Messages]] page for more info.
 
 bc. epubOptions = {
   APIKey: '<provided by eCellar>',
@@ -115,7 +115,7 @@ bc. epubOptions = {
 
 h2. Global with custom HTML templates
 
-If you want to use any [[08 Custom Templates]], use the @addTemplates@ option to load them.
+If you want to use any [[09 Custom Templates]], use the @addTemplates@ option to load them.
 
 bc. epubOptions = {
   APIKey: '<provided by eCellar>',
