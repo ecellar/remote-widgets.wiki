@@ -32,27 +32,27 @@ bq. Tip: For information about setting up multiple SPA instances, visit our [[04
 
 h2. System-Generated Links
 
-Below is a table describing all system-generated links and their default URL formatters. If you are only using one SPA instance you do not need to know about these: our defaults will typically work fine.
+Below is a table describing all system-generated links and their default URL format. If you are only using one SPA instance you do not need to know about these: our defaults will typically work fine.
 
 If you are using more than one SPA instance or are overriding our default view names using viewAliases, you should study this list and let us know which SPA instance to use for each one and what, if any, alias you are using for the associated view.
 
-Note: each URL formatter includes a query string name/value pair that includes a {0} placeholder that is replaced with data from the system. Those name/value pairs may not be customized.
+Note: each URL includes a query string name/value pair that includes a {0} placeholder that is replaced with data from the system. Those name/value pairs may not be customized.
 
 |_.Link Type|_.Description|
 |PasswordReset|Sent to customers in Forgot Password emails. Customer clicks link to go to the next step of the process.
-<p>Formatter: ?view=passwordreset&token={0}</p>|
+<p>Format: ?view=passwordreset&token={0}</p>|
 |Unsubscribe|Automatically placed in the footer of every campaign email. Customer may click the link if they wish to unsubscribe.
-<p>Formatter: ?view=unsubscribe&unsubscribe_token={0}</p>|
+<p>Format: ?view=unsubscribe&unsubscribe_token={0}</p>|
 |WebView|Generated when your client uses the @[[webview]]@ merge field in a campaign email. Customer may click the link to view an embedded (iframe) view of their email at your client's site.
-<p>Formatter: ?view=webview&campaign_token={0}</p>|
+<p>Format: ?view=webview&campaign_token={0}</p>|
 |MagicLink|In the ACP, a client may define different kinds of Magic Links and then use them as merge fields in Campaign Emails. When a customer clicks a Magic Link a brief interstitial appears, then the customer is automatically authenticated and taken to the Magic Link's destination.
-<p>Formatter: ?view=magiclink&campaign_token={0}</p>|
+<p>Format: ?view=magiclink&campaign_token={0}</p>|
 |DeepLink|In the ACP, a client may define different kinds of Deep Links and then use them as merge fields in Campaign Emails. When a customer clicks a Deep Link a brief interstitial appears, then the customer is taken to the Deep Link's destination.
-<p>Formatter: ?view=link&slug={0}</p>|
+<p>Format: ?view=link&slug={0}</p>|
 
 h2. URL Rewrites
 
-If you are using URL Rewrites for your site, the default formatters are:
+If you are using URL Rewrites for your site, the default formats are:
 
 *PasswordReset*: /passwordreset/{0}/
 *Unsubscribe*: /unsubscribe/{0}/
