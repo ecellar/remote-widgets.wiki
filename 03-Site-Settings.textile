@@ -28,7 +28,7 @@ bc. https://<yoursite>.com/account/
 
 you may want to have some/all of the system-generated links use your '/account/' SPA instance. In most cases, the decision is made based on whether different SPA instances use different page wrappers in your site.
 
-bq. Tip: For information about setting up multiple SPA instances, visit our [[04-Initialization-Examples]] page.
+bq. Tip: For information about setting up multiple SPA instances, visit our [[05 Initialization Examples]] page.
 
 h2. System-Generated Links
 
