@@ -104,7 +104,7 @@ bq. See our [[07 Themes]] page.
 
 If you think that a pure-CSS customization will not suit your needs, you may create your own custom html templates.
 
-bq. See our [[08 Custom Templates]] page.
+bq. See our [[09 Custom Templates]] page.
 
 
 

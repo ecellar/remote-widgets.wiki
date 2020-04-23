@@ -101,7 +101,7 @@ Each customer type has it's own set of "Can Buy" options for the product. Each o
 
 If "Available" is selected, the Designer Widgets will show the product's "Add to Cart" button and accompanying quantity dropdown. If any other option is selected, the corresponding message is shown instead. 
 
-The messages can be customized using [[12 Custom Messages]].
+The messages can be customized using [[11 Custom Messages]].
 
 h4. Notes
 
@@ -286,4 +286,4 @@ bq. IMPORTANT: Your client should ensure that every product they include in an A
 
 You may also be interested in:
 
-[[08 Custom Templates]]
+[[09 Custom Templates]]

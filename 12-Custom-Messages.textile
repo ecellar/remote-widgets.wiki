@@ -1,6 +1,6 @@
 h2. Overview
 
-The eCellar Designer Widgets system comes with a complete set of English-language [[09 Content]] files that contain individual messages for display to your site visitor. Messages are used for all wording that does not come from the winery's database.
+The eCellar Designer Widgets system comes with a complete set of English-language [[10 Content]] files that contain individual messages for display to your site visitor. Messages are used for all wording that does not come from the winery's database.
 
 You may customize any message, add messages of your own and create translations for other languages.
 
@@ -132,7 +132,7 @@ Note: if you use files, the file names do not matter: the SPA just needs to know
 
 h2. Adding Messages
 
-If you are creating [[08 Custom Templates]] you may find the need to add placeholders for messages that are not already in the [[09 Content]] files. You may do so using the same technique that is describe above for custom messages, but instead of using key names that already exist, you can create your own.
+If you are creating [[09 Custom Templates]] you may find the need to add placeholders for messages that are not already in the [[10 Content]] files. You may do so using the same technique that is describe above for custom messages, but instead of using key names that already exist, you can create your own.
 
 Be sure that the key in your placeholder matches your newly created key. For example, if you have this in your template:
 

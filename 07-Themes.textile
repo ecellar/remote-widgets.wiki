@@ -4,9 +4,9 @@ The eCellar Designer Widgets system comes with a CSS theme that styles all of th
 
 To best understand our theme, it's good to know how the HTML templates work and to get a little bit familiar with how we use our CSS classes in the templates.
 
-You can learn about templates at our [[10 HTML Templates]] page.
+You can learn about templates at our [[08 HTML Templates]] page.
 
-You can view a list of all templates at our [[11 Template Directory]] page. 
+You can view a list of all templates at our [[12 Template Directory]] page. 
 
 h2. About our Theme
 
@@ -97,7 +97,7 @@ There are no icons in our theme. If you would like to add icons to any of the te
 
 A common first customization is to create a custom MiniCart template that includes a "cart" image or icon.
 
-Visit the [[08 Custom Templates]] page to learn about creating custom templates.
+Visit the [[09 Custom Templates]] page to learn about creating custom templates.
 
 h2. Going it Alone
 

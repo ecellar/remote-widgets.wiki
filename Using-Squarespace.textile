@@ -102,7 +102,7 @@ Now go to your site and verify that the new link appears in your main navigation
 
 ***
 
-We have asked Squarespace tech support if it's possible to setup [[URL Rewrites]] in a Squarespace site. They have told us that it is not an option.
+We have asked Squarespace tech support if it's possible to setup URL Rewrites in a Squarespace site. They have told us that it is not an option.
 
 ***
 

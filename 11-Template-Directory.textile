@@ -1,8 +1,8 @@
 The Designer Widgets SPA uses HTML templates to render everything that your site visitor sees.
 
-For general information about how templates work, see our [[10 HTML Templates]] page.
+For general information about how templates work, see our [[08 HTML Templates]] page.
 
-To learn about customizing HTML templates, see our [[08 Custom Templates]] page.
+To learn about customizing HTML templates, see our [[09 Custom Templates]] page.
 
 All templates and sub-templates used by the SPA are listed below. Templates are grouped by "Widget" name. For example, templates used by the "Account" widget are grouped together.
 

@@ -110,10 +110,5 @@ You may now want to visit one of these pages:
 
 [[01 Getting Started]]
 [[02 Prepare Data]]
+[[03 Site Settings]]
 [[Initialization Options]]
-[[URL Rewrites]]
-
-
-
-
-

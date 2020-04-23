@@ -20,12 +20,12 @@ We have added new club-related functionality to the ACP and Designer Widgets.
 
 The following pages have been updated with information about the new release:
 
-[[11 Template Directory]]
+[[12 Template Directory]]
 
-* Added new templates to the "Account":https://github.com/ecellar/remote-widgets/wiki/11-Template-Directory#account section.
-* Noted modified templates in the "Account":https://github.com/ecellar/remote-widgets/wiki/11-Template-Directory#account section.
+* Added new templates to the "Account":https://github.com/ecellar/remote-widgets/wiki/12-Template-Directory#account section.
+* Noted modified templates in the "Account":https://github.com/ecellar/remote-widgets/wiki/12-Template-Directory#account section.
 
-[[12 Custom Messages]]
+[[11 Custom Messages]]
 
 * Added new messages to the Account "message set":https://cdn.ecellar-rw.com/1/docs/messages/messages-account.json.html.
 
@@ -60,7 +60,7 @@ The ACP will show the fee confirmation date in the customer's club subscription.
 2. The payform used for adding and replacing credit cards now handles additional error conditions.
 3. Cart rehydration (which takes place when a customer logs in) now omits cart items that are no longer available for the customer's customer type.
 
-Note: updated HTML Templates are noted in the [[11 Template Directory]].
+Note: updated HTML Templates are noted in the [[12 Template Directory]].
 
 h2. Accessibility, Magic Links and More!
 
@@ -72,7 +72,7 @@ The eCellar Designer Widgets system has been updated with many accessibility imp
 
 If you have customized a template and would like to include the enhancements in your custom version, compare your custom version to the updated version and copy the enhancements into the appropriate places in your custom version.
 
-All updated templates are marked with an asterisk in the *ADA* column in our [[11 Template Directory]].
+All updated templates are marked with an asterisk in the *ADA* column in our [[12 Template Directory]].
 
 *Magic Links:*
 
@@ -82,7 +82,7 @@ In the Account Widget: "DeepLink":https://cdn.ecellar-rw.com/1/docs/account/Deep
 
 In the Campaign Widget: "MagicLink":https://cdn.ecellar-rw.com/1/docs/campaign/MagicLink.html
 
-Note: these new templates are also listed in our [[11 Template Directory]].
+Note: these new templates are also listed in our [[12 Template Directory]].
 
 *Form Field Improvements:*
 
@@ -128,11 +128,11 @@ The eCellar Designer Widgets system now includes functionality to support custom
 
 * Added an allocation-related item to the "Deep Linking":https://github.com/ecellar/remote-widgets/wiki/01-Getting-Started#use-deep-linking section.
 
-[[11 Template Directory]]
+[[12 Template Directory]]
 
 * Added new templates and comments about updated templates. Items related to this release are marked with the date @12/9/19@.
 
-[[12 Custom Messages]]
+[[11 Custom Messages]]
 
 * Added allocation-related messages to these message sets: Account, Cart, Checkout.
 
@@ -162,14 +162,14 @@ The eCellar Designer Widgets system now includes functionality to support listin
 
 * Added reservation-related items to the "Deep Linking":https://github.com/ecellar/remote-widgets/wiki/01-Getting-Started#use-deep-linking section.
 
-[[11 Template Directory]]
+[[12 Template Directory]]
 
-* Added new templates to the "Account":https://github.com/ecellar/remote-widgets/wiki/11-Template-Directory#account section.
-* Added new "Reservation":https://github.com/ecellar/remote-widgets/wiki/11-Template-Directory#reservation section listing all new templates.
+* Added new templates to the "Account":https://github.com/ecellar/remote-widgets/wiki/12-Template-Directory#account section.
+* Added new "Reservation":https://github.com/ecellar/remote-widgets/wiki/12-Template-Directory#reservation section listing all new templates.
 
-[[12 Custom Messages]]
+[[11 Custom Messages]]
 
-* Added Reservation "message set":https://cdn.ecellar-rw.com/1/docs/messages/messages-reservation.json.html to the "JSON Data":https://github.com/ecellar/remote-widgets/wiki/12-Custom-Messages#json-data section.
+* Added Reservation "message set":https://cdn.ecellar-rw.com/1/docs/messages/messages-reservation.json.html to the "JSON Data":https://github.com/ecellar/remote-widgets/wiki/11-Custom-Messages#json-data section.
 
 [[07 Themes]]
 
@@ -189,12 +189,12 @@ __Released 11/4/2019__
 
 Customers may now join a club from inside their My Account area. Existing customers are directed from the public Join Club workflow as needed.
 
-[[11 Template Directory]]
+[[12 Template Directory]]
 
-* Added new templates to the "Account":https://github.com/ecellar/remote-widgets/wiki/11-Template-Directory#account section.
-* Added new templates to the "Signup":https://github.com/ecellar/remote-widgets/wiki/11-Template-Directory#signup section.
+* Added new templates to the "Account":https://github.com/ecellar/remote-widgets/wiki/12-Template-Directory#account section.
+* Added new templates to the "Signup":https://github.com/ecellar/remote-widgets/wiki/12-Template-Directory#signup section.
 
-[[12 Custom Messages]]
+[[11 Custom Messages]]
 
 * Added new messages to the Account "message set":https://cdn.ecellar-rw.com/1/docs/messages/messages-account.json.html.
 
