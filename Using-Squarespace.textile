@@ -69,7 +69,7 @@ bc. https://<www.yoursite.com>/store/?view=joinlist
 
 If that works, great! For additional information about loading different views, creating links in your site and more, please see the "Test Your Page":https://github.com/ecellar/remote-widgets/wiki/01-Getting-Started#test-your-page section of our Getting Started page.
 
-Also see our [[02 Pre Launch]] page for details about setting up data for display in your site.
+Also see our [[02 Prepare Data]] page for details about setting up data for display in your site.
 
 h2. Additional Squarespace Information
 
@@ -102,7 +102,7 @@ Now go to your site and verify that the new link appears in your main navigation
 
 ***
 
-We have asked Squarespace tech support if it's possible to setup [[URL Rewrites]] in a Squarespace site. They have told us that it is not an option.
+We have asked Squarespace tech support if it's possible to setup URL Rewrites in a Squarespace site. They have told us that it is not an option.
 
 ***
 

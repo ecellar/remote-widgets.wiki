@@ -90,10 +90,10 @@ Note: if your site does not need to include the file name in the url your test u
 bc. https://<www.yoursite.com>/store/?view=signup
 https://<www.yoursite.com>/store/?view=joinlist
 
-If you are using Squarespace or WordPress and are not sure how to do all of this, we have additional information available for you:
+If you are using WordPress or Squarespace and are not sure how to do all of this, we have additional information available for you:
 
+[[Using WordPress]]
 [[Using Squarespace]]
-[[05 Using WordPress]]
 
 h2. Use Deep Linking
 
@@ -164,15 +164,15 @@ Every Designer Widgets installation requires coordination between the web site a
 
 Some of this work may have already been completed for you.
 
-See our [[02 Pre Launch]] page to learn more.
+See our [[02 Prepare Data]] page to learn more.
 
 h2. You May Also Be Interested In
 
-[[10 HTML Templates]]
-[[08 Custom Templates]]
-[[11 Template Directory]]
-[[09 Content]]
-[[12 Custom Messages]]
+[[08 HTML Templates]]
+[[09 Custom Templates]]
+[[12 Template Directory]]
+[[10 Content]]
+[[11 Custom Messages]]
 [[07 Themes]]
 [[Initialization Options]]
 

@@ -1,8 +1,8 @@
 The Designer Widgets SPA uses HTML templates to render everything that your site visitor sees.
 
-For general information about how templates work, see our [[10 HTML Templates]] page.
+For general information about how templates work, see our [[08 HTML Templates]] page.
 
-To learn about customizing HTML templates, see our [[08 Custom Templates]] page.
+To learn about customizing HTML templates, see our [[09 Custom Templates]] page.
 
 All templates and sub-templates used by the SPA are listed below. Templates are grouped by "Widget" name. For example, templates used by the "Account" widget are grouped together.
 
@@ -10,9 +10,11 @@ To view the actual markup used in any template, click the link to open the templ
 
 *Notes:*
 
-Templates with a date in the Date Added column were added after our initial 1.0 release.
+1. Templates with a date in the Date Added column were added after our initial 1.0 release.
 
-Templates with an asterisk (*) in the ADA column were updated as part of our Accessibility Improvements Project, released 2/10/20. All others already include Accessibility features.
+2. Templates that have been modified since their initial release are noted with a modification date and brief description.
+
+3. Templates with an asterisk (*) in the ADA column were updated as part of our Accessibility Improvements Project, released 2/10/20.
 
 h2. Account
 
