@@ -40,14 +40,19 @@ Note: each URL includes a query string name/value pair that includes a {0} place
 
 |_.Link Type|_.Description|
 |PasswordReset|Sent to customers in Forgot Password emails. Customer clicks link to go to the next step of the process.
+<p></p>
 <p>Format: ?view=passwordreset&token={0}</p>|
 |Unsubscribe|Automatically placed in the footer of every campaign email. Customer may click the link if they wish to unsubscribe.
+<p></p>
 <p>Format: ?view=unsubscribe&unsubscribe_token={0}</p>|
 |WebView|Generated when your client uses the @[[webview]]@ merge field in a campaign email. Customer may click the link to view an embedded (iframe) view of their email at your client's site.
+<p></p>
 <p>Format: ?view=webview&campaign_token={0}</p>|
 |MagicLink|In the ACP, a client may define different kinds of Magic Links and then use them as merge fields in Campaign Emails. When a customer clicks a Magic Link a brief interstitial appears, then the customer is automatically authenticated and taken to the Magic Link's destination.
+<p></p>
 <p>Format: ?view=magiclink&campaign_token={0}</p>|
 |DeepLink|In the ACP, a client may define different kinds of Deep Links and then use them as merge fields in Campaign Emails. When a customer clicks a Deep Link a brief interstitial appears, then the customer is taken to the Deep Link's destination.
+<p></p>
 <p>Format: ?view=link&slug={0}</p>|
 
 h2. URL Rewrites
