@@ -1,0 +1,255 @@
+The eCellar Designer Widget system is capable of providing robust consumer interaction data to Google Analytics and/or Facebook Pixel to help you see and understand your consumer behavior. 
+
+It is straight-forward to enable these in your [[Initialization Options]] by including a stats object.
+
+bc. epubOptions = {
+  APIKey: 'XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX',
+  pathRoot: '/shop/',
+  stats: {gtm: true}
+}
+
+bq. The example above instructs Designer Widgets to provide data to Google Tag Manager for use by Google Analytics. This is the modern way of implementing Google Analytics, we also support the older way with *ga: true*. You should only use ONE of these for sending data to Google Analytics. Facebook pixel is enabled with *fbq: true*. While it may be possible to map data from Google Tag Manager into Facebook Pixel, we are not able to help you configure GTM for that.
+
+h2. Prerequisites 
+
+You have already installed the base tracking code on all Designer Widget enabled pages to collect page view statistics. Confirm page view statistics are appearing in your destination (Google Analytics / Facebook Pixel). 
+
+h2. Google Analytics via Google Tag Manager
+
+You should already have page view statistics showing in Google Analytics, to get even more information from your DW installation enable additional events by adjusting the DW config to include *{stats: gtm: true}*.
+
+bc. epubOptions = {
+  APIKey: 'XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX',
+  pathRoot: '/shop/',
+  stats: {gtm: true}
+}
+
+The default settings in Google Analytics and Google Tag Manager are to ignore ecommerce data. *It's critical to enable enhanced ecommerce statistics in BOTH Google Analytics and Google Tag Manager.*  
+
+In Google Analytics select the correct account and view, then click _"Admin"_ (the cog menu icon) and open *"Ecommerce Settings"*. Enable both ecommerce and enhanced ecommerce reporting. While you're in here, configure the _checkout funnel steps_ as: *1 Delivery*, *2 Billing*, *3 Payment*, *4 Review*. 
+
+*Enable enhanced ecommerce in Google Analytics* (setup the checkout funnel too)
+!uploads/GA_Setup_-_Ecommerce.png(Google Analytics Setup - enhanced ecommerce)!
+
+In Google Tag Manager select the correct account and workspace, then click to view your *Variables*. Find your _"Google Analytics Settings"_ variable and click to edit, check to enable enhanced ecommerce features and check the box to use the data layer.
+
+*Enable enhanced ecommerce in Google Tag Manager - Variables - Google Analytics Settings* (don't worry about the "fields to set", we'll get to those below)
+!uploads/GTM_Setup_-_Variables_-_GA_Settings.png(GTM Setup - Variables - GA Settings)!
+
+Designer Widgets will report 4 different Goals: *Create Account*, *Join List*, *Join Club* (new customer), and *Complete Checkout*. Let's configure the goals in Google Analytics by selecting the correct account and view, then click _"Admin"_ and open *"Goals"*. 
+
+*Create Account*
+Click to create a _New Goal_, use a Template -> Acquisition -> _Create an Account_ and click continue. Give the goal a description like _"Create an Account"_ and choose type _"Event"_ and click continue. The event conditions should have the *Category* set to *"epubEvent"*, the *Action* set to *"epubCreateAccount"* and Yes to using the event value as the goal value, click Save. 
+
+*Create Account - Step 1*
+!uploads/GA_Setup_-_Goal_1_Create_Account_-_Step_1.png(GA - Create Goal - Create Account - Step 1)!
+
+*Create Account - Step 2*
+!uploads/GA_Setup_-_Goal_1_Create_Account_-_Step_2.png(GA - Create Goal - Create Account - Step 2)!
+
+*Create Account - Step 3*
+!uploads/GA_Setup_-_Goal_1_Create_Account_-_Step_3.png(GA - Create Goal - Create Account - Step 3)!
+
+*Join List*
+Click to create a _New Goal_, use a Template -> Acquisition -> _Create an Account_ and click continue. Give the goal a description like _"Join List"_ and choose type _"Event"_ and click continue. The event conditions should have the *Category* set to *"epubEvent"*, the *Action* set to *"epubJoinList"* and Yes to using the event value as the goal value, click Save. 
+
+*Join List - Step 3*
+!uploads/GA_Setup_-_Goal_2_Join_List.png(GA - Create Goal - Join List - Step 3)!
+
+*Join Club*
+Click to create a _New Goal_, use a Template -> Revenue -> _Register Online_ and click continue. Give the goal a description like _"Join Club"_ and choose type _"Event"_ and click continue. The event conditions should have the *Category* set to *"epubEvent"*, the *Action* set to *"epubJoinClub"* and Yes to using the event value as the goal value, click Save. Note: you can create separate goals for each club tier by setting the "Label" to your club tier's public name.
+
+*Join Club - Step 3*
+!uploads/GA_Setup_-_Goal_3_Join_Club.png(GA - Create Goal - Join Club - Step 3)!
+
+*Complete Checkout*
+Click to create a _New Goal_, use a Template -> Revenue -> _Buy Tickets_ and click continue. Give the goal a description like _"Complete Purchase"_ and choose type _"Event"_ and click continue. The event conditions should have the *Category* set to *"epubEvent"*, the *Action* set to *"epubCheckoutComplete"* and Yes to using the event value as the goal value, click Save. 
+
+*Complete Checkout - Step 3*
+!uploads/GA_Setup_-_Goal_4_Complete_Checkout.png(GA - Create Goal - Checkout Complete - Step 3)!
+
+Now that Google Analytics is configured to track all this new data we need to *configure Google Tag Manager* to send it all through from your website. There are three main components we'll be using in Google Tag Manager: *Variables* (maps the DW data into GTM), *Triggers* (maps the DW events), and *Tags* (sends data to GA).
+
+We'll start by configuring the Variables in Google Tag Manager, select the correct account and workspace then open *Variables*. We have five variables to define: *pageTitle*, *pagePath*, *action*, *label* and *value*.
+
+*pageTitle* 
+Under _"User-Defined Variables"_ click to add a _"New"_ variable, replace *"Untitled Variable"* with *"dlv - pageTitle"*. Click the pencil icon to choose a variable type, under *"Page Variables"* choose *"Data Layer Variable"* and set the *Data Layer Variable Name* to *"pageTitle"* then click Save.
+
+*pageTitle*
+!uploads/GTM_Setup_-_Variables_-_PageTitle.png(User Defined Variable  - dlv - pageTitle)!
+
+*pagePath* 
+Under _"User-Defined Variables"_ click to add a _"New"_ variable, replace *"Untitled Variable"* with *"dlv - pagePath"*. Click the pencil icon to choose a variable type, under *"Page Variables"* choose *"Data Layer Variable"* and set the *Data Layer Variable Name* to *"pagePath"* then click Save.
+
+*pagePath*
+!uploads/GTM_Setup_-_Variables_-_PagePath.png(User Defined Variable  - dlv - pagePath)!
+
+*action* 
+Under _"User-Defined Variables"_ click to add a _"New"_ variable, replace *"Untitled Variable"* with *"dlv - action"*. Click the pencil icon to choose a variable type, under *"Page Variables"* choose *"Data Layer Variable"* and set the *Data Layer Variable Name* to *"action"* then click Save.
+
+*action*
+!uploads/GTM_Setup_-_Variables_-_action.png(User Defined Variable  - dlv - action)!
+
+*label* 
+Under _"User-Defined Variables"_ click to add a _"New"_ variable, replace *"Untitled Variable"* with *"dlv - label"*. Click the pencil icon to choose a variable type, under *"Page Variables"* choose *"Data Layer Variable"* and set the *Data Layer Variable Name* to *"label"* then click Save.
+
+*label*
+!uploads/GTM_Setup_-_Variables_-_label.png(User Defined Variable  - dlv - label)!
+
+*value* 
+Under _"User-Defined Variables"_ click to add a _"New"_ variable, replace *"Untitled Variable"* with *"dlv - value"*. Click the pencil icon to choose a variable type, under *"Page Variables"* choose *"Data Layer Variable"* and set the *Data Layer Variable Name* to *"value"* then click Save.
+
+*value*
+!uploads/GTM_Setup_-_Variables_-_value.png(User Defined Variable  - dlv - value)!
+
+With the variables mapped from the data layer, and while we're still here at the variables, let's edit your _Google Analytics Settings_ variable to include the _pageTitle_ and _pagePath_ for dynamically loaded DW "pages". Click your GA Settings variable and then click the pencil to edit. Under *"Fields to Set"* click *"Add Field"* and enter *"title"* as the *"Field Name"* and *"{{dlv - pageTitle}}"* as the *"Value"*. Click *"Add Field"* again to add *"page"* with the *Value* *"{{dlv - pagePath}}"*. Click Save.
+
+*Map Page Path and Title - Google Analytics Settings*
+!uploads/GTM_Setup_-_Variables_-_GA_Settings.png(GTM Setup - Variables - GA Settings)!
+
+Next up we'll configure two *Triggers*: *epubEvent* and *epubPageView*. 
+
+*epubEvent*
+Click into *Triggers*, click _"New"_ and replace *"Untitled Trigger"* with *"epubEvent"*. Next, click the pencil to configure the trigger and scroll down to _"Other"_ and choose *"Custom Event"*, enter *"epubEvent"* as the *"Event Name"* and click Save.
+
+*epubEvent*
+!uploads/GTM_Setup_-_Trigger_Event.png(GTM - Trigger - epubEvent)!
+
+*epubPageView*
+Click into *Triggers*, click _"New"_ and replace *"Untitled Trigger"* with *"epubPageView"*. Next, click the pencil to configure the trigger and scroll down to _"Other"_ and choose *"Custom Event"*, enter *"epubPageView"* as the *"Event Name"* and click Save.
+
+*epubPageView*
+!uploads/GTM_Setup_-_Trigger_Page_View.png(GTM - Trigger - epubPageView)!
+
+_*We're on to the home-stretch*_, let's assign these new triggers to some *Tags*. Click to open your existing *GA Universal Analytics Tag*, click to edit _"firing triggers"_ and add *"epubPageView"*, then Save.
+
+*Existing GA Tag*
+!uploads/GTM_Setup_-_Tag_GA_Page_View_add_new_Trigger.png(GTM - Tag - GA add epubPageView Trigger)!
+
+Now we need to create a *NEW Tag* named *"epub Events Tag"*, it is also a *"Google Analytics Universal Analytics"* type with the trigger *"epubEvents"*. The *"Track Type"* is *"Event"*, the *"Category"* is *"epubEvent"*, the *"Action"* is *"{{dlv - action}}"*, the *"Label"* is *"{{dlv - label}}"*, and the *"Value"* is *"{{dlv - value}}"*
+
+*New GA Event Tag*
+!uploads/GTM_Setup_-_Tag_GA_Event.png(GTM - New GA Event Tag epubEvent)!
+
+h3. FINALLY, we can Preview, Submit, and PUBLISH the changes to our GTM Workspace.
+
+*Save*
+!uploads/GTM_Setup_-_Complete_-_SAVE.png(GTM - Save workspace changes)!
+
+*Publish*
+!uploads/GTM_Setup_-_Complete_-_PUBLISH.png(GTM - Publish workspace changes)!
+
+Designer Widgets will now report the following information via enhanced ecommerce:
+
+* Cart Add / Remove / Update (with product sku, quantity and name)
+* Product Impressions (with product category, sku, name, price and position)
+* Product Detail Impressions (with product sku, name and price)
+* Checkout Start (with product sku, quantity, name and price)
+* Checkout Step Start/Complete (Delivery, Billing, Payment Method, Review)
+* Checkout Complete (with total, tax, shipping, and product sku, quantity, name and price)
+* Dynamic "page" view changes
+
+Additionally, the following will be reported via custom events
+
+* Account Created
+* Join List Completed
+* Wine Club Join Completed (with tier name)
+
+
+h2. Google Analytics (the old way)
+
+You should already have page view statistics showing in Google Analytics, to get even more information from your DW installation enable additional events by adjusting the config for DW to include *{stats: ga: true}*.
+
+bc. epubOptions = {
+  APIKey: 'XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX',
+  pathRoot: '/shop/',
+  stats: { ga: true}
+}
+
+The default tracking code does not enable the enhanced ecommerce statistics plugin, it's vital that your tracking code include *ga('require', 'ec')* like this example:
+
+bc. <script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+  ga('create', 'UA-XXXXXXXX-Y', 'auto');
+  ga('require', 'ec');
+  ga('send', 'pageview');
+</script>
+
+
+
+
+Additionally, the default settings in Google Analytics are to ignore ecommerce data. *It's critical to enable enhanced ecommerce statistics in Google Analytics.*  In Google Analytics select the correct account and view, then click _"Admin"_ (the cog menu icon) and open *"Ecommerce Settings"*. Enable both ecommerce and enhanced ecommerce reporting. While you're in here, configure the _checkout funnel steps_ as: *1 Delivery*, *2 Billing*, *3 Payment*, *4 Review*. 
+
+*Enable enhanced ecommerce in Google Analytics* (setup the checkout funnel too)
+!uploads/GA_Setup_-_Ecommerce.png(Google Analytics Setup - enhanced ecommerce)!
+
+Designer Widgets will report 4 different Goals: *Create Account*, *Join List*, *Join Club* (new customer), and *Complete Checkout*. Let's configure the goals in Google Analytics by selecting the correct account and view, then click _"Admin"_ and open *"Goals"*. 
+
+*Create Account*
+Click to create a _New Goal_, use a Template -> Acquisition -> _Create an Account_ and click continue. Give the goal a description like _"Create an Account"_ and choose type _"Event"_ and click continue. The event conditions should have the *Category* set to *"epubEvent"*, the *Action* set to *"epubCreateAccount"* and Yes to using the event value as the goal value, click Save. 
+
+*Create Account - Step 1*
+!uploads/GA_Setup_-_Goal_1_Create_Account_-_Step_1.png(GA - Create Goal - Create Account - Step 1)!
+
+*Create Account - Step 2*
+!uploads/GA_Setup_-_Goal_1_Create_Account_-_Step_2.png(GA - Create Goal - Create Account - Step 2)!
+
+*Create Account - Step 3*
+!uploads/GA_Setup_-_Goal_1_Create_Account_-_Step_3.png(GA - Create Goal - Create Account - Step 3)!
+
+*Join List*
+Click to create a _New Goal_, use a Template -> Acquisition -> _Create an Account_ and click continue. Give the goal a description like _"Join List"_ and choose type _"Event"_ and click continue. The event conditions should have the *Category* set to *"epubEvent"*, the *Action* set to *"epubJoinList"* and Yes to using the event value as the goal value, click Save. 
+
+*Join List - Step 3*
+!uploads/GA_Setup_-_Goal_2_Join_List.png(GA - Create Goal - Join List - Step 3)!
+
+*Join Club*
+Click to create a _New Goal_, use a Template -> Revenue -> _Register Online_ and click continue. Give the goal a description like _"Join Club"_ and choose type _"Event"_ and click continue. The event conditions should have the *Category* set to *"epubEvent"*, the *Action* set to *"epubJoinClub"* and Yes to using the event value as the goal value, click Save. Note: you can create separate goals for each club tier by setting the "Label" to your club tier's public name.
+
+*Join Club - Step 3*
+!uploads/GA_Setup_-_Goal_3_Join_Club.png(GA - Create Goal - Join Club - Step 3)!
+
+*Complete Checkout*
+Click to create a _New Goal_, use a Template -> Revenue -> _Buy Tickets_ and click continue. Give the goal a description like _"Complete Purchase"_ and choose type _"Event"_ and click continue. The event conditions should have the *Category* set to *"epubEvent"*, the *Action* set to *"epubCheckoutComplete"* and Yes to using the event value as the goal value, click Save. 
+
+*Complete Checkout - Step 3*
+!uploads/GA_Setup_-_Goal_4_Complete_Checkout.png(GA - Create Goal - Checkout Complete - Step 3)!
+
+Designer Widgets will now report the following information via enhanced ecommerce:
+
+* Cart Add / Remove / Update (with product sku, quantity and name)
+* Product Impressions (with product category, sku, name, price and position)
+* Product Detail Impressions (with product sku, name and price)
+* Checkout Start (with product sku, quantity, name and price)
+* Checkout Step Start/Complete (Delivery, Billing, Payment Method, Review)
+* Checkout Complete (with total, tax, shipping, and product sku, quantity, name and price)
+* Dynamic "page" view changes
+
+Additionally, the following will be reported via custom events
+
+* Account Created
+* Join List Completed
+* Wine Club Join Completed (with tier name)
+
+h2. Facebook Pixel
+
+You should already have page view statistics showing in Facebook Pixel, to get even more information from your DW installation enable additional events by adjusting the config for DW to include *{stats: fbq: true}*.
+
+bc. epubOptions = {
+  APIKey: 'XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX',
+  pathRoot: '/shop/',
+  stats: { fbq: true}
+}
+
+Designer Widgets will now report the following information via pixel standard events:
+
+* Cart Add / Remove / Update (with product sku and quantity)
+* Checkout Start (with product skus and quantities)
+* Checkout Complete (with total and product skus and quantities)
+* Account Created
+* Join List Completed
+* Wine Club Join Completed
+* Dynamic "page" view changes
