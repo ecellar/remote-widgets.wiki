@@ -16,7 +16,7 @@ You have already installed the base tracking code on all Designer Widget enabled
 
 h2. Google Analytics via Google Tag Manager
 
-You should already have page view statistics showing in Google Analytics, to get even more information from your DW installation enable additional events by adjusting the DW config to include *{stats: gtm: true}*.
+You should already have page view statistics showing in Google Analytics. To get even more information from your DW installation enable additional events by adjusting the DW config to include *{stats: gtm: true}*.
 
 bc. epubOptions = {
   APIKey: 'XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX',
