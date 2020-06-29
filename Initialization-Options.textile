@@ -188,6 +188,20 @@ bc. {
 
 No Default, directs the SPA to use custom words in place of the default view names. Directs the SPA to force browser page loads with different pathRoot values. This enables a site to deploy multiple different SPA implementations and have them link together with browser page reloads. 
 
+***
+
+h3. stats: @<object>@
+
+Example:
+
+bc. {
+  gtm: true,
+  fbq: true
+}
+
+Defaults to false for all, directs the SPA to provide advanced consumer behavior statistics to Google Analytics and/or Facebook Pixel. There are additional setup steps to take within Google Analytics and Google Tag Manager. Read about them here: [[Reporting Analytical Statistics]]. 
+
+
 h2. Development settings
 
 h3. disableCache: @<boolean>@
