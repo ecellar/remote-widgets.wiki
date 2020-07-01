@@ -175,4 +175,4 @@ h2. You May Also Be Interested In
 [[11 Custom Messages]]
 [[07 Themes]]
 [[Initialization Options]]
-
+[[Reporting Analytical Statistics]]
