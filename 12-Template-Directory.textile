@@ -39,7 +39,8 @@ Modified 2/25/20: new manage account link href value|11/4/19||
 |"CreateClubSubscription":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription.html
 Modified 2/25/20: added fee confirmation
 Modified 3/16/20: added custom club support|11/4/19|*|
-|"CreateClubSubscription__Address":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription__Address.html|11/4/19|*|
+|"CreateClubSubscription__Address":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription__Address.html
+Modified 3/23/21: removed invalid country message|11/4/19|*|
 |"CreateClubSubscription__CustomTier":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription__CustomTier.html|3/16/20||
 |"CreateClubSubscription__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription__PaymentMethod.html|11/4/19|*|
 |"CreateClubSubscription__Product":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription__Product.html|3/16/20||
@@ -65,12 +66,14 @@ Modified 4/27/20: new declined orders message and link|||
 |"EditBillingAddress":https://cdn.ecellar-rw.com/1/docs/account/EditBillingAddress.html||*|
 |"EditClubSubscription":https://cdn.ecellar-rw.com/1/docs/account/EditClubSubscription.html
 Modified 3/16/20: added custom club support||*|
-|"EditClubSubscription__Address":https://cdn.ecellar-rw.com/1/docs/account/EditClubSubscription__Address.html||*|
+|"EditClubSubscription__Address":https://cdn.ecellar-rw.com/1/docs/account/EditClubSubscription__Address.html
+Modified 3/23/21: removed invalid country message||*|
 |"EditClubSubscription__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/EditClubSubscription__PaymentMethod.html||*|
 |"EditClubSubscription__Product":https://cdn.ecellar-rw.com/1/docs/account/EditClubSubscription__Product.html|3/16/20||
 |"EditClubSubscription__Product__MinSpend":https://cdn.ecellar-rw.com/1/docs/account/EditClubSubscription__Product__MinSpend.html|3/16/20||
 |"EditProfile":https://cdn.ecellar-rw.com/1/docs/account/EditProfile.html||*|
-|"EditShippingAddress":https://cdn.ecellar-rw.com/1/docs/account/EditShippingAddress.html||*|
+|"EditShippingAddress":https://cdn.ecellar-rw.com/1/docs/account/EditShippingAddress.html
+Modified 3/23/21: removed invalid country and invalid state messages||*|
 |"OrderDetail":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail.html
 Modified 4/27/20: clearer payment info||*|
 |"OrderDetail__Payment__CC":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Payment__CC.html
@@ -137,12 +140,15 @@ These are used for shopping cart management.
 |"AddedToCart__Suggestion":https://cdn.ecellar-rw.com/1/docs/cart/AddedToCart__Suggestion.html|3/24/20||
 |"GeneralCart":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart.html
 Modified 12/9/19: new allocation section
-Modified 2/25/20: new allocation link href value||*|
+Modified 2/25/20: new allocation link href value
+Modified 3/23/21: new ship state restriction message||*|
 |"GeneralCart__AllocatedProduct":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__AllocatedProduct.html
 Modified 2/25/20: new allocation link(s) href value|12/9/19|*|
 |"GeneralCart__Product__Option":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product__Option.html|||
-|"GeneralCart__Product_A":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product_A.html||*|
-|"GeneralCart__Product_B":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product_B.html||*|
+|"GeneralCart__Product_A":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product_A.html
+Modified 3/23/21: new ship state restriction message||*|
+|"GeneralCart__Product_B":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product_B.html
+Modified 3/23/21: new ship state restriction message||*|
 |"GeneralCartEmpty":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCartEmpty.html|||
 |"GeneralCartRemove":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCartRemove.html|||
 |"MiniCart":https://cdn.ecellar-rw.com/1/docs/cart/MiniCart.html||*|
@@ -154,13 +160,15 @@ These are used for the checkout process. If you customize any of these, be sure 
 |_. Template|_.Date Added|_.ADA|
 |"Checkout__ProgressBar":https://cdn.ecellar-rw.com/1/docs/checkout/Checkout__ProgressBar.html|||
 |"CheckoutThankYou":https://cdn.ecellar-rw.com/1/docs/checkout/CheckoutThankYou.html||*|
-|"CreateBillingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/CreateBillingAddress.html||*|
+|"CreateBillingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/CreateBillingAddress.html
+Modified 3/23/21: new copy shipping feature||*|
 |"CreatePaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/CreatePaymentMethod.html||*|
 |"CreateShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/CreateShippingAddress.html||*|
 |"DeletePaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/DeletePaymentMethod.html|||
 |"DeleteShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/DeleteShippingAddress.html|||
 |"EditBillingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/EditBillingAddress.html||*|
-|"EditShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/EditShippingAddress.html||*|
+|"EditShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/EditShippingAddress.html
+Modified 3/23/21: removed invalid country and invalid state messages||*|
 |"OrderReview":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview.html
 Modified 12/9/19: new allocation sections
 Modified 2/25/20: 
@@ -174,7 +182,8 @@ Modified 2/25/20:
 |"SelectPaymentMethod__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPaymentMethod__PaymentMethod.html||*|
 |"SelectPickupLocation":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPickupLocation.html||*|
 |"SelectPickupLocation__Location":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPickupLocation__Location.html||*|
-|"SelectShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/SelectShippingAddress.html||*|
+|"SelectShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/SelectShippingAddress.html
+Modified 3/23/21: new invalid cart and invalid country messages||*|
 |"SelectShippingAddress__Address":https://cdn.ecellar-rw.com/1/docs/checkout/SelectShippingAddress__Address.html
 Modified 2/10/20: new message for missing phone||*|
 
@@ -220,13 +229,16 @@ These are used to render products and categories.
 |"CategoriesList":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList.html||*|
 |"CategoriesList__Category":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList__Category.html||*|
 |"CategoriesList__Option":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList__Option.html|||
-|"CategoriesList__Product":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList__Product.html||*|
+|"CategoriesList__Product":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList__Product.html
+Modified 3/23/21: new restricted state message||*|
 |"CategoryDetailList":https://cdn.ecellar-rw.com/1/docs/products/CategoryDetailList.html|||
 |"CategoryDetailList__Category":https://cdn.ecellar-rw.com/1/docs/products/CategoryDetailList__Category.html|||
 |"CategoryWithProducts":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts.html||*|
 |"CategoryWithProducts__Option":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts__Option.html|||
-|"CategoryWithProducts__Product":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts__Product.html||*|
-|"ProductDetail":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail.html||*|
+|"CategoryWithProducts__Product":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts__Product.html
+Modified 3/23/21: new restricted state message||*|
+|"ProductDetail":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail.html
+Modified 3/23/21: new restricted state message||*|
 |"ProductDetail__Option":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail__Option.html|||
 
 h2. Reservation
