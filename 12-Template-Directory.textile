@@ -182,10 +182,10 @@ Modified 2/25/20:
 |"SelectPaymentMethod__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPaymentMethod__PaymentMethod.html||*|
 |"SelectPickupLocation":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPickupLocation.html||*|
 |"SelectPickupLocation__Location":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPickupLocation__Location.html||*|
-|"SelectShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/SelectShippingAddress.html
-Modified 3/23/21: new invalid cart and invalid country messages||*|
+|"SelectShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/SelectShippingAddress.html||*|
 |"SelectShippingAddress__Address":https://cdn.ecellar-rw.com/1/docs/checkout/SelectShippingAddress__Address.html
-Modified 2/10/20: new message for missing phone||*|
+Modified 2/10/20: new message for missing phone
+Modified 3/23/21: new invalid cart and invalid country messages||*|
 
 h2. Core
 
