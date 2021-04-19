@@ -2,7 +2,7 @@ h2. New! Ship State Limiter
 
 __Released 3/24/2021__
 
-The ACP now allows clients to create "Ship State Groups" comprised of one or more US States (CA, NY, etc). The groups may then be assigned to individual products in order to limit the US states that the product can be shipped to.
+The ACP now allows clients to create "Ship State Groups" comprised of one or more US States (CA, NY, etc). The groups may then be assigned to products to limit the states that they can be shipped to.
 
 *Updated HTML Templates:*
 
