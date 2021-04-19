@@ -132,6 +132,7 @@ These are used for email campaign related functionality.
 |_. Template|_.Date Added|_.ADA|
 |"MagicLink":https://cdn.ecellar-rw.com/1/docs/campaign/MagicLink.html
 Modified 4/19/21: new Push Pay elements|2/10/20||
+|"Redirector":https://cdn.ecellar-rw.com/1/docs/campaign/Redirector.html|4/19/21||
 |"Unsubscribe":https://cdn.ecellar-rw.com/1/docs/campaign/Unsubscribe.html|||
 |"UnsubscribeThankYou":https://cdn.ecellar-rw.com/1/docs/campaign/UnsubscribeThankYou.html|||
 |"WebView":https://cdn.ecellar-rw.com/1/docs/campaign/WebView.html||*|
