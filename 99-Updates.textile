@@ -4,7 +4,7 @@ __Released 4/19/2021__
 
 The ACP now includes "Push Pay" functionality that allows clients to "push" unpaid orders to customers for payment at the client's web site.
 
-The following templates have been added:
+*The following templates have been added:*
 
 * "Account : OrderPay":https://cdn.ecellar-rw.com/1/docs/account/OrderPay.html
 * "Account : OrderPay__CartItem":https://cdn.ecellar-rw.com/1/docs/account/OrderPay__CartItem.html
@@ -15,7 +15,18 @@ One template has new elements. If you have forked this template, you must add th
 
 * "Campaign : MagicLink":https://cdn.ecellar-rw.com/1/docs/campaign/MagicLink.html
 
+*Additional Functionality:*
+
+The ACP now allows clients to create an "Anywhere" Magic Link that will load a valid relative URL on their web site. A new template has been added:
+
+* * "Campaign : Redirector":https://cdn.ecellar-rw.com/1/docs/campaign/Redirector.html
+
 New and modified templates are also itemized in the [[12 Template Directory]], marked with the date @4/19/21@.
+
+New Messages have been added to these message sets:
+
+* "Account":https://cdn.ecellar-rw.com/1/docs/messages/messages-account.json.html
+* "Campaign":https://cdn.ecellar-rw.com/1/docs/messages/messages-campaign.json.html
 
 New CSS classes have been added to our default theme. The new classes can be seen at the bottom of our "source file":https://cdn.ecellar-rw.com/1/docs/css/ecp-theme.css, labeled with:
 
