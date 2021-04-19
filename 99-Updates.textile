@@ -32,7 +32,7 @@ These templates have an additional status element that is not currently required
 * "Account : EditShippingAddress":https://cdn.ecellar-rw.com/1/docs/account/EditShippingAddress.html
 * "Checkout : EditShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/EditShippingAddress.html
 
-Modified templates are itemized in the [[12 Template Directory]], marked with the date @3/24/20@.
+Modified templates are itemized in the [[12 Template Directory]], marked with the date @3/24/21@.
 
 New Messages have been added to these message sets:
 
