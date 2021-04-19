@@ -1,3 +1,44 @@
+h2. New! Ship State Limiter
+
+__Released 3/24/2021__
+
+The ACP now allows clients to create "Ship State Groups" comprised of one or more US States (CA, NY, etc). The groups may then be assigned to individual products in order to limit the US states that the product can be shipped to.
+
+*Updated HTML Templates:*
+
+These templates have additional elements. If you have forked any of these templates, the additions must be added to your forked files to support the new functionality:
+
+* "GeneralCart":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart.html
+* "GeneralCart__Product_A":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product_A.html
+* "GeneralCart__Product_B":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product_B.html
+* "SelectShippingAddress__Address":https://cdn.ecellar-rw.com/1/docs/checkout/SelectShippingAddress__Address.html
+
+These templates have an additional status element that is not currently required in forked templates, but may be in the future. We recommend adding the additional element to your forked files.
+
+* "CategoriesList__Product":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList__Product.html
+* "CategoryWithProducts__Product":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts__Product.html
+* "ProductDetail":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail.html
+
+*Other Improvements:*
+
+1. The Checkout > Create Billing Address form now has an option to copy the customer's shipping address if one address exists. If you have forked this template, you will need to add the new elements:
+
+* "CreateBillingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/CreateBillingAddress.html
+
+2. Support for international addresses has been enhanced. The ACP's "Allow International Shipping" Yes/No option is now fully supported. Some HTML elements have been removed from these templates, but you can leave them in existing, forked, templates, if you wish:
+
+* ABC
+
+New Messages have been added to these message sets:
+
+* ACB
+
+New CSS classes have been added to our default theme. The new classes can be seen at the bottom of our "source file":https://cdn.ecellar-rw.com/1/docs/css/ecp-theme.css, labeled with:
+
+pre. /* === ADDRESS UPDATES RELEASE === */ 
+
+Note: if you are not loading our default theme in your site, you will need the new classes to format the new features.
+
 h2. New! Declined Payment Updater
 
 __Released 4/27/2020__
