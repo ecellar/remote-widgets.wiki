@@ -6,32 +6,39 @@ The ACP now allows clients to create "Ship State Groups" comprised of one or mor
 
 *Updated HTML Templates:*
 
-These templates have additional elements. If you have forked any of these templates, the additions must be added to your forked files to support the new functionality:
+These templates have additional elements. If you have forked any of these templates, the additions must be added to your forked files to enable the new functionality:
 
-* "GeneralCart":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart.html
-* "GeneralCart__Product_A":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product_A.html
-* "GeneralCart__Product_B":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product_B.html
-* "SelectShippingAddress__Address":https://cdn.ecellar-rw.com/1/docs/checkout/SelectShippingAddress__Address.html
+* "Cart : GeneralCart":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart.html
+* "Cart : GeneralCart__Product_A":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product_A.html
+* "Cart : GeneralCart__Product_B":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product_B.html
+* "Checkout : SelectShippingAddress__Address":https://cdn.ecellar-rw.com/1/docs/checkout/SelectShippingAddress__Address.html
 
 These templates have an additional status element that is not currently required in forked templates, but may be in the future. We recommend adding the additional element to your forked files.
 
-* "CategoriesList__Product":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList__Product.html
-* "CategoryWithProducts__Product":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts__Product.html
-* "ProductDetail":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail.html
+* "Products : CategoriesList__Product":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList__Product.html
+* "Products : CategoryWithProducts__Product":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts__Product.html
+* "Products : ProductDetail":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail.html
 
 *Other Improvements:*
 
-1. The Checkout > Create Billing Address form now has an option to copy the customer's shipping address if one address exists. If you have forked this template, you will need to add the new elements:
+1. The Checkout &gt; Create Billing Address form now has an option to copy the customer's shipping address if one address exists. If you have forked this template, you will need to add the new elements to enable the new functionality:
 
-* "CreateBillingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/CreateBillingAddress.html
+* "Checkout : CreateBillingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/CreateBillingAddress.html
 
-2. Support for international addresses has been enhanced. The ACP's "Allow International Shipping" Yes/No option is now fully supported. Some HTML elements have been removed from these templates, but you can leave them in existing, forked, templates, if you wish:
+2. Support for international addresses has been enhanced. The ACP's "Allow International Shipping" Yes/No option is now fully supported. Some HTML elements have been removed from the following templates. If you have forked any of these templates, we recommend removing the eliminated elements, but it is not required.
 
-* ABC
+* "Account : CreateClubSubscription__Address":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription__Address.html
+* "Account : EditClubSubscription__Address":https://cdn.ecellar-rw.com/1/docs/account/EditClubSubscription__Address.html
+* "Account : EditShippingAddress":https://cdn.ecellar-rw.com/1/docs/account/EditShippingAddress.html
+* "Checkout : EditShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/EditShippingAddress.html
 
 New Messages have been added to these message sets:
 
-* ACB
+* "Account":https://cdn.ecellar-rw.com/1/docs/messages/messages-account.json.html
+* "Cart":https://cdn.ecellar-rw.com/1/docs/messages/messages-cart.json.html
+* "Checkout":https://cdn.ecellar-rw.com/1/docs/messages/messages-checkout.json.html
+* "Products":https://cdn.ecellar-rw.com/1/docs/messages/messages-products.json.html
+* "Signup":https://cdn.ecellar-rw.com/1/docs/messages/messages-signup.json.html
 
 New CSS classes have been added to our default theme. The new classes can be seen at the bottom of our "source file":https://cdn.ecellar-rw.com/1/docs/css/ecp-theme.css, labeled with:
 
