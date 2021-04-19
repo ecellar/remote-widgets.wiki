@@ -4,18 +4,20 @@ __Released 4/19/2021__
 
 The ACP now includes "Push Pay" functionality that allows clients to "push" unpaid orders to customers for payment at the client's web site.
 
-*The following templates have been added:*
+*New Templates*
 
 * "Account : OrderPay":https://cdn.ecellar-rw.com/1/docs/account/OrderPay.html
 * "Account : OrderPay__CartItem":https://cdn.ecellar-rw.com/1/docs/account/OrderPay__CartItem.html
 * "Account : OrderPay__PaymentMethodOption":https://cdn.ecellar-rw.com/1/docs/account/OrderPay__PaymentMethodOption.html
 * "Account : OrderPayThankYou":https://cdn.ecellar-rw.com/1/docs/account/OrderPayThankYou.html
 
-One template has new elements. If you have forked this template, you must add the new elements to your forked file to enable the new functionality:
+*Updated Template*
 
 * "Campaign : MagicLink":https://cdn.ecellar-rw.com/1/docs/campaign/MagicLink.html
 
-*Additional Functionality:*
+If you have forked this template, you must add the new elements to your forked file to enable the new functionality.
+
+*New Magic Link Type*
 
 The ACP now allows clients to create an "Anywhere" Magic Link that will load a valid relative URL on their web site. A new template has been added:
 
