@@ -17,7 +17,7 @@ The ACP now includes "Push Pay" functionality that allows clients to "push" unpa
 
 If you have forked this template, you must add the new elements to your forked file to enable the new functionality.
 
-*"Anywhere" Magic Links*
+*New "Anywhere" Magic Link Type*
 
 The ACP now allows clients to create an "Anywhere" Magic Link that will load a valid relative URL on their web site. A new template has been added to support this functionality:
 
