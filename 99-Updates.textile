@@ -21,7 +21,7 @@ These templates have an additional status element that is not currently required
 
 *Other Improvements:*
 
-1. The Checkout &gt; Create Billing Address form now has an option to copy the customer's shipping address if one address exists. If you have forked this template, you will need to add the new elements to enable the new functionality:
+1. The Checkout &gt; Create Billing Address form now has an option to copy the customer's shipping address, if one address exists. If you have forked this template, you will need to add the new elements to enable the new functionality:
 
 * "Checkout : CreateBillingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/CreateBillingAddress.html
 
