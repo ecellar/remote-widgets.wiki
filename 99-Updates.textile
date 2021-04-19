@@ -19,7 +19,7 @@ Updated Template:
 
 If you have forked this template, you must add the new elements to your forked file to enable the new functionality.
 
-"Anywhere" Magic Links*
+*"Anywhere" Magic Links*
 
 The ACP now allows clients to create an "Anywhere" Magic Link that will load a valid relative URL on their web site. A new template has been added to support this functionality:
 
