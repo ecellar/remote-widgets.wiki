@@ -87,6 +87,10 @@ Modified 4/27/20: clearer payment info||*|
 |"OrderDetail__Product":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Product.html||*|
 |"OrderDetail__Product__Requested":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Product__Requested.html|12/9/19|*|
 |"OrderDetail__TrackingInfo":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__TrackingInfo.html|||
+|"OrderPay":https://cdn.ecellar-rw.com/1/docs/account/OrderPay.html|4/19/21||
+|"OrderPay__CartItem":https://cdn.ecellar-rw.com/1/docs/account/OrderPay__CartItem.html|4/19/21||
+|"OrderPay__PaymentMethodOption":https://cdn.ecellar-rw.com/1/docs/account/OrderPay__PaymentMethodOption.html|4/19/21||
+|"OrderPayThankYou":https://cdn.ecellar-rw.com/1/docs/account/OrderPayThankYou.html|4/19/21||
 |"Orders":https://cdn.ecellar-rw.com/1/docs/account/Orders.html||*|
 |"Orders__Order":https://cdn.ecellar-rw.com/1/docs/account/Orders__Order.html||*|
 |"PaymentMethods":https://cdn.ecellar-rw.com/1/docs/account/PaymentMethods.html||*|
@@ -126,7 +130,9 @@ h2. Campaign
 These are used for email campaign related functionality.
 
 |_. Template|_.Date Added|_.ADA|
-|"MagicLink":https://cdn.ecellar-rw.com/1/docs/campaign/MagicLink.html|2/10/20||
+|"MagicLink":https://cdn.ecellar-rw.com/1/docs/campaign/MagicLink.html
+Modified 4/19/21: new Push Pay elements|2/10/20||
+|"Redirector":https://cdn.ecellar-rw.com/1/docs/campaign/Redirector.html|4/19/21||
 |"Unsubscribe":https://cdn.ecellar-rw.com/1/docs/campaign/Unsubscribe.html|||
 |"UnsubscribeThankYou":https://cdn.ecellar-rw.com/1/docs/campaign/UnsubscribeThankYou.html|||
 |"WebView":https://cdn.ecellar-rw.com/1/docs/campaign/WebView.html||*|
