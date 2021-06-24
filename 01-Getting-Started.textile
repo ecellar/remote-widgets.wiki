@@ -10,9 +10,7 @@ The eCellar Designer Widget system is comprised of:
 
 h2. What You Need
 
-To get started, you will first need to contact us to obtain access to Designer Widgets.
-
-You can call us at 866-575-4500.
+To get started, you will need to "obtain an API Key":https://www.ecellar1.com/tools-for-designers to use for your client's site.
 
 You will also need certain permissions to modify your web site. If you are using a CMS, like Squarespace or WordPress, you will need admin access. If you are working with a 100% custom site, you will need rights to add and modify files.
 
