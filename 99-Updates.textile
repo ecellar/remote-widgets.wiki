@@ -1,3 +1,19 @@
+__Released 8/4/2021__
+
+account
+CancelReservation
+CancelReservationComplete
+Reservations__Reservation
+ResetPassword
+ResetPasswordComplete
+
+reservation
+ReservationBook
+ReservationList__Item
+ReservationSearch__Item
+ReservationTimes
+
+
 h2. New! Push Pay, "Anywhere" Magic Links
 
 __Released 4/19/2021__
