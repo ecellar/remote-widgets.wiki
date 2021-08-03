@@ -213,8 +213,10 @@ These are used for customer sign in, sign out and other authentication related f
 |"Logout":https://cdn.ecellar-rw.com/1/docs/login/Logout.html|||
 |"Presence":https://cdn.ecellar-rw.com/1/docs/login/Presence.html
 Deprecated|||
-|"ResetPassword":https://cdn.ecellar-rw.com/1/docs/login/ResetPassword.html||*|
-|"ResetPasswordComplete":https://cdn.ecellar-rw.com/1/docs/login/ResetPasswordComplete.html|||
+|"ResetPassword":https://cdn.ecellar-rw.com/1/docs/login/ResetPassword.html
+Modified 6/1/21||*|
+|"ResetPasswordComplete":https://cdn.ecellar-rw.com/1/docs/login/ResetPasswordComplete.html
+Modified 6/1/21|||
 
 h2. Notification
 
