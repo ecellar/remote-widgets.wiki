@@ -14,16 +14,16 @@ Designer Widgets now include:
 
 New Templates:
 
-* "Account : MagicLink":https://cdn.ecellar-rw.com/1/docs/account/CancelReservation.html
-* "Account : MagicLink":https://cdn.ecellar-rw.com/1/docs/account/CancelReservationComplete.html
-* "Reservation : MagicLink":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook.html
+* "Account : CancelReservation":https://cdn.ecellar-rw.com/1/docs/account/CancelReservation.html
+* "Account : CancelReservationComplete":https://cdn.ecellar-rw.com/1/docs/account/CancelReservationComplete.html
 
 Updated Templates:
 
-* "Reservation : MagicLink":https://cdn.ecellar-rw.com/1/docs/account/Reservations__Reservation.html
-* "Reservation : MagicLink":https://cdn.ecellar-rw.com/1/docs/account/ReservationList__Item.html
-* "Reservation : MagicLink":https://cdn.ecellar-rw.com/1/docs/account/ReservationSearch__Item.html
-* "Reservation : MagicLink":https://cdn.ecellar-rw.com/1/docs/account/ReservationTimes.html
+* "Account : Reservations__Reservation":https://cdn.ecellar-rw.com/1/docs/account/Reservations__Reservation.html
+* "Reservation : ReservationBook":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook.html
+* "Reservation : ReservationList__Item":https://cdn.ecellar-rw.com/1/docs/account/ReservationList__Item.html
+* "Reservation : ReservationSearch__Item":https://cdn.ecellar-rw.com/1/docs/account/ReservationSearch__Item.html
+* "Reservation : ReservationTimes":https://cdn.ecellar-rw.com/1/docs/account/ReservationTimes.html
 
 If you have forked any of these templates, you must add the new elements to your forked files to enable the new functionality.
 
