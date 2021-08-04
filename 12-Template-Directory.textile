@@ -26,6 +26,8 @@ Modified 2/25/20: new cancel link href value|12/9/19|*|
 |"AllocationCart__Option":https://cdn.ecellar-rw.com/1/docs/account/AllocationCart__Option.html|12/9/19||
 |"AllocationCart__Product":https://cdn.ecellar-rw.com/1/docs/account/AllocationCart__Product.html|12/9/19|*|
 |"AllocationUnavailable":https://cdn.ecellar-rw.com/1/docs/account/AllocationUnavailable.html|12/9/19||
+|"CancelReservation":https://cdn.ecellar-rw.com/1/docs/account/CancelReservation.html|8/3/21||
+|"CancelReservationComplete":https://cdn.ecellar-rw.com/1/docs/account/CancelReservationComplete.html|8/3/21||
 |"ChangePassword":https://cdn.ecellar-rw.com/1/docs/account/ChangePassword.html||*|
 |"ChangePasswordComplete":https://cdn.ecellar-rw.com/1/docs/account/ChangePasswordComplete.html
 Modified 2/25/20: new account home link href value|||
@@ -110,7 +112,8 @@ Modified 4/27/20: clearer payment info||*|
 |"ReplacePaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/ReplacePaymentMethod.html||*|
 |"Reservations":https://cdn.ecellar-rw.com/1/docs/account/Reservations.html||*|
 |"Reservations__Reservation":https://cdn.ecellar-rw.com/1/docs/account/Reservations__Reservation.html
-Modified 11/18/19: removed a comment||*|
+Modified 11/18/19: removed a comment
+Modified 8/3/21: added Cancel feature||*|
 |"ShippingAddresses":https://cdn.ecellar-rw.com/1/docs/account/ShippingAddresses.html||*|
 |"ShippingAddresses__Address":https://cdn.ecellar-rw.com/1/docs/account/ShippingAddresses__Address.html||*|
 
@@ -213,8 +216,10 @@ These are used for customer sign in, sign out and other authentication related f
 |"Logout":https://cdn.ecellar-rw.com/1/docs/login/Logout.html|||
 |"Presence":https://cdn.ecellar-rw.com/1/docs/login/Presence.html
 Deprecated|||
-|"ResetPassword":https://cdn.ecellar-rw.com/1/docs/login/ResetPassword.html||*|
-|"ResetPasswordComplete":https://cdn.ecellar-rw.com/1/docs/login/ResetPasswordComplete.html|||
+|"ResetPassword":https://cdn.ecellar-rw.com/1/docs/login/ResetPassword.html
+Modified 6/1/21||*|
+|"ResetPasswordComplete":https://cdn.ecellar-rw.com/1/docs/login/ResetPasswordComplete.html
+Modified 6/1/21|||
 
 h2. Notification
 
@@ -253,18 +258,22 @@ These are used to render reservation related functionality.
 
 |_. Template|_.Date Added|_.ADA|
 |"CreatePaymentMethod":https://cdn.ecellar-rw.com/1/docs/reservation/CreatePaymentMethod.html|11/18/19|*|
-|"ReservationBook":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook.html|11/18/19|*|
+|"ReservationBook":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook.html
+Modified 8/3/21: added new questions|11/18/19|*|
 |"ReservationBook__Contact":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__Contact.html|11/18/19|*|
 |"ReservationBook__PayMethod":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__PayMethod.html|11/18/19|*|
 |"ReservationBook__SelectPayMethod":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__SelectPayMethod.html|11/18/19|*|
 |"ReservationList":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationList.html|11/18/19|*|
-|"ReservationList__Item":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationList__Item.html|11/18/19|*|
+|"ReservationList__Item":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationList__Item.html
+Modified 8/3/21: added restrictions|11/18/19|*|
 |"ReservationSearch":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationSearch.html|11/18/19|*|
 |"ReservationSearch__Date":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationSearch__Date.html|11/18/19||
-|"ReservationSearch__Item":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationSearch__Item.html|11/18/19|*|
+|"ReservationSearch__Item":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationSearch__Item.html
+Modified 8/3/21: added restrictions|11/18/19|*|
 |"ReservationSearch__Time":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationSearch__Time.html|11/18/19||
 |"ReservationThankYou":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationThankYou.html|11/18/19||
-|"ReservationTimes":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationTimes.html|11/18/19|*|
+|"ReservationTimes":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationTimes.html
+Modified 8/3/21: added restrictions|11/18/19|*|
 |"ReservationTimes__Date":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationTimes__Date.html|11/18/19||
 |"ReservationTimes__Time":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationTimes__Time.html|11/18/19||
 

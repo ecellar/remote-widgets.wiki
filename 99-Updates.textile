@@ -1,3 +1,41 @@
+h2. Reservation System Updates
+
+__Released 8/3/2021__
+
+Designer Widgets now include:
+
+1. The ability for customers to cancel their own upcoming reservations.
+2. Optional dietary and on-site assistance questions during the booking process.
+3. Restricted reservations requiring specific customer types and/or club subscriptions.
+
+New Templates:
+
+* "Account : CancelReservation":https://cdn.ecellar-rw.com/1/docs/account/CancelReservation.html
+* "Account : CancelReservationComplete":https://cdn.ecellar-rw.com/1/docs/account/CancelReservationComplete.html
+
+Updated Templates:
+
+* "Account : Reservations__Reservation":https://cdn.ecellar-rw.com/1/docs/account/Reservations__Reservation.html
+* "Reservation : ReservationBook":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook.html
+* "Reservation : ReservationList__Item":https://cdn.ecellar-rw.com/1/docs/account/ReservationList__Item.html
+* "Reservation : ReservationSearch__Item":https://cdn.ecellar-rw.com/1/docs/account/ReservationSearch__Item.html
+* "Reservation : ReservationTimes":https://cdn.ecellar-rw.com/1/docs/account/ReservationTimes.html
+
+If you have forked any of these templates, you must add the new elements to your forked files to enable the new functionality.
+
+New and modified templates are also itemized in the [[12 Template Directory]], marked with the date @8/3/21@.
+
+New Messages have been added to these message sets:
+
+* "Account":https://cdn.ecellar-rw.com/1/docs/messages/messages-account.json.html
+* "Reservation":https://cdn.ecellar-rw.com/1/docs/messages/messages-reservation.json.html
+
+New CSS classes have been added to our default theme. The new classes can be seen at the bottom of our "source file":https://cdn.ecellar-rw.com/1/docs/css/ecp-theme.css, labeled with:
+
+pre. /* === RSVP UPDATES RELEASE === */
+
+Note: if you are not loading our default theme in your site, you will need the new classes to format the new "Cancel Reservation" features.
+
 h2. New! Push Pay, "Anywhere" Magic Links
 
 __Released 4/19/2021__
