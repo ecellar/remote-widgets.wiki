@@ -17,7 +17,7 @@ If you have not created a page for the SPA yet, here's how:
 # Select a layout for your page. The Designer Widgets will be going in the "main" area of whatever layout you use.
 # Click the START EDITING button.
 
-Add @<div>@ placeholders for the Mini Cart and Sign In Presence views:
+Add a @<div>@ placeholder for the Mini Cart view:
 
 # Click the + icon to add content to your page.
 # In the popup, select the "Code" item (located in the MORE section).
@@ -25,7 +25,6 @@ Add @<div>@ placeholders for the Mini Cart and Sign In Presence views:
 # Add this markup in the large code-entry box, then click the APPLY button.
 
 bc. <div data-ecp-minicart></div>
-<div data-ecp-presence></div>
 
 After clicking APPLY, you will not see anything new in the page, other than an indicator that there is a CODE block when you hover over that area of the page. That is correct. These will get content from the SPA.
 
@@ -51,7 +50,7 @@ bc. <link rel="stylesheet" type="text/css" href="https://cdn.ecellar-rw.com/1/cs
 
 bc. <script>
   epubOptions = {
-    APIKey: '<provided by eCellar>',
+    APIKey: 'Provided by eCellar',
     initQueryString: true,
     pathRoot: '/<the Squarespace URL Slug for your page>/'
   }
