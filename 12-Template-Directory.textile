@@ -24,7 +24,8 @@ These are used in the customer account management area of the SPA.
 |"AllocationCart":https://cdn.ecellar-rw.com/1/docs/account/AllocationCart.html
 Modified 2/25/20: new cancel link href value|12/9/19|*|
 |"AllocationCart__Option":https://cdn.ecellar-rw.com/1/docs/account/AllocationCart__Option.html|12/9/19||
-|"AllocationCart__Product":https://cdn.ecellar-rw.com/1/docs/account/AllocationCart__Product.html|12/9/19|*|
+|"AllocationCart__Product":https://cdn.ecellar-rw.com/1/docs/account/AllocationCart__Product.html
+Modified 2/17/22: improved Sold Out support|12/9/19|*|
 |"AllocationUnavailable":https://cdn.ecellar-rw.com/1/docs/account/AllocationUnavailable.html|12/9/19||
 |"CancelReservation":https://cdn.ecellar-rw.com/1/docs/account/CancelReservation.html|8/3/21||
 |"CancelReservationComplete":https://cdn.ecellar-rw.com/1/docs/account/CancelReservationComplete.html|8/3/21||
