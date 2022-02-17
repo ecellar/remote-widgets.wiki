@@ -1,3 +1,27 @@
+h2. Improved Support for Sold Out Allocation Items
+
+__Released 2/17/2022__
+
+We have added 5 new HTML elements to the "AllocationCart__Product":https://cdn.ecellar-rw.com/1/docs/account/AllocationCart__Product.html template, along with related messages, to improve how Sold Out items appear. Product shadow inventory is now taken into account.
+
+The additions are:
+
+pre. <!-- buy-only messages --->
+add:
+<span data-ecp-handle="sold_out">{message:AllocationCart/SoldOut}</span>
+
+pre. <!-- buy and limited request messages -->
+add:
+<span data-ecp-handle="sold_out_request_up_to_y">{message:AllocationCart/SoldOutRequestUpToY_template}</span>
+<span data-ecp-handle="sold_out_requested_n_request_z_more">{message:AllocationCart/SoldOutRequestedNRequestZMore_template}</span>
+<span data-ecp-handle="sold_out_requested_max">{message:AllocationCart/SoldOutMaxRequested_template}</span>
+      
+pre. <!-- buy and unlimited request messages -->
+add:
+<span data-ecp-handle="sold_out_request_unlimited">{message:AllocationCart/SoldOutRequestUnlimited_template}</span>
+
+If you have forked this template, add these new elements to display the new messaging.
+
 h2. Reservation System Updates
 
 __Released 8/3/2021__
