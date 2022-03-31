@@ -292,13 +292,15 @@ Modified 2/25/20: new manage account link href value|||
 |"JoinClub__ProgressBar":https://cdn.ecellar-rw.com/1/docs/signup/JoinClub__ProgressBar.html|||
 |"JoinClubCreateBillingAddress":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateBillingAddress.html||*|
 |"JoinClubCreateCustomer":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateCustomer.html
-Modified 11/4/19: tweaked for username check||*|
+Modified 11/4/19: tweaked for username check
+Modified 3/30/22: changed a form field name||*|
 |"JoinClubCreateCustomer__EmailTaken":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateCustomer__EmailTaken.html|11/4/19||
 |"JoinClubCreatePaymentMethod":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreatePaymentMethod.html||*|
 |"JoinClubCreateShippingAddress":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateShippingAddress.html||*|
 |"JoinClubReview":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview.html
 Modified 2/25/20: added fee confirmation||*|
-|"JoinClubReview__AccountInfo":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview__AccountInfo.html|||
+|"JoinClubReview__AccountInfo":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview__AccountInfo.html
+Modified 3/30/22: changed a message var name|||
 |"JoinClubReview__BillingAddress":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview__BillingAddress.html|||
 |"JoinClubReview__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview__PaymentMethod.html|||
 |"JoinClubReview__ShippingAddress":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview__ShippingAddress.html|||
