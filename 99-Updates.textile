@@ -1,3 +1,21 @@
+h2. Fix for Club Signup Account Phone Field
+
+__Released 3/31/2022__
+
+Issue: The phone field on step 2 (Account Info) of the Club Signup process was not being saved.
+
+Fix: We have made changes to two templates: one to change the name of the form field and the other to allow the renamed form field's value to be displayed in the Review step:
+
+"JoinClubCreateCustomer":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateCustomer.html
+
+pre. name="phone" changed to name="phone_1"
+
+"JoinClubReview__AccountInfo":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview__AccountInfo.html
+
+pre. {message:phone} changed to {message:phone_1}
+
+If you've customized either of these templates, please incorporate the changes in your templates.
+
 h2. Improved Support for Sold Out Allocation Items
 
 __Released 2/17/2022__
