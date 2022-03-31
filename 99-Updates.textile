@@ -1,6 +1,6 @@
 h2. Fix for Club Signup Account Phone Field
 
-__Released 3/30/2022__
+__Released 3/31/2022__
 
 Issue: The phone field on step 2 (Account Info) of the Club Signup process was not being saved.
 
