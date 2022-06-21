@@ -6,7 +6,11 @@ We have added a new "Change Email Address" link to the My Account dashboard temp
 
 "Dashboard":https://cdn.ecellar-rw.com/1/docs/account/Dashboard.html
 
-If you've customized this template, please incorporate the change in your template.
+The addition is:
+
+pre. <li><a href="#" data-ecp-action="load-changeemail">{message:Dashboard/ChangeEmailLink}</a></li>
+
+If you've forked this template, please add the new link to your template.
 
 h2. Fix for Club Signup Account Phone Field
 
