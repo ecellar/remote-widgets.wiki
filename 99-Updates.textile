@@ -1,3 +1,13 @@
+h2. New Link to Change Account Email Address
+
+__Release 6/7/2022__
+
+We have added a new "Change Email Address" link to the My Account dashboard template:
+
+"Dashboard":https://cdn.ecellar-rw.com/1/docs/account/Dashboard.html
+
+If you've customized this template, please incorporate the change in your template.
+
 h2. Fix for Club Signup Account Phone Field
 
 __Released 3/31/2022__
