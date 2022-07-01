@@ -2,10 +2,57 @@ h2. Accessibility Improvements
 
 __Release 6/30/2022__
 
-AddedToCart
-CategoriesList__Product
-CategoryWithProducts__Product
-ProductDetail
+When pressing an Add to Cart button via the keyboard's Enter key, focus is now shifted to the first button in the Sidekick after it opens.
+
+Additions have been made to the following templates. If you have forked any of these templates, please update your versions so that users will have the improved functionality.
+
+"AddedToCart":https://cdn.ecellar-rw.com/1/docs/cart/AddedToCart.html
+
+These lines have changed:
+
+pre. <div class="ecp-component ecp_AddedToCart ecp-sidekick">
+<button data-ecp-action="continue-shopping">{message:AddedToCart/ShopMoreButton}</button>
+
+The updated lines are:
+
+pre. <div class="ecp-component ecp_AddedToCart ecp-sidekick" role="dialog">
+<button data-ecp-action="continue-shopping" data-ecp-handle="continue_shopping">{message:AddedToCart/ShopMoreButton}</button>
+
+"CategoriesList__Product":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList__Product.html
+
+These lines have changed:
+
+pre. <button data-ecp-action="add-to-cart" data-ecp-handle="add_to_cart" aria-label="{message:CategoriesList/AddToCartButtonLabel_template}">{message:CategoriesList/AddToCartButton}</button>
+<button data-ecp-action="add-to-cart" aria-label="{message:CategoriesList/AddMoreToCartButtonLabel_template}">{message:CategoriesList/AddMoreToCartButton}</button>
+
+The updated lines are:
+
+pre. <button data-ecp-action="add-to-cart" data-ecp-handle="add_to_cart" aria-label="{message:CategoriesList/AddToCartButtonLabel_template}" aria-haspopup="dialog">{message:CategoriesList/AddToCartButton}</button>
+<button data-ecp-action="add-to-cart" aria-label="{message:CategoriesList/AddMoreToCartButtonLabel_template}" aria-haspopup="dialog">{message:CategoriesList/AddMoreToCartButton}</button>
+
+"CategoryWithProducts__Product":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts__Product.html
+
+These lines have changed:
+
+pre. <button data-ecp-action="add-to-cart" data-ecp-handle="add_to_cart" aria-label="{message:CategoryWithProducts/AddToCartButtonLabel_template}">{message:CategoryWithProducts/AddToCartButton}</button>
+<button data-ecp-action="add-to-cart" aria-label="{message:CategoryWithProducts/AddMoreToCartButtonLabel_template}">{message:CategoryWithProducts/AddMoreToCartButton}</button>
+
+The updated lines are:
+
+pre. <button data-ecp-action="add-to-cart" data-ecp-handle="add_to_cart" aria-label="{message:CategoryWithProducts/AddToCartButtonLabel_template}" aria-haspopup="dialog">{message:CategoryWithProducts/AddToCartButton}</button>
+<button data-ecp-action="add-to-cart" aria-label="{message:CategoryWithProducts/AddMoreToCartButtonLabel_template}" aria-haspopup="dialog">{message:CategoryWithProducts/AddMoreToCartButton}</button>
+
+"ProductDetail":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail.html
+
+These lines have changed:
+
+pre. <button data-ecp-action="add-to-cart" data-ecp-handle="add_to_cart" aria-label="{message:ProductDetail/AddToCartButtonLabel}">{message:ProductDetail/AddToCartButton}</button>
+<button data-ecp-action="add-to-cart" aria-label="{message:ProductDetail/AddMoreToCartButtonLabel}">{message:ProductDetail/AddMoreToCartButton}</button>
+
+The updated lines are:
+
+pre. <button data-ecp-action="add-to-cart" data-ecp-handle="add_to_cart" aria-label="{message:ProductDetail/AddToCartButtonLabel}" aria-haspopup="dialog">{message:ProductDetail/AddToCartButton}</button>
+<button data-ecp-action="add-to-cart" aria-label="{message:ProductDetail/AddMoreToCartButtonLabel}" aria-haspopup="dialog">{message:ProductDetail/AddMoreToCartButton}</button>
 
 h2. New Link to Change Account Email Address
 
