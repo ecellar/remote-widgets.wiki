@@ -1,6 +1,6 @@
 h2. Accessibility Improvements
 
-__Release 6/30/2022__
+__Released 6/30/2022__
 
 When pressing an Add to Cart button via the keyboard's Enter key, focus is now shifted to the first button in the Sidekick after it opens.
 
@@ -54,9 +54,86 @@ The updated lines are:
 pre. <button data-ecp-action="add-to-cart" data-ecp-handle="add_to_cart" aria-label="{message:ProductDetail/AddToCartButtonLabel}" aria-haspopup="dialog">{message:ProductDetail/AddToCartButton}</button>
 <button data-ecp-action="add-to-cart" aria-label="{message:ProductDetail/AddMoreToCartButtonLabel}" aria-haspopup="dialog">{message:ProductDetail/AddMoreToCartButton}</button>
 
+h2. Discount Improvements
+
+__Released 6/27/2022__
+
+We have made some improvements to how discounts are handled:
+
+# Clients now have the option to use dynamically updated discounts in Remixes.
+# All order review views will now show the names of applied discounts.
+
+We have also made some additions for applying a custom css class to Remix products.
+
+If you have forked any of the templates listed below, you will need to update your versions to support the new functionality.
+
+"RemixCart__EditableItem":https://cdn.ecellar-rw.com/1/docs/account/RemixCart__EditableItem.html
+
+These lines have changed:
+
+pre. <div class="ecp-list-item" data-ecp-handle="product" data-ecp-id="{message:cep_id}" role="listitem">
+<span class="ecp-price-regular" aria-label="{message:RemixCart/RegularPriceLabel}">{currency:cep_price_each}</span>
+<span class="ecp-price-discounted" aria-label="{message:RemixCart/DiscountPriceLabel}">{currency:cep_discount_price_each}</span>
+
+The updated lines are:
+
+pre. <div class="ecp-list-item {message:css_class}" data-ecp-handle="product" data-ecp-id="{message:cep_id}" role="listitem">
+<span class="ecp-price-regular" aria-label="{message:RemixCart/RegularPriceLabel}" data-ecp-handle="price_each">{currency:cep_price_each}</span>
+<span class="ecp-price-discounted" aria-label="{message:RemixCart/DiscountPriceLabel}" data-ecp-handle="discount_price_each">{currency:cep_discount_price_each}</span>
+
+"RemixCart__ReadOnlyItem":https://cdn.ecellar-rw.com/1/docs/account/RemixCart__ReadOnlyItem.html
+
+This line has changed:
+
+pre. <div class="ecp-list-item" data-ecp-handle="product" data-ecp-id="{message:cep_id}" role="listitem">
+
+The updated line is:
+
+pre. <div class="ecp-list-item {message:css_class}" data-ecp-handle="product" data-ecp-id="{message:cep_id}" role="listitem">
+
+"RemixReview":https://cdn.ecellar-rw.com/1/docs/account/RemixReview.html
+
+These lines have been added:
+
+pre. <ul data-ecp-handle="discount_names" role="list"> 
+  <!-- | RemixReview__DiscountName template | -->
+</ul>
+
+pre. <ul data-ecp-handle="free_ship_discount_name"> 
+  <li>{message:free_shipping_name}</li>
+</ul>
+<ul data-ecp-handle="flat_ship_discount_name"> 
+  <li>{message:flat_shipping_name}</li>
+</ul>
+
+"RemixReview__CartItem":https://cdn.ecellar-rw.com/1/docs/account/RemixReview__CartItem.html
+
+This line has been changed:
+
+pre. <div class="ecp-list-item" role="listitem">
+
+The updated line is:
+
+pre. <div class="ecp-list-item {message:css_class}" role="listitem">
+
+"OrderReview":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview.html
+
+These lines have been added:
+
+pre. <ul data-ecp-handle="discount_names" role="list"> 
+  <!-- | OrderReview__DiscountName template | -->
+</ul>
+
+pre. <ul data-ecp-handle="free_ship_discount_name"> 
+  <li>{message:free_shipping_name}</li>
+</ul>
+<ul data-ecp-handle="flat_ship_discount_name"> 
+  <li>{message:flat_shipping_name}</li>
+</ul>
+
 h2. New Link to Change Account Email Address
 
-__Release 6/7/2022__
+__Released 6/7/2022__
 
 We have added a new "Change Email Address" link to the My Account dashboard template:
 
