@@ -100,15 +100,21 @@ Modified 4/27/20: clearer payment info||*|
 |"PaymentMethods":https://cdn.ecellar-rw.com/1/docs/account/PaymentMethods.html||*|
 |"PaymentMethods__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/PaymentMethods__PaymentMethod.html||*|
 |"RemixCart":https://cdn.ecellar-rw.com/1/docs/account/RemixCart.html|3/3/19|*|
-|"RemixCart__EditableItem":https://cdn.ecellar-rw.com/1/docs/account/RemixCart__EditableItem.html|3/3/19|*|
+|"RemixCart__EditableItem":https://cdn.ecellar-rw.com/1/docs/account/RemixCart__EditableItem.html
+Modified 6/27/22:
+- new discount functionality
+- support for product custom css class|3/3/19|*|
 |"RemixCart__EditableItem__Option":https://cdn.ecellar-rw.com/1/docs/account/RemixCart__EditableItem__Option.html|3/3/19||
-|"RemixCart__ReadOnlyItem":https://cdn.ecellar-rw.com/1/docs/account/RemixCart__ReadOnlyItem.html|3/3/19|*|
+|"RemixCart__ReadOnlyItem":https://cdn.ecellar-rw.com/1/docs/account/RemixCart__ReadOnlyItem.html
+Modified 6/27/22: support for product custom css class|3/3/19|*|
 |"Remixes":https://cdn.ecellar-rw.com/1/docs/account/Remixes.html|3/3/19|*|
 |"Remixes__ClubEvent":https://cdn.ecellar-rw.com/1/docs/account/Remixes__ClubEvent.html|3/3/19|*|
 |"Remixes__ClubEvent__Pickup":https://cdn.ecellar-rw.com/1/docs/account/Remixes__ClubEvent__Pickup.html|3/3/19|*|
 |"Remixes__ClubEvent__Shipment":https://cdn.ecellar-rw.com/1/docs/account/Remixes__ClubEvent__Shipment.html|3/3/19|*|
-|"RemixReview":https://cdn.ecellar-rw.com/1/docs/account/RemixReview.html|3/3/19|*|
-|"RemixReview__CartItem":https://cdn.ecellar-rw.com/1/docs/account/RemixReview__CartItem.html|3/3/19|*|
+|"RemixReview":https://cdn.ecellar-rw.com/1/docs/account/RemixReview.html
+Modified 6/27/22: now shows discount names|3/3/19|*|
+|"RemixReview__CartItem":https://cdn.ecellar-rw.com/1/docs/account/RemixReview__CartItem.html
+Modified 6/27/22: support for product custom css class|3/3/19|*|
 |"RemixReview__ShipMethodOption":https://cdn.ecellar-rw.com/1/docs/account/RemixReview__ShipMethodOption.html|3/3/19||
 |"RemixThankYou":https://cdn.ecellar-rw.com/1/docs/account/RemixThankYou.html|3/3/19|*|
 |"ReplacePaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/ReplacePaymentMethod.html||*|
@@ -185,7 +191,8 @@ Modified 3/24/21: removed invalid country and invalid state messages||*|
 Modified 12/9/19: new allocation sections
 Modified 2/25/20: 
 - new allocation link href value
-- changes to cart items CHANGE link||*|
+- changes to cart items CHANGE link
+Modified 6/27/22: now shows discount names||*|
 |"OrderReview__CartItem":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem.html||*|
 |"OrderReview__CartItem__Allocated":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem__Allocated.html|12/9/19|*|
 |"OrderReview__ShipMethodOption":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__ShipMethodOption.html|||
