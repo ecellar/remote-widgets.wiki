@@ -67,7 +67,7 @@ We have also made some additions for applying a custom css class to Remix produc
 
 If you have forked any of the templates listed below, you will need to update your versions to support the new functionality.
 
-RemixCart__EditableItem.html
+"RemixCart__EditableItem":https://cdn.ecellar-rw.com/1/docs/account/RemixCart__EditableItem.html
 
 These lines have changed:
 
@@ -81,7 +81,7 @@ pre. <div class="ecp-list-item {message:css_class}" data-ecp-handle="product" da
 <span class="ecp-price-regular" aria-label="{message:RemixCart/RegularPriceLabel}" data-ecp-handle="price_each">{currency:cep_price_each}</span>
 <span class="ecp-price-discounted" aria-label="{message:RemixCart/DiscountPriceLabel}" data-ecp-handle="discount_price_each">{currency:cep_discount_price_each}</span>
 
-RemixCart__ReadOnlyItem.html
+"RemixCart__ReadOnlyItem":https://cdn.ecellar-rw.com/1/docs/account/RemixCart__ReadOnlyItem.html
 
 This line has changed:
 
@@ -91,7 +91,7 @@ The updated line is:
 
 pre. <div class="ecp-list-item {message:css_class}" data-ecp-handle="product" data-ecp-id="{message:cep_id}" role="listitem">
 
-RemixReview.html
+"RemixReview":https://cdn.ecellar-rw.com/1/docs/account/RemixReview.html
 
 These lines have been added:
 
@@ -106,7 +106,7 @@ pre. <ul data-ecp-handle="free_ship_discount_name">
   <li>{message:flat_shipping_name}</li>
 </ul>
 
-RemixReview__CartItem.html
+"RemixReview__CartItem":https://cdn.ecellar-rw.com/1/docs/account/RemixReview__CartItem.html
 
 This line has been changed:
 
@@ -116,7 +116,7 @@ The updated line is:
 
 pre. <div class="ecp-list-item {message:css_class}" role="listitem">
 
-OrderReview.html
+"OrderReview":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview.html
 
 These lines have been added:
 
