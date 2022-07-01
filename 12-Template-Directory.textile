@@ -147,7 +147,8 @@ h2. Cart
 These are used for shopping cart management.
 
 |_. Template|_.Date Added|_.ADA|
-|"AddedToCart":https://cdn.ecellar-rw.com/1/docs/cart/AddedToCart.html|3/24/20||
+|"AddedToCart":https://cdn.ecellar-rw.com/1/docs/cart/AddedToCart.html
+Modified 6/30/22: accessibility enhancement|3/24/20||
 |"AddedToCart__Suggestion":https://cdn.ecellar-rw.com/1/docs/cart/AddedToCart__Suggestion.html|3/24/20||
 |"GeneralCart":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart.html
 Modified 12/9/19: new allocation section
@@ -243,15 +244,18 @@ These are used to render products and categories.
 |"CategoriesList__Category":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList__Category.html||*|
 |"CategoriesList__Option":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList__Option.html|||
 |"CategoriesList__Product":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList__Product.html
-Modified 3/24/21: new restricted state message||*|
+Modified 3/24/21: new restricted state message
+Modified 6/30/22: accessibility enhancement||*|
 |"CategoryDetailList":https://cdn.ecellar-rw.com/1/docs/products/CategoryDetailList.html|||
 |"CategoryDetailList__Category":https://cdn.ecellar-rw.com/1/docs/products/CategoryDetailList__Category.html|||
 |"CategoryWithProducts":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts.html||*|
 |"CategoryWithProducts__Option":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts__Option.html|||
 |"CategoryWithProducts__Product":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts__Product.html
-Modified 3/24/21: new restricted state message||*|
+Modified 3/24/21: new restricted state message
+Modified 6/30/22: accessibility enhancement||*|
 |"ProductDetail":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail.html
-Modified 3/24/21: new restricted state message||*|
+Modified 3/24/21: new restricted state message
+Modified 6/30/22: accessibility enhancement||*|
 |"ProductDetail__Option":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail__Option.html|||
 
 h2. Reservation
