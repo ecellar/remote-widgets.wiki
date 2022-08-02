@@ -2,7 +2,7 @@ h2. New Product Search Feature
 
 __Released 8/1/2022__
 
-You may now place a Product Search control on any SPA page by adding this HTML:
+You may now add a Product Search control to any SPA page by adding this HTML:
 
 pre. <div data-ecp-product-search"></div>
 
