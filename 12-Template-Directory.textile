@@ -264,6 +264,10 @@ Modified 6/30/22: accessibility enhancement||*|
 Modified 3/24/21: new restricted state message
 Modified 6/30/22: accessibility enhancement||*|
 |"ProductDetail__Option":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail__Option.html|||
+|"ProductSearch":https://cdn.ecellar-rw.com/1/docs/products/ProductSearch.html|8/1/22||
+|"ProductSearch__Category_Option":https://cdn.ecellar-rw.com/1/docs/products/ProductSearch__Category_Option.html|8/1/22||
+|"ProductSearch__NoResult":https://cdn.ecellar-rw.com/1/docs/products/ProductSearch__NoResult.html|8/1/22||
+|"ProductSearch__Result":https://cdn.ecellar-rw.com/1/docs/products/ProductSearch__Result.html|8/1/22||
 
 h2. Reservation
 
