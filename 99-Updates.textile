@@ -1,3 +1,38 @@
+h2. New Product Search Feature
+
+__Released 8/1/2022__
+
+You may now place a Product Search control to any SPA page by adding this HTML:
+
+pre. <div data-ecp-product-search"></div>
+
+An input will appear. Users may type into the input to get a list of products that match their search. Selecting a product will load it's detail view.
+
+If you are into customizing templates, you can uncomment parts of the "ProductSearch":https://cdn.ecellar-rw.com/1/docs/products/ProductSearch.html template to expose an optional product category dropdpown.
+
+These templates have been added to the Products section of the [[12 Template Directory]]:
+
+"ProductSearch":https://cdn.ecellar-rw.com/1/docs/products/ProductSearch.html
+"ProductSearch__Category_Option":https://cdn.ecellar-rw.com/1/docs/products/ProductSearch__Category_Option.html
+"ProductSearch__NoResult":https://cdn.ecellar-rw.com/1/docs/products/ProductSearch__NoResult.html
+"ProductSearch__Result":https://cdn.ecellar-rw.com/1/docs/products/ProductSearch__Result.html
+
+New CSS classes have been added to our default theme. The new classes can be seen at the bottom of our "source file":https://cdn.ecellar-rw.com/1/docs/css/ecp-theme.css, labeled with:
+
+pre. /* === PRODUCT SEARCH RELEASE === */
+
+Note: if you are not loading our default theme in your site, you will need the new classes to format the new Product Search features.
+
+New messages have been added to the "Products":https://cdn.ecellar-rw.com/1/docs/messages/messages-products.json.html message set:
+
+pre. "ProductSearch": {
+  "RegionLabel": "Product Search controls",
+  "ProductCategoryLabel": "Product category for search",
+  "NoResults": "No Matching Products",
+  "SearchInput": "Search Products",
+  "SearchInputLabel": "Enter Product Search Text" 
+}
+
 h2. Accessibility Improvements
 
 __Released 6/30/2022__
