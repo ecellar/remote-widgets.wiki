@@ -4,7 +4,7 @@ __Released 8/1/2022__
 
 You may now add a Product Search control to any SPA page by adding this HTML:
 
-pre. <div data-ecp-product-search"></div>
+pre. <div data-ecp-product-search></div>
 
 An input will appear. Users may type into the input to get a list of products that match their search. Selecting a product will load its detail view.
 
