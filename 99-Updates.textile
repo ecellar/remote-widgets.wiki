@@ -6,7 +6,7 @@ You may now add a Product Search control to any SPA page by adding this HTML:
 
 pre. <div data-ecp-product-search"></div>
 
-An input will appear. Users may type into the input to get a list of products that match their search. Selecting a product will load it's detail view.
+An input will appear. Users may type into the input to get a list of products that match their search. Selecting a product will load its detail view.
 
 If you are into customizing templates, you can uncomment parts of the "ProductSearch":https://cdn.ecellar-rw.com/1/docs/products/ProductSearch.html template to expose an optional product category dropdpown.
 
