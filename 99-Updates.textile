@@ -1,3 +1,90 @@
+h2. New Product Variants Functionality
+
+__Released 9/12/2022__
+
+We have added support for product variants, which allows your client to create groups of products with variations like size, color, etc. and display them together in their web site.
+
+For example, given this set of variants:
+
+|_.Product|_.Size|
+|2019 Cabernet Sauvignon|750ml|
+|2019 Cabernet Sauvignon|375ml|
+|2019 Cabernet Sauvignon|1.5l|
+
+The product detail and various product list views on their site will group the 3 products together and show separate Quantity and "Add to Cart" buttons for each Size. 
+
+In the cart, checkout and other places where individual items are listed, the product's variation name (Size, in this case) will be displayed, along with it's value. For example:
+
+2019 Cabernet Sauvignon 
+Size: 375ml
+
+Up to 3 variation names are allowed for each variant group. For example, if your client has T-shirts to sell, they may setup something like this, with 2 variation names:
+
+|_.Product|_.Color|_.Size|
+|Winery T-Shirt|Black|Small|
+|Winery T-Shirt|Black|Medium|
+|Winery T-Shirt|Black|Large|
+|Winery T-Shirt|Blue|Small|
+|Winery T-Shirt|Blue|Medium|
+|Winery T-Shirt|Blue|Large|
+
+IMPORTANT: our default set of templates will automatically display variants. If you have forked any of the templates listed below, and you wish to display variants, you will need to compare our updated templates to your forked templates and add all of the new variant-related HTML elements to your forked templates.
+
+h3. These templates have been updated
+
+*Account*
+"AllocationCart__Product":https://cdn.ecellar-rw.com/1/docs/account/AllocationCart__Product.html
+"RemixCart__EditableItem":https://cdn.ecellar-rw.com/1/docs/account/RemixCart__EditableItem.html
+"RemixCart__ReadOnlyItem":https://cdn.ecellar-rw.com/1/docs/account/RemixCart__ReadOnlyItem.html
+"RemixReview__CartItem":https://cdn.ecellar-rw.com/1/docs/account/RemixReview__CartItem.html
+
+*Cart*
+"AddedToCart":https://cdn.ecellar-rw.com/1/docs/cart/AddedToCart.html
+"AddedToCart__Suggestion":https://cdn.ecellar-rw.com/1/docs/cart/AddedToCart__Suggestion.html
+"GeneralCart__AllocatedProduct":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__AllocatedProduct.html
+"GeneralCart__Product_A":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product_A.html
+"GeneralCart__Product_B":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product_B.html
+"GeneralCartRemove":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCartRemove.html
+"GeneralCartRemoveAllocated":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCartRemoveAllocated.html
+
+*Checkout*
+"OrderAdjust__CartItem_A":https://cdn.ecellar-rw.com/1/docs/checkout/OrderAdjust__CartItem_A.html
+"OrderAdjust__CartItem_B":https://cdn.ecellar-rw.com/1/docs/checkout/OrderAdjust__CartItem_B.html
+"OrderAdjust__CartItem__Allocated":https://cdn.ecellar-rw.com/1/docs/checkout/OrderAdjust__CartItem__Allocated.html
+"OrderReview__CartItem":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem.html
+"OrderReview__CartItem__Allocated":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem__Allocated.html
+
+*Product*
+"CategoriesList__Product":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList__Product.html
+"CategoryWithProducts__Product":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts__Product.html
+"ProductDetail":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail.html
+"ProductSearch__Result":https://cdn.ecellar-rw.com/1/docs/products/ProductSearch__Result.html
+
+h3. These templates have been added
+
+*Account*
+"AllocationCart__Product__Variant":https://cdn.ecellar-rw.com/1/docs/account/AllocationCart__Product__Variant.html
+"RemixCart__EditableItem__Variant":https://cdn.ecellar-rw.com/1/docs/account/RemixCart__EditableItem__Variant.html
+"RemixCart__ReadOnlyItem__Variant":https://cdn.ecellar-rw.com/1/docs/account/RemixCart__ReadOnlyItem__Variant.html
+
+*Product*
+"ProductDetail__Variant":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail__Variant.html
+
+We have also added these templates, which will appear if a user attempts to load a category or product using a slug that does not exist or that the user is not allowed to access:
+
+"CategoryNotFound":https://cdn.ecellar-rw.com/1/docs/products/CategoryNotFound.html
+"ProductNotFound":https://cdn.ecellar-rw.com/1/docs/products/ProductNotFound.html
+
+Updated and New templates are also marked with the 9/12/22 date in the [[12 Template Directory]].
+
+h3. New CSS
+
+New CSS classes have been added to our default theme. The new classes can be seen at the bottom of our "source file":https://cdn.ecellar-rw.com/1/docs/css/ecp-theme.css, labeled with:
+
+pre. /* === PRODUCT VARIANTS RELEASE === */
+
+Note: if you are not loading our default theme in your site, you will need the new classes to format the new product Variant functionality.
+
 h2. New Product Search Feature
 
 __Released 8/1/2022__
