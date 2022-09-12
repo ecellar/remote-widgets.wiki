@@ -199,14 +199,24 @@ Modified 3/24/21: new copy shipping feature||*|
 |"EditBillingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/EditBillingAddress.html||*|
 |"EditShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/EditShippingAddress.html
 Modified 3/24/21: removed invalid country and invalid state messages||*|
+|"OrderAdjust":https://cdn.ecellar-rw.com/1/docs/checkout/OrderAdjust.html||*|
+|"OrderAdjust__Option":https://cdn.ecellar-rw.com/1/docs/checkout/OrderAdjust__Option.html|||
+|"OrderAdjust__CartItem_A":https://cdn.ecellar-rw.com/1/docs/checkout/OrderAdjust__CartItem_A.html
+Modified 9/12/22: added support for Variants||*|
+|"OrderAdjust__CartItem_B":https://cdn.ecellar-rw.com/1/docs/checkout/OrderAdjust__CartItem_B.html
+Modified 9/12/22: added support for Variants||*|
+|"OrderAdjust__OrderAdjust__CartItem__Allocated":https://cdn.ecellar-rw.com/1/docs/checkout/OrderAdjust__CartItem__Allocated.html
+Modified 9/12/22: added support for Variants||*|
 |"OrderReview":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview.html
 Modified 12/9/19: new allocation sections
 Modified 2/25/20: 
 - new allocation link href value
 - changes to cart items CHANGE link
 Modified 6/27/22: now shows discount names||*|
-|"OrderReview__CartItem":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem.html||*|
-|"OrderReview__CartItem__Allocated":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem__Allocated.html|12/9/19|*|
+|"OrderReview__CartItem":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem.html
+Modified 9/12/22: added support for Variants||*|
+|"OrderReview__CartItem__Allocated":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem__Allocated.html
+Modified 9/12/22: added support for Variants|12/9/19|*|
 |"OrderReview__ShipMethodOption":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__ShipMethodOption.html|||
 |"ReplacePaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/ReplacePaymentMethod.html||*|
 |"SelectPaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPaymentMethod.html||*|
@@ -264,22 +274,26 @@ These are used to render products and categories.
 |"CategoriesList__Option":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList__Option.html|||
 |"CategoriesList__Product":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList__Product.html
 Modified 3/24/21: new restricted state message
-Modified 6/30/22: accessibility enhancement||*|
+Modified 6/30/22: accessibility enhancement
+Modified 9/12/22: added support for Variants||*|
 |"CategoryDetailList":https://cdn.ecellar-rw.com/1/docs/products/CategoryDetailList.html|||
 |"CategoryDetailList__Category":https://cdn.ecellar-rw.com/1/docs/products/CategoryDetailList__Category.html|||
 |"CategoryWithProducts":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts.html||*|
 |"CategoryWithProducts__Option":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts__Option.html|||
 |"CategoryWithProducts__Product":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts__Product.html
 Modified 3/24/21: new restricted state message
-Modified 6/30/22: accessibility enhancement||*|
+Modified 6/30/22: accessibility enhancement
+Modified 9/12/22: added support for Variants||*|
 |"ProductDetail":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail.html
 Modified 3/24/21: new restricted state message
-Modified 6/30/22: accessibility enhancement||*|
+Modified 6/30/22: accessibility enhancement
+Modified 9/12/22: added support for Variants||*|
 |"ProductDetail__Option":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail__Option.html|||
 |"ProductSearch":https://cdn.ecellar-rw.com/1/docs/products/ProductSearch.html|8/1/22||
 |"ProductSearch__Category_Option":https://cdn.ecellar-rw.com/1/docs/products/ProductSearch__Category_Option.html|8/1/22||
 |"ProductSearch__NoResult":https://cdn.ecellar-rw.com/1/docs/products/ProductSearch__NoResult.html|8/1/22||
-|"ProductSearch__Result":https://cdn.ecellar-rw.com/1/docs/products/ProductSearch__Result.html|8/1/22||
+|"ProductSearch__Result":https://cdn.ecellar-rw.com/1/docs/products/ProductSearch__Result.html
+Modified 9/12/22: added support for Variants|8/1/22||
 
 h2. Reservation
 
