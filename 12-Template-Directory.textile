@@ -20,12 +20,13 @@ h2. Account
 
 These are used in the customer account management area of the SPA.
 
-|_. Template|_.Date Added|_.ADA|
+|_.Template|_.Date Added|_.ADA|
 |"AllocationCart":https://cdn.ecellar-rw.com/1/docs/account/AllocationCart.html
 Modified 2/25/20: new cancel link href value|12/9/19|*|
 |"AllocationCart__Option":https://cdn.ecellar-rw.com/1/docs/account/AllocationCart__Option.html|12/9/19||
 |"AllocationCart__Product":https://cdn.ecellar-rw.com/1/docs/account/AllocationCart__Product.html
-Modified 2/17/22: improved Sold Out support|12/9/19|*|
+Modified 2/17/22: improved Sold Out support
+Modified 9/12/22: added support for Variants|12/9/19|*|
 |"AllocationUnavailable":https://cdn.ecellar-rw.com/1/docs/account/AllocationUnavailable.html|12/9/19||
 |"CancelReservation":https://cdn.ecellar-rw.com/1/docs/account/CancelReservation.html|8/3/21||
 |"CancelReservationComplete":https://cdn.ecellar-rw.com/1/docs/account/CancelReservationComplete.html|8/3/21||
@@ -103,10 +104,12 @@ Modified 4/27/20: clearer payment info||*|
 |"RemixCart__EditableItem":https://cdn.ecellar-rw.com/1/docs/account/RemixCart__EditableItem.html
 Modified 6/27/22:
 - new discount functionality
-- support for product custom css class|3/3/19|*|
+- support for product custom css class
+Modified 9/12/22: added support for Variants|3/3/19|*|
 |"RemixCart__EditableItem__Option":https://cdn.ecellar-rw.com/1/docs/account/RemixCart__EditableItem__Option.html|3/3/19||
 |"RemixCart__ReadOnlyItem":https://cdn.ecellar-rw.com/1/docs/account/RemixCart__ReadOnlyItem.html
-Modified 6/27/22: support for product custom css class|3/3/19|*|
+Modified 6/27/22: support for product custom css class
+Modified 9/12/22: added support for Variants|3/3/19|*|
 |"Remixes":https://cdn.ecellar-rw.com/1/docs/account/Remixes.html|3/3/19|*|
 |"Remixes__ClubEvent":https://cdn.ecellar-rw.com/1/docs/account/Remixes__ClubEvent.html|3/3/19|*|
 |"Remixes__ClubEvent__Pickup":https://cdn.ecellar-rw.com/1/docs/account/Remixes__ClubEvent__Pickup.html|3/3/19|*|
@@ -114,7 +117,8 @@ Modified 6/27/22: support for product custom css class|3/3/19|*|
 |"RemixReview":https://cdn.ecellar-rw.com/1/docs/account/RemixReview.html
 Modified 6/27/22: now shows discount names|3/3/19|*|
 |"RemixReview__CartItem":https://cdn.ecellar-rw.com/1/docs/account/RemixReview__CartItem.html
-Modified 6/27/22: support for product custom css class|3/3/19|*|
+Modified 6/27/22: support for product custom css class
+Modified 9/12/22: added support for Variants|3/3/19|*|
 |"RemixReview__ShipMethodOption":https://cdn.ecellar-rw.com/1/docs/account/RemixReview__ShipMethodOption.html|3/3/19||
 |"RemixThankYou":https://cdn.ecellar-rw.com/1/docs/account/RemixThankYou.html|3/3/19|*|
 |"ReplacePaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/ReplacePaymentMethod.html||*|
@@ -154,21 +158,29 @@ These are used for shopping cart management.
 
 |_. Template|_.Date Added|_.ADA|
 |"AddedToCart":https://cdn.ecellar-rw.com/1/docs/cart/AddedToCart.html
-Modified 6/30/22: accessibility enhancement|3/24/20||
-|"AddedToCart__Suggestion":https://cdn.ecellar-rw.com/1/docs/cart/AddedToCart__Suggestion.html|3/24/20||
+Modified 6/30/22: accessibility enhancement
+Modified 9/12/22: added support for Variants|3/24/20||
+|"AddedToCart__Suggestion":https://cdn.ecellar-rw.com/1/docs/cart/AddedToCart__Suggestion.html
+Modified 9/12/22: added support for Variants|3/24/20||
 |"GeneralCart":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart.html
 Modified 12/9/19: new allocation section
 Modified 2/25/20: new allocation link href value
 Modified 3/24/21: new ship state restriction message||*|
 |"GeneralCart__AllocatedProduct":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__AllocatedProduct.html
-Modified 2/25/20: new allocation link(s) href value|12/9/19|*|
+Modified 2/25/20: new allocation link(s) href value
+Modified 9/12/22: added support for Variants|12/9/19|*|
 |"GeneralCart__Product__Option":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product__Option.html|||
 |"GeneralCart__Product_A":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product_A.html
-Modified 3/24/21: new ship state restriction message||*|
+Modified 3/24/21: new ship state restriction message
+Modified 9/12/22: added support for Variants||*|
 |"GeneralCart__Product_B":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product_B.html
-Modified 3/24/21: new ship state restriction message||*|
+Modified 3/24/21: new ship state restriction message
+Modified 9/12/22: added support for Variants||*|
 |"GeneralCartEmpty":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCartEmpty.html|||
-|"GeneralCartRemove":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCartRemove.html|||
+|"GeneralCartRemove":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCartRemove.html
+Modified 9/12/22: added support for Variants|||
+|"GeneralCartRemoveAllocated":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCartRemoveAllocated.html
+Modified 9/12/22: added support for Variants|||
 |"MiniCart":https://cdn.ecellar-rw.com/1/docs/cart/MiniCart.html||*|
 
 h2. Checkout
