@@ -9,7 +9,7 @@ For example, given this set of variants:
 |_.Product|_.Size|
 |2019 Cabernet Sauvignon 750|750ml|
 |2019 Cabernet Sauvignon 375|375ml|
-|2019 Cabernet Sauvignon 1.5|1.5l|
+|2019 Cabernet Sauvignon 1.5|1.5L|
 
 The product detail and various product list views on their site will group the 3 products together and show separate Quantity and "Add to Cart" buttons for each Size. 
 
