@@ -21,12 +21,12 @@ Size: 375ml
 Up to 3 variation names are allowed for each variant group. For example, if your client has T-shirts to sell, they may setup something like this, with 2 variation names:
 
 |_.Product|_.Color|_.Size|
-|Winery T-Shirt|Black|Small|
-|Winery T-Shirt|Black|Medium|
-|Winery T-Shirt|Black|Large|
-|Winery T-Shirt|Blue|Small|
-|Winery T-Shirt|Blue|Medium|
-|Winery T-Shirt|Blue|Large|
+|Winery T-Shirt - Black S|Black|Small|
+|Winery T-Shirt - Black M|Black|Medium|
+|Winery T-Shirt - Black L|Black|Large|
+|Winery T-Shirt - Blue S|Blue|Small|
+|Winery T-Shirt - Blue M|Blue|Medium|
+|Winery T-Shirt - Blue L|Blue|Large|
 
 IMPORTANT: our default set of templates will automatically display variants. If you have forked any of the templates listed below, and you wish to display variants, you will need to compare your forked templates to our updated templates and add all of the new variant-related HTML elements to your forked templates.
 
