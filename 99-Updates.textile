@@ -11,9 +11,9 @@ For example, given this set of variants:
 |2019 Cabernet Sauvignon 375|375ml|
 |2019 Cabernet Sauvignon 1.5|1.5L|
 
-The product detail and various product list views on their site will group the 3 products together and show separate Quantity and "Add to Cart" buttons for each Size. 
+The Product Detail, Remix and Allocation views on their site will group the 3 products together and show separate Quantity and "Add to Cart" buttons for each Size. 
 
-In the cart, checkout and other places where individual items are listed, the product's variation name (Size, in this case) will be displayed, along with it's value. For example:
+In product lists, the cart, checkout and other places where individual items are listed, the product's variation name (Size, in this case) will be displayed, along with it's value. For example:
 
 2019 Cabernet Sauvignon 
 Size: 375ml
