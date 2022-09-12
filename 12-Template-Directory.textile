@@ -27,7 +27,7 @@ Modified 2/25/20: new cancel link href value|12/9/19|*|
 |"AllocationCart__Product":https://cdn.ecellar-rw.com/1/docs/account/AllocationCart__Product.html
 Modified 2/17/22: improved Sold Out support
 Modified 9/12/22: added support for Variants|12/9/19|*|
-|"AllocationCart__Product__Variant":https://cdn.ecellar-rw.com/1/docs/account/AllocationCart__Product__Variant.html|9/12/22|*|
+|"AllocationCart__Product__Variant":https://cdn.ecellar-rw.com/1/docs/account/AllocationCart__Product__Variant.html|9/12/22||
 |"AllocationUnavailable":https://cdn.ecellar-rw.com/1/docs/account/AllocationUnavailable.html|12/9/19||
 |"CancelReservation":https://cdn.ecellar-rw.com/1/docs/account/CancelReservation.html|8/3/21||
 |"CancelReservationComplete":https://cdn.ecellar-rw.com/1/docs/account/CancelReservationComplete.html|8/3/21||
@@ -279,8 +279,8 @@ These are used to render products and categories.
 Modified 3/24/21: new restricted state message
 Modified 6/30/22: accessibility enhancement
 Modified 9/12/22: added support for Variants||*|
-|"CategoryNotFound":https://cdn.ecellar-rw.com/1/docs/products/CategoryNotFound.html|9/12/22|*|
-|"ProductDetail__Variant":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail__Variant.html|9/12/22|*|
+|"CategoryNotFound":https://cdn.ecellar-rw.com/1/docs/products/CategoryNotFound.html|9/12/22||
+|"ProductDetail__Variant":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail__Variant.html|9/12/22||
 |"CategoryDetailList":https://cdn.ecellar-rw.com/1/docs/products/CategoryDetailList.html|||
 |"CategoryDetailList__Category":https://cdn.ecellar-rw.com/1/docs/products/CategoryDetailList__Category.html|||
 |"CategoryWithProducts":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts.html||*|
@@ -294,7 +294,7 @@ Modified 3/24/21: new restricted state message
 Modified 6/30/22: accessibility enhancement
 Modified 9/12/22: added support for Variants||*|
 |"ProductDetail__Option":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail__Option.html|||
-|"ProductNotFound":https://cdn.ecellar-rw.com/1/docs/products/ProductNotFound.html|9/12/22|*|
+|"ProductNotFound":https://cdn.ecellar-rw.com/1/docs/products/ProductNotFound.html|9/12/22||
 |"ProductSearch":https://cdn.ecellar-rw.com/1/docs/products/ProductSearch.html|8/1/22||
 |"ProductSearch__Category_Option":https://cdn.ecellar-rw.com/1/docs/products/ProductSearch__Category_Option.html|8/1/22||
 |"ProductSearch__NoResult":https://cdn.ecellar-rw.com/1/docs/products/ProductSearch__NoResult.html|8/1/22||
