@@ -81,7 +81,9 @@ Modified 3/24/21: removed invalid country message||*|
 |"EditShippingAddress":https://cdn.ecellar-rw.com/1/docs/account/EditShippingAddress.html
 Modified 3/24/21: removed invalid country and invalid state messages||*|
 |"OrderDetail":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail.html
-Modified 4/27/20: clearer payment info||*|
+Modified 4/27/20: clearer payment info
+Modified 10/19/22: added support for order fees||*|
+|"OrderDetail__Fee":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Fee.html|10/19/22||
 |"OrderDetail__Payment__CC":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Payment__CC.html
 Modified 4/27/20: clearer payment info||*|
 |"OrderDetail__Payment__Cash":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Payment__Cash.html
@@ -118,10 +120,12 @@ Modified 9/12/22: added support for Variants|3/3/19|*|
 |"Remixes__ClubEvent__Pickup":https://cdn.ecellar-rw.com/1/docs/account/Remixes__ClubEvent__Pickup.html|3/3/19|*|
 |"Remixes__ClubEvent__Shipment":https://cdn.ecellar-rw.com/1/docs/account/Remixes__ClubEvent__Shipment.html|3/3/19|*|
 |"RemixReview":https://cdn.ecellar-rw.com/1/docs/account/RemixReview.html
-Modified 6/27/22: now shows discount names|3/3/19|*|
+Modified 6/27/22: now shows discount names
+Modified 10/19/22: added support for order fees|3/3/19|*|
 |"RemixReview__CartItem":https://cdn.ecellar-rw.com/1/docs/account/RemixReview__CartItem.html
 Modified 6/27/22: support for product custom css class
 Modified 9/12/22: added support for Variants|3/3/19|*|
+|"RemixReview__Fee":https://cdn.ecellar-rw.com/1/docs/account/RemixReview__Fee.html|10/19/22||
 |"RemixReview__ShipMethodOption":https://cdn.ecellar-rw.com/1/docs/account/RemixReview__ShipMethodOption.html|3/3/19||
 |"RemixThankYou":https://cdn.ecellar-rw.com/1/docs/account/RemixThankYou.html|3/3/19|*|
 |"ReplacePaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/ReplacePaymentMethod.html||*|
@@ -215,11 +219,13 @@ Modified 12/9/19: new allocation sections
 Modified 2/25/20: 
 - new allocation link href value
 - changes to cart items CHANGE link
-Modified 6/27/22: now shows discount names||*|
+Modified 6/27/22: now shows discount names
+Modified 10/19/22: added support for order fees||*|
 |"OrderReview__CartItem":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem.html
 Modified 9/12/22: added support for Variants||*|
 |"OrderReview__CartItem__Allocated":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem__Allocated.html
 Modified 9/12/22: added support for Variants|12/9/19|*|
+|"OrderReview__Fee":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__Fee.html|10/19/22||
 |"OrderReview__ShipMethodOption":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__ShipMethodOption.html|||
 |"ReplacePaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/ReplacePaymentMethod.html||*|
 |"SelectPaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPaymentMethod.html||*|
