@@ -1,3 +1,29 @@
+h2. New Order Fees Support
+
+__Released 10/19/2022__
+
+We have added support for charging additional fees, such as the Colorado Retail Delivery Fee, when orders are placed. If your client turns a fee on, and the fee applies to a customer's cart, they will see the fee in the subtotals area of their order.
+
+If you have forked any of the templates listed below, you must compare your forked version to the current default version and add any missing fee-related elements. Until you do so, customers will not see the fees, but will be charged for them when their order is submitted.
+
+*Account*
+"OrderDetail.html":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail.html
+"RemixReview.html":https://cdn.ecellar-rw.com/1/docs/account/RemixReview.html
+
+*Checkout*
+"OrderReview.html":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview.html
+
+These new templates have also been added:
+
+*Account*
+"OrderDetail__Fee.html":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Fee.html
+"RemixReview__Fee.html":https://cdn.ecellar-rw.com/1/docs/account/RemixReview__Fee.html
+
+*Checkout*
+"OrderReview__Fee.html":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__Fee.html
+
+Updated and New templates are marked with the 10/19/22 date in the [[12 Template Directory]].
+
 h2. New Product Variants Functionality
 
 __Released 9/12/2022__
