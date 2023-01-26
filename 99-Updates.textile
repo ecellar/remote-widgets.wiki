@@ -32,7 +32,7 @@ h3. These templates have been updated
 "ProductDetail.html":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail.html
 "ProductDetail__Variant.html":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail__Variant.html
 
-The updated product templates also include a new "status_maxed_out" message element that will appear instead of the quantity and "Add To Cart" buttons when the max quantity is already in the cart.
+The updated product templates also include a new "status_maxed_out" message element that will appear instead of the Quantity and "Add To Cart" buttons when the max quantity is already in the cart.
 
 IMPORTANT: our default set of templates will automatically the new enhancements. If you have forked any of the templates listed above, and you wish to display these enhancements, you will need to compare your forked templates to our updated templates and add all of the new enhancement-related HTML elements to your forked templates.
 
