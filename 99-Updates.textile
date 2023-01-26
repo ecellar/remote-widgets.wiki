@@ -1,3 +1,49 @@
+h2. Product Variants Enhancements
+
+__Released 1/23/23__
+
+We've added some enhancements for Product Variants:
+
+1. Variant options are now shown in the "products" list view
+2. Variant options are now shown in the "categorieslist" view
+3. Sidekick now shows hint for variants in cart
+
+In the list views, products that have variants will show a "Select Options" button instead of the Quantity dropdown and Add To Cart button. Clicking/tapping on the button reveals a div that shows:
+
+- A list of the available variants for the product, with a quantity dropdown for each one
+- "Cancel" and "Add To Cart" buttons
+
+Users may select the quantity for any variant(s), then click "Add To Cart" to add their selection(s) to their cart. If enabled, the Sidekick will appear, showing information pertaining to the added variants. The options div will close automatically.
+
+h3. These templates have been added
+
+*Products*
+"CategoriesList__Variant.html":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList__Variant.html
+"CategoryWithProducts__Variant.html":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts__Variant.html
+
+h3. These templates have been updated
+
+*Cart*
+"AddedToCart.html":https://cdn.ecellar-rw.com/1/docs/cart/AddedToCart.html
+
+*Products*
+"CategoriesList__Product.html":https://cdn.ecellar-rw.com/1/docs/products/CategoriesList__Product.html
+"CategoryWithProducts__Product.html":https://cdn.ecellar-rw.com/1/docs/products/CategoryWithProducts__Product.html
+"ProductDetail.html":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail.html
+"ProductDetail__Variant.html":https://cdn.ecellar-rw.com/1/docs/products/ProductDetail__Variant.html
+
+The updated product templates also include a new "status_maxed_out" message element that will appear instead of the quantity and "Add To Cart" buttons when the max quantity is already in the cart.
+
+IMPORTANT: our default set of templates will automatically the new enhancements. If you have forked any of the templates listed above, and you wish to display these enhancements, you will need to compare your forked templates to our updated templates and add all of the new enhancement-related HTML elements to your forked templates.
+
+h3. New CSS
+
+New CSS classes have been added to our default theme. The new classes can be seen in two places in our source file, labeled with:
+
+/* === PRODUCT VARIANTS UPDATE === */
+
+Note: if you are not loading our default theme in your site, you will need the new classes to format the enhanced functionality.
+
 h2. New Order Fees Support
 
 __Released 10/19/2022__
