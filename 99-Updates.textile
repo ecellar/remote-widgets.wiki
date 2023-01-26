@@ -38,9 +38,9 @@ IMPORTANT: our default set of templates will automatically the new enhancements.
 
 h3. New CSS
 
-New CSS classes have been added to our default theme. The new classes can be seen in two places in our source file, labeled with:
+New CSS classes have been added to our default theme. The new classes can be seen in two places in our "source file":https://cdn.ecellar-rw.com/1/docs/css/ecp-theme.css, labeled with:
 
-/* === PRODUCT VARIANTS UPDATE === */
+pre. /* === PRODUCT VARIANTS UPDATE === */
 
 Note: if you are not loading our default theme in your site, you will need the new classes to format the enhanced functionality.
 
