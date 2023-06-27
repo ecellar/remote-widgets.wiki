@@ -1,5 +1,21 @@
 h2. Product Variants Enhancements
 
+__Released 7/5/23__
+
+Implemented Google Analytics 4 recommended events directly (via gtag) and through Google Tag Manager.
+
+h3. These have been added to the "stats" within the [[Initialization Options]]
+
+bc. epubOptions = {
+  stats: {ga4gtag: true}
+}
+
+bc. epubOptions = {
+  stats: {ga4gtm: true}
+}
+
+Documentation for configuring Google Analytics and Google Tag Manager have been updated: [[Reporting Analytical Statistics]]. 
+
 __Released 1/23/23__
 
 We've added some enhancements for Product Variants:

@@ -195,11 +195,12 @@ h3. stats: @<object>@
 Example:
 
 bc. {
-  gtm: true,
+  ga4gtag: true,
+  ga4gtm: true,
   fbq: true
 }
 
-Defaults to false for all, directs the SPA to provide advanced consumer behavior statistics to Google Analytics and/or Facebook Pixel. There are additional setup steps to take within Google Analytics and Google Tag Manager. Read about them here: [[Reporting Analytical Statistics]]. 
+Defaults to false for all, directs the SPA to provide advanced consumer behavior statistics to Google Analytics 4 and/or Facebook Pixel. You should use only 1 type of Google Analytics integration. There are additional setup steps to take within Google Analytics and Google Tag Manager. Read about them here: [[Reporting Analytical Statistics]]. 
 
 
 h2. Development settings

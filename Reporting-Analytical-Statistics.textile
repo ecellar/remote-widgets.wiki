@@ -1,22 +1,301 @@
-The eCellar Designer Widget system is capable of providing robust consumer interaction data to Google Analytics and/or Facebook Pixel to help you see and understand your consumer behavior. 
+The eCellar Designer Widget system is capable of providing robust consumer interaction data to Google Analytics 4 and/or Facebook Pixel to help you see and understand your consumer behavior. 
 
-It is straight-forward to enable these in your [[Initialization Options]] by including a stats object.
+It is straight-forward to enable these in your [[Initialization Options]] by including a stats object, though some additional configuration is recommended in Google Analytics and required for Google Tag Manager.
 
 bc. epubOptions = {
   APIKey: 'XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX',
   pathRoot: '/shop/',
-  stats: {gtm: true}
+  stats: {ga4gtag: true}
 }
 
-bq. The example above instructs Designer Widgets to provide data to Google Tag Manager for use by Google Analytics. This is the modern way of implementing Google Analytics, we also support the older way with *ga: true*. You should only use ONE of these for sending data to Google Analytics. Facebook pixel is enabled with *fbq: true*. While it may be possible to map data from Google Tag Manager into Facebook Pixel, we are not able to help you configure GTM for that.
+bq. The example above instructs Designer Widgets to provide data to Google Analytics 4 using a simple Google Tag (not Google Tag Manager). This is the modern, simple, way of implementing Google Analytics 4. We also support passing data through Google Tag Manager with *ga4gtm: true*. You should only use ONE of these for sending data to Google Analytics 4. Facebook pixel is enabled with *fbq: true*. While it may be possible to map data from Google Tag Manager into Facebook Pixel, we are not able to help you configure GTM for that. The legacy Google Analytics integrations remain with documentation below, please note these are now *Deprecated and no longer supported*.
+
 
 h2. Prerequisites 
 
-You have already installed the base tracking code on all Designer Widget enabled pages to collect page view statistics. Confirm page view statistics are appearing in your destination (Google Analytics / Facebook Pixel). 
+You have already installed the base tracking code on all Designer Widget enabled pages to collect page view statistics. Confirm page view statistics are appearing in your destination (Google Analytics 4 / Facebook Pixel). 
 
-h2. Google Analytics via Google Tag Manager
 
-You should already have page view statistics showing in Google Analytics. To get even more information from your DW installation enable additional events by adjusting the DW config to include *{stats: gtm: true}*.
+h2. Section Links
+
+* "Google Analytics 4 stand alone":#google-analytics-4-stand-alone
+* "Google Analytics 4 via Google Tag Manager":#google-analytics-4-via-google-tag-manager
+* "Facebook Pixel":#facebook-pixel
+* "&#40;Deprecated&#41; Google Analytics via Google Tag Manager":#deprecated-google-analytics-via-google-tag-manager
+* "&#40;Deprecated&#41; Google Analytics stand alone":#deprecated-google-analytics
+
+
+h2. Google Analytics 4 Stand Alone
+
+You should already have page view statistics showing for your Google Analytics 4 property. To get even more information from your DW installation enable additional events by adjusting the DW config to include *{stats: ga4gtag: true}*.
+
+bc. epubOptions = {
+  APIKey: 'XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX',
+  pathRoot: '/shop/',
+  stats: {ga4gtag: true}
+}
+
+The google tracking code on your website should look like this:
+
+bc. <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+
+To receive "page view" statistics for dynamic page changes within Designer Widgets, confirm the Data Stream for your Website is configured to enable "Enhanced Measurement" -> "Page Views" ->  "Page changes based on browser history events". Find this setting in the "Admin" within Google Analytics.
+!uploads/ga4/001_-_GA4_Admin_-_Web_Stream_Enhanced_Measurment.png(Google Analytics 4 Setup - Enhanced Measurement)!
+
+To track "Create Account", "Join List" and "Join Club" events as "Conversions", find or create an Event named "sign_up" and toggle that to enable it as a Conversion metric.
+!uploads/ga4/002_-_GA4_Admin_-_Events_-_Mark_sign_up_as_Conversion.png(Google Analytics 4 Setup - sign_up Event)!
+
+Designer Widgets will now report the following information via recommended GA4 events:
+
+* Cart Add / Remove / Update (with product sku, quantity and name)
+* Product Impressions (with product category, sku, name, price and position)
+* Product Detail Impressions (with product sku, name and price)
+* Checkout Start (with product sku, quantity, name and price)
+* Checkout Steps (Delivery and Payment Method)
+* Checkout Complete (with total, tax, shipping, and product sku, quantity, name and price)
+* Dynamic "page" view changes
+
+Additionally, the following will be reported via sign_up events
+
+* Account Created
+* Join List Completed
+* Wine Club Join Completed (with tier name)
+
+You may see some of the statistics immediately in the real time reporting, though some things are delayed (in Google Analytics) by up to 24 hours. 
+
+
+h2. Google Analytics 4 via Google Tag Manager
+
+You should already have page view statistics showing for your Google Analytics 4 property. To get even more information from your DW installation you'll need to enable additional events by adjusting the DW config to include *{stats: ga4gtm: true}* as well as perform some additional configuration in both Google Analytics and Google Tag Manger.
+
+bc. epubOptions = {
+  APIKey: 'XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX',
+  pathRoot: '/shop/',
+  stats: {ga4gtm: true}
+}
+
+The google tracking code on your website should look like this:
+
+bc.   <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-XXXXXXX');</script>
+
+
+*Begin by configuring the following within Google Analytics for your GA4 property:*
+
+To receive "page view" statistics for dynamic page changes within Designer Widgets, confirm the Data Stream for your Website is configured to enable "Enhanced Measurement" -> "Page Views" ->  "Page changes based on browser history events". Find this setting in the "Admin" within Google Analytics.
+!uploads/ga4/001_-_GA4_Admin_-_Web_Stream_Enhanced_Measurment.png(Google Analytics 4 Setup - Enhanced Measurement)!
+
+
+To track "Create Account", "Join List" and "Join Club" events as "Conversions", find or create an Event named "sign_up" and toggle that to enable it as a Conversion metric.
+!uploads/ga4/002_-_GA4_Admin_-_Events_-_Mark_sign_up_as_Conversion.png(Google Analytics 4 Setup - sign_up Event)!
+
+
+*Create the Variables, Triggers and Tags in Google Tag Manager*
+
+You'll need to create a Variable for each piece of data in the Google Analytics 4 recommended events so they can be passed through in the tags:
+
+* currency
+* value
+* items
+* item_list_name
+* shipping
+* tax
+* method
+
+Open Google Tag Manager and navigate to "Variables" display. Click the button to create a new "User-Defined Variable."
+!uploads/ga4/003_-_GTM_-_Variables_-_New_User_Defined_Variable.png(Google Tag Manager Variables - New User Defined Variable)!
+
+Name the User-Defined Variable "dlv - currency", choose type "Data Layer Variable" with name "currency" and save.
+!uploads/ga4/004_-_GTM_-_Variables_-_Currency.png(Google Tag Manager Variables - Currency Variable)!
+
+Repeat for the "value" variable.
+!uploads/ga4/005_-_GTM_-_Variables_-_Value.png(Google Tag Manager Variables - Value Variable)!
+
+Repeat for the "items" variable.
+!uploads/ga4/006_-_GTM_-_Variables_-_Items.png(Google Tag Manager Variables - Items Variable)!
+
+Repeat for the "item_list_name" variable.
+!uploads/ga4/007_-_GTM_-_Variables_-_item_list_name.png(Google Tag Manager Variables - Item List Name Variable)!
+
+Repeat for the "value" variable.
+!uploads/ga4/008_-_GTM_-_Variables_-_Shipping.png(Google Tag Manager Variables - Shipping Variable)!
+
+Repeat for the "value" variable.
+!uploads/ga4/009_-_GTM_-_Variables_-_Tax.png(Google Tag Manager Variables - Tax Variable)!
+
+Repeat for the "value" variable.
+!uploads/ga4/010_-_GTM_-_Variables_-_Method.png(Google Tag Manager Variables - Method Variable)!
+
+You should now have the following User-Defined Variables:
+!uploads/ga4/011_-_GTM_-_Variables_-_List_of_all_Variables.png(Google Tag Manager Variables - List of all Variables)!
+
+
+Next, you'll create Triggers for all the events you want to pass along to Google Analytics 4:
+
+* view_item_list
+* view_item
+* add_to_cart
+* remove_from_cart
+* begin_checkout
+* add_shipping_info
+* add_payment_info
+* purchase
+* sign_up
+
+Navigate to "Triggers" and click the "New" button.
+!uploads/ga4/012_-_GTM_-_Triggers_-_Create_New_Trigger.png(Google Tag Manager Triggers - Create New)!
+
+Name the Trigger "eCELLAR Event - List View" and choose "Custom Event" as the Trigger Type.
+!uploads/ga4/013_-_GTM_-_Triggers_-_List_View_Choose_Custom_Event.png(Google Tag Manager Triggers - Choose Custom Event Type)!
+
+Use event name "view_item_list" for all custom events and save.
+!uploads/ga4/014_-_GTM_-_Triggers_-_List_View_Event_Name.png(Google Tag Manager Triggers - view_item_list)!
+
+Repeat for "view_item" trigger.
+!uploads/ga4/015_-_GTM_-_Triggers_-_Item_View.png(Google Tag Manager Triggers - view_item)!
+
+Repeat for "add_to_cart" trigger.
+!uploads/ga4/016_-_GTM_-_Triggers_-_Add_to_Cart.png(Google Tag Manager Triggers - add_to_cart)!
+
+Repeat for "remove_from_cart" trigger.
+!uploads/ga4/017_-_GTM_-_Triggers_-_Remove_from_Cart.png(Google Tag Manager Triggers - remove_from_cart)!
+
+Repeat for "begin_checkout" trigger.
+!uploads/ga4/018_-_GTM_-_Triggers_-_Begin_Checkout.png(Google Tag Manager Triggers - begin_checkout)!
+
+Repeat for "add_shipping_info" trigger.
+!uploads/ga4/019_-_GTM_-_Triggers_-_Add_Shipping_Info.png(Google Tag Manager Triggers - add_shipping_info)!
+
+Repeat for "add_payment_info" trigger.
+!uploads/ga4/020_-_GTM_-_Triggers_-_Add_Payment_Info.png(Google Tag Manager Triggers - add_payment_info)!
+
+Repeat for "purchase" trigger.
+!uploads/ga4/021_-_GTM_-_Triggers_-_Purchase.png(Google Tag Manager Triggers - purchase)!
+
+Repeat for "sign_up" trigger.
+!uploads/ga4/022_-_GTM_-_Triggers_-_Signup.png(Google Tag Manager Triggers - sign_up)!
+
+You should now have the following Triggers:
+!uploads/ga4/023_-_GTM_-_Triggers_-_List_of_all_Triggers.png(Google Tag Manager Triggers - List of all Triggers)!
+
+
+Using the Variables and Triggers created above, you'll created Tags for each event you want to send to Google Analytics 4 with the appropriate data:
+
+* view_item_list
+* view_item
+* add_to_cart
+* remove_from_cart
+* begin_checkout
+* add_shipping_info
+* add_payment_info
+* purchase
+* sign_up
+
+Navigate to "Tags" and click the "New" button.
+!uploads/ga4/024_-_GTM_-_Tags_-_Create_New_Tag.png(Google Tag Manager Tags - Create New)!
+
+Name the Trigger "eCELLAR - List View" and choose "Google Analytics: GA4 Event" as the Tag Type.
+!uploads/ga4/025_-_GTM_-_Tags_-_Choose_GA4_Event_Tag_Type.png(Google Tag Manager Tags - Choose GA4 Event Type)!
+
+Select the Configuration Tag for your Google Analytics 4 property.
+!uploads/ga4/026_-_GTM_-_Tags_-_Select_GA4_Configuration_Tag.png(Google Tag Manager Tags - Choose GA4 configuration tag)!
+
+Add Event Parameters for "items" and "item_list_name" then check "Send Ecommerce Data" under More Settings.
+!uploads/ga4/027_-_GTM_-_Tags_-_List_View_Parameters.png(Google Tag Manager Tags - Set Event Parameters)!
+
+Add the List View trigger created earlier and save.
+!uploads/ga4/028_-_GTM_-_Tags_-_List_View_Trigger.png(Google Tag Manager Tags - Set Trigger)!
+
+Repeat for "view_item" using "items" parameter and appropriate Trigger.
+!uploads/ga4/029_-_GTM_-_Tags_-_View_Item.png(Google Tag Manager Tags - View Item)!
+
+Repeat for "add_to_cart" using "items", "currency" and "value" parameters and appropriate Trigger.
+!uploads/ga4/030_-_GTM_-_Tags_-_Add_to_Cart.png(Google Tag Manager Tags - Add to Cart)!
+
+Repeat for "remove_from_cart" using "items", "currency" and "value" parameters and appropriate Trigger.
+!uploads/ga4/031_-_GTM_-_Tags_-_Remove_from_Cart.png(Google Tag Manager Tags - Remove from Cart)!
+
+Repeat for "begin_checkout" using "items", "currency" and "value" parameters and appropriate Trigger.
+!uploads/ga4/032_-_GTM_-_Tags_-_Begin_Checkout.png(Google Tag Manager Tags - Begin Checkout)!
+
+Repeat for "add_shipping_info" using no parameters and no ecommerce data with the appropriate Trigger.
+!uploads/ga4/033_-_GTM_-_Tags_-_Add_Shipping_Info.png(Google Tag Manager Tags - Add Shipping Info)!
+
+Repeat for "add_payment_info" using no parameters and no ecommerce data with the appropriate Trigger.
+!uploads/ga4/034_-_GTM_-_Tags_-_Add_Payment_Info.png(Google Tag Manager Tags - Add Payment Info)!
+
+Repeat for "purchase" using "items", "currency", "shipping", "tax", and "value" parameters and appropriate Trigger.
+!uploads/ga4/035_-_GTM_-_Tags_-_Purchase.png(Google Tag Manager Tags - Purchase)!
+
+Repeat for "sign_up" using "method" parameter and appropriate Trigger.
+!uploads/ga4/036_-_GTM_-_Tags_-_Signup.png(Google Tag Manager Tags - Signup)!
+
+You should now have the following Tags:
+!uploads/ga4/037_-_GTM_-_Tags_-_List_of_all_Tags.png(Google Tag Manager Tags - List of all Tags)!
+
+
+h3. FINALLY, we can Preview, Submit, and PUBLISH the changes to our GTM Workspace.
+
+*Save*
+!uploads/GTM_Setup_-_Complete_-_SAVE.png(GTM - Save workspace changes)!
+
+*Publish*
+!uploads/GTM_Setup_-_Complete_-_PUBLISH.png(GTM - Publish workspace changes)!
+
+Designer Widgets will now report the following information via recommended GA4 events:
+
+* Cart Add / Remove / Update (with product sku, quantity and name)
+* Product Impressions (with product category, sku, name, price and position)
+* Product Detail Impressions (with product sku, name and price)
+* Checkout Start (with product sku, quantity, name and price)
+* Checkout Steps (Delivery and Payment Method)
+* Checkout Complete (with total, tax, shipping, and product sku, quantity, name and price)
+* Dynamic "page" view changes
+
+Additionally, the following will be reported via sign_up events
+
+* Account Created
+* Join List Completed
+* Wine Club Join Completed (with tier name)
+
+You may see some of the statistics immediately in the real time reporting, though some things are delayed (in Google Analytics) by up to 24 hours. 
+
+
+h2. Facebook Pixel
+
+You should already have page view statistics showing in Facebook Pixel, to get even more information from your DW installation enable additional events by adjusting the config for DW to include *{stats: fbq: true}*.
+
+bc. epubOptions = {
+  APIKey: 'XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX',
+  pathRoot: '/shop/',
+  stats: { fbq: true}
+}
+
+Designer Widgets will now report the following information via pixel standard events:
+
+* Cart Add / Remove / Update (with product sku and quantity)
+* Checkout Start (with product skus and quantities)
+* Checkout Complete (with total and product skus and quantities)
+* Account Created
+* Join List Completed
+* Wine Club Join Completed
+* Dynamic "page" view changes
+
+
+h2. DEPRECATED Google Analytics via Google Tag Manager
+
+*This is deprecated and no longer supported.* You should already have page view statistics showing in Google Analytics. To get even more information from your DW installation enable additional events by adjusting the DW config to include *{stats: gtm: true}*.
 
 bc. epubOptions = {
   APIKey: 'XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX',
@@ -156,9 +435,9 @@ Additionally, the following will be reported via custom events
 * Wine Club Join Completed (with tier name)
 
 
-h2. Google Analytics (the old way)
+h2. DEPRECATED Google Analytics
 
-You should already have page view statistics showing in Google Analytics, to get even more information from your DW installation enable additional events by adjusting the config for DW to include *{stats: ga: true}*.
+*This is deprecated and no longer supported.* You should already have page view statistics showing in Google Analytics, to get even more information from your DW installation enable additional events by adjusting the config for DW to include *{stats: ga: true}*.
 
 bc. epubOptions = {
   APIKey: 'XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX',
@@ -177,9 +456,6 @@ bc. <script>
   ga('require', 'ec');
   ga('send', 'pageview');
 </script>
-
-
-
 
 Additionally, the default settings in Google Analytics are to ignore ecommerce data. *It's critical to enable enhanced ecommerce statistics in Google Analytics.*  In Google Analytics select the correct account and view, then click _"Admin"_ (the cog menu icon) and open *"Ecommerce Settings"*. Enable both ecommerce and enhanced ecommerce reporting. While you're in here, configure the _checkout funnel steps_ as: *1 Delivery*, *2 Billing*, *3 Payment*, *4 Review*. 
 
@@ -233,23 +509,3 @@ Additionally, the following will be reported via custom events
 * Account Created
 * Join List Completed
 * Wine Club Join Completed (with tier name)
-
-h2. Facebook Pixel
-
-You should already have page view statistics showing in Facebook Pixel, to get even more information from your DW installation enable additional events by adjusting the config for DW to include *{stats: fbq: true}*.
-
-bc. epubOptions = {
-  APIKey: 'XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX',
-  pathRoot: '/shop/',
-  stats: { fbq: true}
-}
-
-Designer Widgets will now report the following information via pixel standard events:
-
-* Cart Add / Remove / Update (with product sku and quantity)
-* Checkout Start (with product skus and quantities)
-* Checkout Complete (with total and product skus and quantities)
-* Account Created
-* Join List Completed
-* Wine Club Join Completed
-* Dynamic "page" view changes
