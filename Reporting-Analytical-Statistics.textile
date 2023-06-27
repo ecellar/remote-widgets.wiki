@@ -8,7 +8,7 @@ bc. epubOptions = {
   stats: {ga4gtag: true}
 }
 
-bq. The example above instructs Designer Widgets to provide data to Google Analytics 4 using a simple Google Tag (not Google Tag Manager). This is the modern, simple, way of implementing Google Analytics 4. We also support passing data through Google Tag Manager with *ga4gtm: true*. You should only use ONE of these for sending data to Google Analytics 4. Facebook pixel is enabled with *fbq: true*. While it may be possible to map data from Google Tag Manager into Facebook Pixel, we are not able to help you configure GTM for that. The legacy Google Analytics integrations remain with documentation below, please note these are now *Deprecated and no longer supported*.
+bq. The example above instructs Designer Widgets to provide data to Google Analytics 4 using a simple Google Tag (not Google Tag Manager). This is the modern, simple, way of implementing Google Analytics 4. We also support passing data through Google Tag Manager with *ga4gtm: true*. You should only use ONE of these for sending data to Google Analytics 4. Facebook pixel is enabled with *fbq: true*. While it may be possible to map data from Google Tag Manager into Facebook Pixel, we are not able to help you configure GTM for that. The legacy Google Analytics integrations remain with documentation below, please note these are now *deprecated and no longer supported*.
 
 
 h2. Prerequisites 
@@ -27,15 +27,7 @@ h2. Section Links
 
 h2. Google Analytics 4 Stand Alone
 
-You should already have page view statistics showing for your Google Analytics 4 property. To get even more information from your DW installation enable additional events by adjusting the DW config to include *{stats: ga4gtag: true}*.
-
-bc. epubOptions = {
-  APIKey: 'XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX',
-  pathRoot: '/shop/',
-  stats: {ga4gtag: true}
-}
-
-The google tracking code on your website should look like this:
+You should already have page view statistics showing for your Google Analytics 4 property. The google tracking code on your website should look like this:
 
 bc. <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
   <script>
@@ -43,8 +35,16 @@ bc. <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
 
-    gtag('config', 'G-XXXXXXXXXX');
+bc.    gtag('config', 'G-XXXXXXXXXX');
   </script>
+
+To get even more information from your DW installation enable additional events by adjusting the DW config to include *{stats: ga4gtag: true}*.
+
+bc. epubOptions = {
+  APIKey: 'XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX',
+  pathRoot: '/shop/',
+  stats: {ga4gtag: true}
+}
 
 To receive "page view" statistics for dynamic page changes within Designer Widgets, confirm the Data Stream for your Website is configured to enable "Enhanced Measurement" -> "Page Views" ->  "Page changes based on browser history events". Find this setting in the "Admin" within Google Analytics.
 !uploads/ga4/001_-_GA4_Admin_-_Web_Stream_Enhanced_Measurment.png(Google Analytics 4 Setup - Enhanced Measurement)!
@@ -61,9 +61,6 @@ Designer Widgets will now report the following information via recommended GA4 e
 * Checkout Steps (Delivery and Payment Method)
 * Checkout Complete (with total, tax, shipping, and product sku, quantity, name and price)
 * Dynamic "page" view changes
-
-Additionally, the following will be reported via sign_up events
-
 * Account Created
 * Join List Completed
 * Wine Club Join Completed (with tier name)
@@ -73,15 +70,7 @@ You may see some of the statistics immediately in the real time reporting, thoug
 
 h2. Google Analytics 4 via Google Tag Manager
 
-You should already have page view statistics showing for your Google Analytics 4 property. To get even more information from your DW installation you'll need to enable additional events by adjusting the DW config to include *{stats: ga4gtm: true}* as well as perform some additional configuration in both Google Analytics and Google Tag Manger.
-
-bc. epubOptions = {
-  APIKey: 'XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX',
-  pathRoot: '/shop/',
-  stats: {ga4gtm: true}
-}
-
-The google tracking code on your website should look like this:
+You should already have page view statistics showing for your Google Analytics 4 property. The google tracking code on your website should look like this:
 
 bc.   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -90,6 +79,13 @@ bc.   <!-- Google Tag Manager -->
   'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
   })(window,document,'script','dataLayer','GTM-XXXXXXX');</script>
 
+To get even more information from your DW installation you'll need to enable additional events by adjusting the DW config to include *{stats: ga4gtm: true}* as well as perform some necessary configuration in both Google Analytics and Google Tag Manger.
+
+bc. epubOptions = {
+  APIKey: 'XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX',
+  pathRoot: '/shop/',
+  stats: {ga4gtm: true}
+}
 
 *Begin by configuring the following within Google Analytics for your GA4 property:*
 
@@ -262,9 +258,6 @@ Designer Widgets will now report the following information via recommended GA4 e
 * Checkout Steps (Delivery and Payment Method)
 * Checkout Complete (with total, tax, shipping, and product sku, quantity, name and price)
 * Dynamic "page" view changes
-
-Additionally, the following will be reported via sign_up events
-
 * Account Created
 * Join List Completed
 * Wine Club Join Completed (with tier name)
