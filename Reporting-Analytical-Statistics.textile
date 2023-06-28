@@ -186,7 +186,7 @@ You should now have the following Triggers:
 !uploads/ga4/023_-_GTM_-_Triggers_-_List_of_all_Triggers.png(Google Tag Manager Triggers - List of all Triggers)!
 
 
-Using the Variables and Triggers created above, you'll created Tags for each event you want to send to Google Analytics 4 with the appropriate data:
+Using the Variables and Triggers created above, you'll create Tags for each event you want to send to Google Analytics 4 with the appropriate data:
 
 * view_item_list
 * view_item
