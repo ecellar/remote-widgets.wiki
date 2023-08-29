@@ -2,6 +2,16 @@ h2. New Gift Card and Reservation Functionality
 
 __Released 9/5/23__
 
+We have added new functionality to support:
+
+1. Purchasing physical and virtual giftcards in the General Store.
+2. Paying with a giftcard through the Main Checkout.
+3. Creating an order when placing a Reservation.
+
+The gift card functionality requires your client to have the Gift Card module turned on (by our support team).
+
+The reservation order creation functionality requires your client to configure their reservations for placing orders.
+
 h3. Updated templates
 
 *Account*
