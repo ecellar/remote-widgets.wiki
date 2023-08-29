@@ -61,9 +61,11 @@ Modified 11/4/19: new club join link.
 Modified 12/9/19: new allocation message and link
 Modified 2/25/20: new allocation link href value
 Modified 4/27/20: new declined orders message and link
-Modified 6/7/22: new link to change email address|||
+Modified 6/7/22: new link to change email address
+Modified 9/5/23: new link to check giftcard balance|||
 |"DeclinedOrders":https://cdn.ecellar-rw.com/1/docs/account/DeclinedOrders.html|4/27/20||
-|"DeclinedOrders__Order":https://cdn.ecellar-rw.com/1/docs/account/DeclinedOrders__Order.html|4/27/20||
+|"DeclinedOrders__Order":https://cdn.ecellar-rw.com/1/docs/account/DeclinedOrders__Order.html
+Modified 9/5/23: displays declined giftcard info|4/27/20||
 |"DeclinedOrders__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/DeclinedOrders__PaymentMethod.html|4/27/20||
 |"DeclinedOrdersThankYou":https://cdn.ecellar-rw.com/1/docs/account/DeclinedOrdersThankYou.html|4/27/20||
 |"DeepLink":https://cdn.ecellar-rw.com/1/docs/account/DeepLink.html|2/10/20||
@@ -92,7 +94,8 @@ Modified 4/27/20: clearer payment info||*|
 Modified 4/27/20: clearer payment info||*|
 |"OrderDetail__Payment__PO":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Payment__PO.html
 Modified 4/27/20: clearer payment info||*|
-|"OrderDetail__Product":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Product.html||*|
+|"OrderDetail__Product":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Product.html
+Modified 9/5/23: displays virtual giftcard info||*|
 |"OrderDetail__Product__Requested":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Product__Requested.html|12/9/19|*|
 |"OrderDetail__TrackingInfo":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__TrackingInfo.html|||
 |"OrderPay":https://cdn.ecellar-rw.com/1/docs/account/OrderPay.html|4/19/21||
@@ -200,7 +203,8 @@ These are used for the checkout process. If you customize any of these, be sure 
 |"CreateBillingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/CreateBillingAddress.html
 Modified 3/24/21: new copy shipping feature||*|
 |"CreatePaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/CreatePaymentMethod.html||*|
-|"CreateShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/CreateShippingAddress.html||*|
+|"CreateShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/CreateShippingAddress.html
+Modified 9/5/23: shows message when cart has virtual giftcard||*|
 |"DeletePaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/DeletePaymentMethod.html|||
 |"DeleteShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/DeleteShippingAddress.html|||
 |"EditBillingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/EditBillingAddress.html||*|
@@ -220,9 +224,11 @@ Modified 2/25/20:
 - new allocation link href value
 - changes to cart items CHANGE link
 Modified 6/27/22: now shows discount names
-Modified 10/19/22: added support for order fees||*|
+Modified 10/19/22: added support for order fees
+Modified 9/5/23: new giftcard payment section||*|
 |"OrderReview__CartItem":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem.html
-Modified 9/12/22: added support for Variants||*|
+Modified 9/12/22: added support for Variants
+Modified 9/5/23: shows virtual giftcard info||*|
 |"OrderReview__CartItem__Allocated":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem__Allocated.html
 Modified 9/12/22: added support for Variants|12/9/19|*|
 |"OrderReview__Fee":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__Fee.html|10/19/22||
@@ -232,7 +238,8 @@ Modified 9/12/22: added support for Variants|12/9/19|*|
 |"SelectPaymentMethod__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPaymentMethod__PaymentMethod.html||*|
 |"SelectPickupLocation":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPickupLocation.html||*|
 |"SelectPickupLocation__Location":https://cdn.ecellar-rw.com/1/docs/checkout/SelectPickupLocation__Location.html||*|
-|"SelectShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/SelectShippingAddress.html||*|
+|"SelectShippingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/SelectShippingAddress.html
+Modified 9/5/23: shows message when cart has virtual giftcard||*|
 |"SelectShippingAddress__Address":https://cdn.ecellar-rw.com/1/docs/checkout/SelectShippingAddress__Address.html
 Modified 2/10/20: new message for missing phone
 Modified 3/24/21: new invalid cart and invalid country messages||*|
@@ -314,7 +321,8 @@ These are used to render reservation related functionality.
 |_. Template|_.Date Added|_.ADA|
 |"CreatePaymentMethod":https://cdn.ecellar-rw.com/1/docs/reservation/CreatePaymentMethod.html|11/18/19|*|
 |"ReservationBook":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook.html
-Modified 8/3/21: added new questions|11/18/19|*|
+Modified 8/3/21: added new questions
+Modified 9/5/23: new sections for creating an order|11/18/19|*|
 |"ReservationBook__Contact":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__Contact.html|11/18/19|*|
 |"ReservationBook__PayMethod":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__PayMethod.html|11/18/19|*|
 |"ReservationBook__SelectPayMethod":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__SelectPayMethod.html|11/18/19|*|
