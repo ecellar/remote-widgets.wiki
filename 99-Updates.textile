@@ -18,6 +18,8 @@ h3. Updated templates
 *Reservation*
 "ReservationBook.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook.html
 
+IMPORTANT: Our default set of templates will automatically display the new enhancements. If you have forked any of the templates listed above, and you wish to display these enhancements, you will need to compare your forked templates to our updated templates and add all of the new enhancement-related HTML elements to your forked templates.
+
 h3. New templates
 
 *Account*
@@ -44,11 +46,17 @@ h3. New templates
 "ReservationBook__ReservationProduct__Variant.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__ReservationProduct__Variant.html
 "ReservationBook__Summary.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__Summary.html
 
+Updated and New templates are marked with the 9/5/23 date in the [[12 Template Directory]].
+
 h3. New CSS
+
+New CSS classes have been added to our default theme. The new classes can be seen in multiple places in our "source file":https://cdn.ecellar-rw.com/1/docs/css/ecp-theme.css, labeled with:
 
 pre. /* === GIFT CARDS RELEASE === */
 
 pre. /* === RSVP UPDATES RELEASE === */
+
+Note: if you are not loading our default theme in your site, you will need the new classes to format the enhanced functionality.
 
 h2. Google Analytics 4
 
