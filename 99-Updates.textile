@@ -8,7 +8,7 @@ We have added new functionality to support:
 2. Paying with a giftcard through the Main Checkout.
 3. Creating an order when placing a Reservation.
 
-The giftcard functionality requires your client to have the Gift Card module (turned on by our support team).
+The giftcard functionality requires your client to have the Gift Card module turned on by our support team.
 
 The reservation order creation functionality requires your client to configure their reservations for placing orders.
 
