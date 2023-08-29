@@ -1,3 +1,55 @@
+h2. New Gift Card and Reservation Functionality
+
+__Released 9/5/23__
+
+h3. Updated templates
+
+*Account*
+"Dashboard.html":https://cdn.ecellar-rw.com/1/docs/account/Dashboard.html
+"DeclinedOrders__Order.html":https://cdn.ecellar-rw.com/1/docs/account/DeclinedOrders__Order.html
+"OrderDetail__Product.html":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Product.html
+
+*Checkout*
+"CreateShippingAddress.html":https://cdn.ecellar-rw.com/1/docs/checkout/CreateShippingAddress.html
+"OrderReview.html":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview.html
+"OrderReview__CartItem.html":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem.html
+"SelectShippingAddress.html":https://cdn.ecellar-rw.com/1/docs/checkout/SelectShippingAddress.html
+
+*Reservation*
+"ReservationBook.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook.html
+
+h3. New templates
+
+*Account*
+"GiftCardSearch.html":https://cdn.ecellar-rw.com/1/docs/account/GiftCardSearch.html
+"GiftCardSearchResults.html":https://cdn.ecellar-rw.com/1/docs/account/GiftCardSearchResults.html
+"GiftCardSearchResults__LedgerEntry.html":https://cdn.ecellar-rw.com/1/docs/account/GiftCardSearchResults__LedgerEntry.html
+"OrderDetail__Product__VirtualGiftCardRecipient.html":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Product__VirtualGiftCardRecipient.html
+
+*Checkout*
+"CustomizeVirtualGiftCards.html":https://cdn.ecellar-rw.com/1/docs/checkout/CustomizeVirtualGiftCards.html
+"CustomizeVirtualGiftCards__GiftCard.html":https://cdn.ecellar-rw.com/1/docs/checkout/CustomizeVirtualGiftCards__GiftCard.html
+"CustomizeVirtualGiftCards__GiftCard__Recipient.html":https://cdn.ecellar-rw.com/1/docs/checkout/CustomizeVirtualGiftCards__GiftCard__Recipient.html
+"OrderReview__CartItem__VirtualGiftCardRecipient.html":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem__VirtualGiftCardRecipient.html
+
+*Reservation*
+"ReservationBook__DiscountName.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__DiscountName.html
+"ReservationBook__Fee.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__Fee.html
+"ReservationBook__OptionalProduct.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__OptionalProduct.html
+"ReservationBook__OptionalProduct__Variant.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__OptionalProduct__Variant.html
+"ReservationBook__Product.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__Product.html
+"ReservationBook__Product__Option.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__Product__Option.html
+"ReservationBook__Product__Variant.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__Product__Variant.html
+"ReservationBook__ReservationProduct.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__ReservationProduct.html
+"ReservationBook__ReservationProduct__Variant.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__ReservationProduct__Variant.html
+"ReservationBook__Summary.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__Summary.html
+
+h3. New CSS
+
+pre. /* === GIFT CARDS RELEASE === */
+
+pre. /* === RSVP UPDATES RELEASE === */
+
 h2. Google Analytics 4
 
 __Released 7/5/23__
