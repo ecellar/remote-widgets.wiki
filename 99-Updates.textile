@@ -1,3 +1,73 @@
+h2. New Gift Card and Reservation Functionality
+
+__Released 9/5/23__
+
+We have added new functionality to support:
+
+1. Purchasing physical and virtual giftcards in the General Store.
+2. Paying with a giftcard through the Main Checkout.
+3. Creating an order when placing a Reservation.
+
+The giftcard functionality requires your client to have the Gift Card module turned on by our support team.
+
+The reservation order creation functionality requires your client to configure their reservations for placing orders.
+
+h3. Updated templates
+
+*Account*
+"Dashboard.html":https://cdn.ecellar-rw.com/1/docs/account/Dashboard.html
+"DeclinedOrders__Order.html":https://cdn.ecellar-rw.com/1/docs/account/DeclinedOrders__Order.html
+"OrderDetail__Product.html":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Product.html
+
+*Checkout*
+"CreateShippingAddress.html":https://cdn.ecellar-rw.com/1/docs/checkout/CreateShippingAddress.html
+"OrderReview.html":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview.html
+"OrderReview__CartItem.html":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem.html
+"SelectShippingAddress.html":https://cdn.ecellar-rw.com/1/docs/checkout/SelectShippingAddress.html
+
+*Reservation*
+"ReservationBook.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook.html
+
+IMPORTANT: Our default set of templates will automatically display the new enhancements. If you have forked any of the templates listed above, and you wish to display these enhancements, you will need to compare your forked templates to our updated templates and add all of the new enhancement-related HTML elements to your forked templates.
+
+h3. New templates
+
+*Account*
+"GiftCardSearch.html":https://cdn.ecellar-rw.com/1/docs/account/GiftCardSearch.html
+"GiftCardSearchResults.html":https://cdn.ecellar-rw.com/1/docs/account/GiftCardSearchResults.html
+"GiftCardSearchResults__LedgerEntry.html":https://cdn.ecellar-rw.com/1/docs/account/GiftCardSearchResults__LedgerEntry.html
+"OrderDetail__Product__VirtualGiftCardRecipient.html":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Product__VirtualGiftCardRecipient.html
+
+*Checkout*
+"CustomizeVirtualGiftCards.html":https://cdn.ecellar-rw.com/1/docs/checkout/CustomizeVirtualGiftCards.html
+"CustomizeVirtualGiftCards__GiftCard.html":https://cdn.ecellar-rw.com/1/docs/checkout/CustomizeVirtualGiftCards__GiftCard.html
+"CustomizeVirtualGiftCards__GiftCard__Recipient.html":https://cdn.ecellar-rw.com/1/docs/checkout/CustomizeVirtualGiftCards__GiftCard__Recipient.html
+"OrderReview__CartItem__VirtualGiftCardRecipient.html":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem__VirtualGiftCardRecipient.html
+
+*Reservation*
+"ReservationBook__DiscountName.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__DiscountName.html
+"ReservationBook__Fee.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__Fee.html
+"ReservationBook__OptionalProduct.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__OptionalProduct.html
+"ReservationBook__OptionalProduct__Variant.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__OptionalProduct__Variant.html
+"ReservationBook__Product.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__Product.html
+"ReservationBook__Product__Option.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__Product__Option.html
+"ReservationBook__Product__Variant.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__Product__Variant.html
+"ReservationBook__ReservationProduct.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__ReservationProduct.html
+"ReservationBook__ReservationProduct__Variant.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__ReservationProduct__Variant.html
+"ReservationBook__Summary.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__Summary.html
+
+Updated and New templates are marked with the 9/5/23 date in the [[12 Template Directory]].
+
+h3. New CSS
+
+New CSS classes have been added to our default theme. The new classes can be seen in multiple places in our "source file":https://cdn.ecellar-rw.com/1/docs/css/ecp-theme.css, labeled with:
+
+pre. /* === GIFT CARDS RELEASE === */
+
+pre. /* === RSVP UPDATES RELEASE === */
+
+IMPORTANT: if you are not loading our default theme in your site, you will need the new classes to format the enhanced functionality.
+
 h2. Google Analytics 4
 
 __Released 7/5/23__
