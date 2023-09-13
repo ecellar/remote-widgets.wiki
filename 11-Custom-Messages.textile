@@ -120,11 +120,11 @@ bc. {
 
 After creating your JSON, you have 2 options:
 
-A. Pass the JSON to your @addTemplates@ option as one of its array items.
+A. Pass the JSON to your @addMessages@ option as one of its array items.
 
 or
 
-B. Save the JSON as a .json file, upload it to your site and pass the file's URL to @addTemplates as one of it's array items.
+B. Save the JSON as a .json file, upload it to your site and pass the file's URL to @addMessages@ as one of it's array items.
 
 Or you can do both: it's up to you. Do whatever works best for you. If you are only customizing a few messages, or testing some individual wording changes, you may want to pass a JSON object. If you have a lot of custom messages, you may find that it's best to put them in one or more .json files.
 
