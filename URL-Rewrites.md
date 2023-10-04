@@ -1,1 +1,0 @@
-Contact our support team for information about using URL Rewrites with WordPress or any other platform that supports them.

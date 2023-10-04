@@ -1,0 +1,7 @@
+Please see this "Designer Widgets Forum post":https://rw-forum.ecellar1.com/t/80wrxk/using-different-urls-for-the-widgets#m1hq0x6 about using URL Rewrites with WordPress:
+
+Note: if you decide to use rewrites, you MUST:
+
+1. Let eCELLAR Support know the rewrite URLs for your "Site Settings":https://github.com/ecellar/remote-widgets/wiki/03-Site-Settings.
+
+2. Realize that, if you switch an existing site to rewrites, links that used to include query strings will no longer work.
