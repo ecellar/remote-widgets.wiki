@@ -6,6 +6,7 @@ Your client will have access to the eCellar ACP (Admin Control Panel), where the
 
 The following areas of setup are explained below:
 
+# Web Store Settings
 # Products
 # Site Map
 # Campaigns
@@ -14,6 +15,23 @@ The following areas of setup are explained below:
 # Allocation
 
 You will also need to provide some URLs to the eCellar support team both during your development cycle and before you go live with your site. Please see the [[03 Site Settings]] page for more information.
+
+h2. Web Store Settings
+
+The following is a list of the available settings with descriptions about their use:
+
+*New Customer Type*: used for consumers that are not currently logged in and for any accounts created without joining the club.
+*New Customer Source*: used for any accounts created without joining the club.
+*New Customer Allocation Tier*: used for all newly created accounts.
+*Allow Promo Codes*: allows consumer to enter coupon code during checkout.
+*Allow Gift Card Payments*: allows consumer to pay with gift card for web and allocation orders during checkout. Also allows consumer to check balance in my account.
+*Allow Delayed Ship Option*: allows consumer to pick future ship date during checkout.
+*Allow International Shipping*: allows international (Not US/Canada) orders to be placed without tax/shipping calculated. 
+*Allow Will Call Date*: allows consumer to specify a pickup date during checkout.
+*Enable Product Auto Suggest*: enables product suggestion in the added-to-cart side kick.
+*Enable Card Updater*: enables a workflow in my account for the consumer to update the card for any declined orders.
+
+See the [[99 Updates#express-checkout-sidekick-and-more]] page for information about the sidekick.
 
 h2. Products
 
@@ -101,7 +119,7 @@ Each customer type has it's own set of "Can Buy" options for the product. Each o
 
 If "Available" is selected, the Designer Widgets will show the product's "Add to Cart" button and accompanying quantity dropdown. If any other option is selected, the corresponding message is shown instead. 
 
-The messages can be customized using [[11 Custom Messages]].
+The messages can be customized using [[11 Custom Messages]]. Consumers who are not logged in will be assumed to be the "New Customer Type" assigned in the Administrative Control Panel Web Store Settings. This is the customer type assigned when a consumer creates an account without joining the a club.
 
 h4. Notes
 
@@ -210,7 +228,6 @@ Fields that are visible to site visitors are:
 *Public Name*: the name of the reservation type.
 *Location*: the physical address for the visit.
 *Slug*: used in SPA URLs.
-*Sort Order*: position for the reservation type in lists.
 *Description*: full description, HTML is allowed.
 *Min Party Size*: minimum number of guests required for a reservation.
 *Max Party Size*: maximum number of guests allowed for a reservation.
@@ -258,7 +275,7 @@ Note: Allocation Tier names are not displayed in the Designer Widgets.
 
 *An Allocation Event is comprised of two fundamental things:*
 
-1. Event-specific information like event name, start/end date, description, etc.
+1. Event-specific information like event name, start/end date, allowed ship dates, description, etc.
 
 2. Tier-specific product allocations. For example, Tier 1 may be able to purchase up to 2 each of 3 specific Cabernet Sauvignons and Tier 2 may be able to purchase up to 6 each of the same Cabernet's, plus 2 additional wines.
 

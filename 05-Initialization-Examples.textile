@@ -13,14 +13,14 @@ bc. epubOptions = {
   pathRoot: '/shop/'
 }
 
-h2. Basic with caching off
+h2. Basic with cache prevention value 
 
-By default, the SPA caches certains kinds of data, such as product lists, to speed up the performance of the system. You may find it handy to turn caching off during development. You can do so by using the @disableCache@ option.
+By default, the browser and some servers cache certain requests, such as html templates, to speed up the performance of the internet. You may find it necessary to force new templates to load instead of cached versions. You can do so by using the @cpv option to append a string to our existing cpv value which updates with each deployment.
 
 bc. epubOptions = {
   APIKey: '<provided by eCellar>',
   pathRoot: '/shop/',
-  disableCache: true
+  cpv: 'v1'
 }
 
 h2. Basic with URL Rewrites

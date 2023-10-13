@@ -1,6 +1,25 @@
-Please see this "Designer Widgets Forum post":https://rw-forum.ecellar1.com/t/80wrxk/using-different-urls-for-the-widgets#m1hq0x6 about using URL Rewrites with WordPress:
+h2. Server Side
 
-Note: if you decide to use rewrites, you MUST:
+URL Rewrites depends on both a server-side configuration and a configuration change for Designer Widgets. Each type of server configures URL Rewrites differently. Below we provide the solution we use in Word Press, for other types of hosting you will need to work with your hosting provider to properly configure URL Rewrites for your site.
+
+h3. Word Press
+
+We have successfully used the Redirection plugin for Word Press and recommend it for consideration. We use a regular expression (regex) to match urls with "/shop/" and pass that along to a word press page named shop without changing the URL. The image below shows these settings.
+!uploads/Word_Press_Plugin_Redirection.png(Word Press Redirection Plugin)!
+
+h2. Designer Widget Settings
+
+Our epubOptions then get initLocationPath: true like so:
+
+bc. epubOptions = {
+  APIKey: '<provided by eCellar>',
+  pathRoot: '/shop/',
+  initLocationPath: true
+}
+
+Now our current releases URL changed from <pre>https://<www.yoursite.com>/shop/?view=products&slug=current-releases</pre> to <pre>https://<www.yoursite.com>/shop/products/current-releases</pre>
+
+h2. Note: if you decide to use rewrites, you MUST:
 
 1. Let eCELLAR Support know the rewrite URLs for your "Site Settings":https://github.com/ecellar/remote-widgets/wiki/03-Site-Settings.
 

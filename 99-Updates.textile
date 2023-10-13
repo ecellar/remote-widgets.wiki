@@ -1,3 +1,70 @@
+h2. Miscellaneous enhancements
+
+__Released 10/10/23__
+
+We have added new functionality:
+
+1. Better support for allocation events that do not allow requests; hide request quantity in cart and checkout review.
+2. Add class to body element when "page" level DW content is loaded; example class: ecp-viewing-checkout
+3. Club Remix product data now includes additional product data that can be used in custom templates.
+4. Add new API endpoint to provide product meta data for improved SEO.
+5. Send GA4 stats event (join_group) when existing customer joins club in "my account".
+
+h3. 1) Updated templates for Allocation no request support
+
+*Cart*
+"GeneralCart__AllocatedProduct":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__AllocatedProduct.html
+
+*Checkout*
+"OrderReview__CartItem__Allocated":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem__Allocated.html
+
+IMPORTANT: Our default set of templates will automatically display the new enhancements. If you have forked any of the templates listed above, and you wish to display these enhancements, you will need to compare your forked templates to our updated templates and add all of the new enhancement-related HTML elements to your forked templates.
+
+Updated and New templates are marked with the 10/10/23 date in the [[12 Template Directory]].
+
+h3. 2) Body class
+
+Views that load with a view=slug will update the body with a class ecp-viewing-view_slug. The view slug will be the default slug, not the alias from a viewAliases customization. The body class will be removed and replaced with a new class when the view changes.
+
+h3. 3) Club Remix product data
+
+Added the following product data for club remix products:
+
+- feature_text (note: this adheres to the feature dates in the product editor)
+- description
+- display_title
+- product_type_id
+- product_type
+- technical_notes
+- secondary_notes
+- review_notes
+- weight
+- is_wine
+
+This can be used in custom templates, documentation available here: [[09 Custom Templates]]
+
+h3. 4) API for product metadata
+
+A new end point has been added to the API: GET /products/{slug}/metadata that will return the following data:
+
+- product_name
+- SKU
+- price
+- header_image
+- image_1
+- image_2
+- image_3
+- thumbnail
+- meta_title  (will default to product name when meta title is blank)
+- meta_description (will default to product description when meta description is blank)
+- meta_keywords
+
+h3. 5) GA4 join_group event
+
+When an existing customer joins a club in the "my account" page a GA4 join_group event is emitted with the group_id value set to the club tier public name. You may want to set this event as a conversion in Google Analytics 4. If you are using Google Tag Manager you will need to create the necessary variable, trigger and tag to pass this to GA4. 
+
+Refer to [[Reporting Analytical Statistics]] documentation for additional details.
+
 h2. New Gift Card and Reservation Functionality
 
 __Released 9/5/23__

@@ -183,6 +183,7 @@ Modified 3/24/21: new ship state restriction message||*|
 |"GeneralCart__AllocatedProduct":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__AllocatedProduct.html
 Modified 2/25/20: new allocation link(s) href value
 Modified 9/12/22: added support for Variants|12/9/19|*|
+Modified 10/10/23: added support for hiding request quantity when allocation event does not allow requests
 |"GeneralCart__Product__Option":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product__Option.html|||
 |"GeneralCart__Product_A":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart__Product_A.html
 Modified 3/24/21: new ship state restriction message
@@ -238,6 +239,7 @@ Modified 9/12/22: added support for Variants
 Modified 9/5/23: shows virtual giftcard info||*|
 |"OrderReview__CartItem__Allocated":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem__Allocated.html
 Modified 9/12/22: added support for Variants|12/9/19|*|
+Modified 10/10/23: added support for hiding request quantity when allocation event does not allow requests
 |"OrderReview__CartItem__VirtualGiftCardRecipient.html":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem__VirtualGiftCardRecipient.html|9/5/23||
 |"OrderReview__Fee":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__Fee.html|10/19/22||
 |"OrderReview__ShipMethodOption":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__ShipMethodOption.html|||

@@ -93,6 +93,29 @@ If you are using WordPress or Squarespace and are not sure how to do all of this
 [[Using WordPress]]
 [[Using Squarespace]]
 
+h2. Update the Cache Prevention Value to see your custom template changes
+
+We use a cache prevention value when loading templates to ensure new templates are loaded after a deployment. You can append your own string to this to force your custom templates to load fresh after making changes to them.
+
+bc. epubOptions = {
+  APIKey: '<provided by eCellar>',
+  pathRoot: '/store/index.html',
+  cpv: 'v1',
+  addTemplates: [
+    { 
+      "cart": {
+        "en": {
+          "MiniCart": {
+            "url": "https://<www.yoursite.com>/wp-content/uploads/2018/11/MiniCart__Custom.html"
+          }
+        }
+      }
+    }
+  ]
+}
+
+Documentation for custom templates can be found here: [[09 Custom Templates]]
+
 h2. Use Deep Linking
 
 As shown above, you can create one instance of the SPA and then use query string parameters to load specific views on-demand. You will probably want to use SPA deep links somewhere in your site's navigation menus, footer, etc.
@@ -122,14 +145,15 @@ These values can be used with the @view@ parameter:
 |categorieslist|Displays a list of product categories and the products in them. A category @slug@ parameter must also be used in the query string. For example: @?view=categorieslist&slug=white-wines@|
 |checkout|Displays the first step of the checkout process. Prompts user to login if not already logged in.|
 |forgotpassword|Displays a form for requesting a password reset email.|
+|giftcardsearch|Displays a form for checking gift card balance.|
 |joinclub|Displays the first step (intro page) of the Join Club workflow. Club tiers that are marked "Public" in the ACP will be available for selecting in step 2 (the tier list). If you would like to create a deep link to bypass steps 1 and 2 for joining a specific club, you may do so by using this URL format: @https://<www.yoursite.com>/store/?view=joinclub&club_tier_name=<public tier name>@, where @<public tier name>@ is the tier's Public Tier Name from the ACP (case-sensitive).|
 |joinlist|Displays a form for joining the mailing list.|
-|signout|Displays a form to confirm signing out of a customer account.|
 |product|Displays data for a single product. A product @slug@ parameter must also be used in the query string. For example: @?view=product&slug=2015-cabernet@|
 |products|Displays a list of products in a category. A category @slug@ parameter must also be used in the query string. For example: ?view=products&slug=current-releases|
 |reservationlist|Displays a list of available reservation types.|
 |reservationsearch|Displays a form to search for available reservation types.|
 |reservationtimes|Displays one reservation type with fields to search for available times. A reservation type @slug@ must also be used in the query string. For example: ?view=reservationtimes&slug=premiere_tasting|
+|signout|Displays a form to confirm signing out of a customer account.|
 |signup|Displays a form for creating a new customer account.|
 
 h2. View Aliases

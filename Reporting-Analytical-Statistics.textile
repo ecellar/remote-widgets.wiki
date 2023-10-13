@@ -52,6 +52,9 @@ To receive "page view" statistics for dynamic page changes within Designer Widge
 To track "Create Account", "Join List" and "Join Club" events as "Conversions", find or create an Event named "sign_up" and toggle that to enable it as a Conversion metric.
 !uploads/ga4/002_-_GA4_Admin_-_Events_-_Mark_sign_up_as_Conversion.png(Google Analytics 4 Setup - sign_up Event)!
 
+To track "Create Subscription" events for existing customers as "Conversions", find or create an Event named "join_group" and toggle that to enable it as a Conversion metric.
+!uploads/ga4/002a_-_GA4_Admin_-_Events_-_Mark_join_group_as_Conversion.png(Google Analytics 4 Setup - join_group Event)!
+
 Designer Widgets will now report the following information via recommended GA4 events:
 
 * Cart Add / Remove / Update (with product sku, quantity and name)
@@ -64,6 +67,7 @@ Designer Widgets will now report the following information via recommended GA4 e
 * Account Created
 * Join List Completed
 * Wine Club Join Completed (with tier name)
+* Customer Create Club Subscription (with tier name)
 
 You may see some of the statistics immediately in the real time reporting, though some things are delayed (in Google Analytics) by up to 24 hours. 
 
@@ -92,9 +96,11 @@ bc. epubOptions = {
 To receive "page view" statistics for dynamic page changes within Designer Widgets, confirm the Data Stream for your Website is configured to enable "Enhanced Measurement" -> "Page Views" ->  "Page changes based on browser history events". Find this setting in the "Admin" within Google Analytics.
 !uploads/ga4/001_-_GA4_Admin_-_Web_Stream_Enhanced_Measurment.png(Google Analytics 4 Setup - Enhanced Measurement)!
 
-
 To track "Create Account", "Join List" and "Join Club" events as "Conversions", find or create an Event named "sign_up" and toggle that to enable it as a Conversion metric.
 !uploads/ga4/002_-_GA4_Admin_-_Events_-_Mark_sign_up_as_Conversion.png(Google Analytics 4 Setup - sign_up Event)!
+
+To track "Create Subscription" events for existing customers as "Conversions", find or create an Event named "join_group" and toggle that to enable it as a Conversion metric.
+!uploads/ga4/002a_-_GA4_Admin_-_Events_-_Mark_join_group_as_Conversion.png(Google Analytics 4 Setup - join_group Event)!
 
 
 *Create the Variables, Triggers and Tags in Google Tag Manager*
@@ -108,11 +114,20 @@ You'll need to create a Variable for each piece of data in the Google Analytics 
 * shipping
 * tax
 * method
+* group_id
+
+You'll also want to create a Variable with your GA4 tag id so you don't have to enter it manually for every tag later, we'll start with that:
 
 Open Google Tag Manager and navigate to "Variables" display. Click the button to create a new "User-Defined Variable."
 !uploads/ga4/003_-_GTM_-_Variables_-_New_User_Defined_Variable.png(Google Tag Manager Variables - New User Defined Variable)!
 
-Name the User-Defined Variable "dlv - currency", choose type "Data Layer Variable" with name "currency" and save.
+Name the User-Defined Variable something easily identifiable for the GA4 property, we used "eCELLAR Test GA4", choose type "Constant".
+!uploads/ga4/003a_-_GTM_-_Variables_-_New_User_Defined_Variable_Constant.png(Google Tag Manager Variables - GA4 Tag Id Variable)!
+
+Enter the tag id of your GA4 property (format like G-XXXXXXXXXX) and click save.
+!uploads/ga4/003b_-_GTM_-_Variables_-_GA4_Tag.png(Google Tag Manager Variables - GA4 Tag Id Variable)!
+
+Now, begin creating the Data Layer Variables starting with currency. Click the New button again and name the User-Defined Variable "dlv - currency", choose type "Data Layer Variable" with name "currency" and save.
 !uploads/ga4/004_-_GTM_-_Variables_-_Currency.png(Google Tag Manager Variables - Currency Variable)!
 
 Repeat for the "value" variable.
@@ -124,14 +139,17 @@ Repeat for the "items" variable.
 Repeat for the "item_list_name" variable.
 !uploads/ga4/007_-_GTM_-_Variables_-_item_list_name.png(Google Tag Manager Variables - Item List Name Variable)!
 
-Repeat for the "value" variable.
+Repeat for the "shipping" variable.
 !uploads/ga4/008_-_GTM_-_Variables_-_Shipping.png(Google Tag Manager Variables - Shipping Variable)!
 
-Repeat for the "value" variable.
+Repeat for the "tax" variable.
 !uploads/ga4/009_-_GTM_-_Variables_-_Tax.png(Google Tag Manager Variables - Tax Variable)!
 
-Repeat for the "value" variable.
+Repeat for the "method" variable.
 !uploads/ga4/010_-_GTM_-_Variables_-_Method.png(Google Tag Manager Variables - Method Variable)!
+
+Repeat for the "group_id" variable.
+!uploads/ga4/010a_-_GTM_-_Variables_-_group_id.png(Google Tag Manager Variables - Group ID Variable)!
 
 You should now have the following User-Defined Variables:
 !uploads/ga4/011_-_GTM_-_Variables_-_List_of_all_Variables.png(Google Tag Manager Variables - List of all Variables)!
@@ -148,6 +166,7 @@ Next, you'll create Triggers for all the events you want to pass along to Google
 * add_payment_info
 * purchase
 * sign_up
+* join_group
 
 Navigate to "Triggers" and click the "New" button.
 !uploads/ga4/012_-_GTM_-_Triggers_-_Create_New_Trigger.png(Google Tag Manager Triggers - Create New)!
@@ -182,6 +201,9 @@ Repeat for "purchase" trigger.
 Repeat for "sign_up" trigger.
 !uploads/ga4/022_-_GTM_-_Triggers_-_Signup.png(Google Tag Manager Triggers - sign_up)!
 
+Repeat for "join_group" trigger.
+!uploads/ga4/022a_-_GTM_-_Triggers_-_Join_Group.png(Google Tag Manager Triggers - join_group)!
+
 You should now have the following Triggers:
 !uploads/ga4/023_-_GTM_-_Triggers_-_List_of_all_Triggers.png(Google Tag Manager Triggers - List of all Triggers)!
 
@@ -197,6 +219,7 @@ Using the Variables and Triggers created above, you'll create Tags for each even
 * add_payment_info
 * purchase
 * sign_up
+* join_group
 
 Navigate to "Tags" and click the "New" button.
 !uploads/ga4/024_-_GTM_-_Tags_-_Create_New_Tag.png(Google Tag Manager Tags - Create New)!
@@ -204,10 +227,10 @@ Navigate to "Tags" and click the "New" button.
 Name the Trigger "eCELLAR - List View" and choose "Google Analytics: GA4 Event" as the Tag Type.
 !uploads/ga4/025_-_GTM_-_Tags_-_Choose_GA4_Event_Tag_Type.png(Google Tag Manager Tags - Choose GA4 Event Type)!
 
-Select the Configuration Tag for your Google Analytics 4 property.
-!uploads/ga4/026_-_GTM_-_Tags_-_Select_GA4_Configuration_Tag.png(Google Tag Manager Tags - Choose GA4 configuration tag)!
+Select the User Defined Variable with the Constant value of the Tag ID for your Google Analytics 4 property.
+!uploads/ga4/026_-_GTM_-_Tags_-_Select_GA4_Configuration_Tag.png(Google Tag Manager Tags - Choose GA4 Tag ID variable)!
 
-Add Event Parameters for "items" and "item_list_name" then check "Send Ecommerce Data" under More Settings.
+Set Event Name to "item_list_view", add Event Parameters for "items" and "item_list_name" then check "Send Ecommerce Data" under More Settings.
 !uploads/ga4/027_-_GTM_-_Tags_-_List_View_Parameters.png(Google Tag Manager Tags - Set Event Parameters)!
 
 Add the List View trigger created earlier and save.
@@ -236,6 +259,9 @@ Repeat for "purchase" using "items", "currency", "shipping", "tax", and "value" 
 
 Repeat for "sign_up" using "method" parameter and appropriate Trigger.
 !uploads/ga4/036_-_GTM_-_Tags_-_Signup.png(Google Tag Manager Tags - Signup)!
+
+Repeat for "join_group" using "group_id" parameter and appropriate Trigger.
+!uploads/ga4/036a_-_GTM_-_Tags_-_Join_Group.png(Google Tag Manager Tags - Join Group)!
 
 You should now have the following Tags:
 !uploads/ga4/037_-_GTM_-_Tags_-_List_of_all_Tags.png(Google Tag Manager Tags - List of all Tags)!
