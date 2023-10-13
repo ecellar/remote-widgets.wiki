@@ -24,12 +24,12 @@ The following is a list of the available settings with descriptions about their 
 *New Customer Source*: used for any accounts created without joining the club.
 *New Customer Allocation Tier*: used for all newly created accounts.
 *Allow Promo Codes*: allows consumer to enter coupon code during checkout.
-*Allow Gift Card Payments*: allows consumer to pay with gift card for web and allocation orders during checkout. Also allows consumer to check balance in my account.
+*Allow Gift Card Payments*: allows consumer to pay with gift card for web and allocation orders during checkout. Also allows consumer to check balance in My Account.
 *Allow Delayed Ship Option*: allows consumer to pick future ship date during checkout.
 *Allow International Shipping*: allows international (not US/Canada) orders to be placed without tax/shipping calculated. 
 *Allow Will Call Date*: allows consumer to specify a pickup date during checkout.
 *Enable Product Auto Suggest*: enables product suggestion in the added-to-cart side kick.
-*Enable Card Updater*: enables a workflow in my account for the consumer to update the card for any declined orders.
+*Enable Card Updater*: enables a workflow in My Account for the consumer to update the card for any declined orders.
 
 See the [[99 Updates#express-checkout-sidekick-and-more]] page for information about the sidekick.
 

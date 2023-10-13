@@ -17,7 +17,13 @@ bc. epubOptions = {
   initLocationPath: true
 }
 
-Now our current releases URL changed from <pre>https://<www.yoursite.com>/shop/?view=products&slug=current-releases</pre> to <pre>https://<www.yoursite.com>/shop/products/current-releases</pre>
+Now our current releases URL changes from 
+
+bc. https://<www.yoursite.com>/shop/?view=products&slug=current-releases
+
+to 
+
+bc. https://<www.yoursite.com>/shop/products/current-releases
 
 h2. Note: if you decide to use rewrites, you MUST:
 
