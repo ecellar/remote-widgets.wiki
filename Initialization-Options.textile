@@ -202,6 +202,41 @@ bc. {
 
 Defaults to false for all, directs the SPA to provide advanced consumer behavior statistics to Google Analytics 4 and/or Facebook Pixel. You should use only 1 type of Google Analytics integration. There are additional setup steps to take within Google Analytics and Google Tag Manager. Read about them here: [[Reporting Analytical Statistics]]. 
 
+h3. subscribeToData: @<object>@
+
+Example:
+
+bc. {
+  LoginState: function ( loginState ) { console.log('got login state: ', loginState); },
+  CustomerAccount: function ( customerAccount ) { console.log('got customer account: ', customerAccount); },
+  ViewChange: function ( viewData ) { console.log('got view change: ', viewData); }
+}
+
+ViewChange notifications contain the following: 
+
+bc. {
+  view: 'view.identifier'
+}
+
+LoginState notifications contain the following: 
+
+bc. {
+  isAuthenticated: false,
+  stateChangedTime: 1702928307212,
+  stateInitTime: 1702928307212
+}
+
+CustomerAccount notifications will be an empty object when consumer is not yet authenticated. An authenticated consumer profile contains the following: 
+
+bc. {
+  first_name: "Customer",
+  last_name: "Name",
+  has_allocation_event: true,
+  has_club_remixes: true,
+  has_subscriptions: true,
+  has_declined_orders: true,
+  has_orders: true
+}
 
 h2. Development settings
 
