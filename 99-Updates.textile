@@ -5,9 +5,9 @@ __Released 12/18/23__
 We have added new functionality:
 
 1. CRV (bottle bill) support in club remix, web, allocation, reservation booking, push pay, and order detail.
-2. Add epubOption to listen for view load notifications.
-3. Add epubOption to listen for consumer login state notifications.
-4. Add epubOption to listen for consumer profile notifications.
+2. Add epubOptions parameter to listen for view load notifications.
+3. Add epubOptions parameter to listen for consumer login state notifications.
+4. Add epubOptions parameter to listen for consumer profile notifications.
 
 Documentation for new epubOptions available here: [[Initialization-Options#subscribetodata-object]]
 
