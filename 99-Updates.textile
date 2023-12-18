@@ -9,7 +9,7 @@ We have added new functionality:
 3. Add epubOption to listen for consumer login state notifications.
 4. Add epubOption to listen for consumer profile notifications.
 
-Documentation for new epubOptions available here: [[Initializations-Options#subscribeToData-object]]
+Documentation for new epubOptions available here: [[Initialization-Options#subscribetodata-object]]
 
 h3. Updated templates
 
