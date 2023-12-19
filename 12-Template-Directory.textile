@@ -98,12 +98,15 @@ Modified 4/27/20: clearer payment info||*|
 |"OrderDetail__Payment__PO":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Payment__PO.html
 Modified 4/27/20: clearer payment info||*|
 |"OrderDetail__Product":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Product.html
-Modified 9/5/23: displays virtual giftcard info||*|
-|"OrderDetail__Product__Requested":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Product__Requested.html|12/9/19|*|
+Modified 9/5/23: displays virtual giftcard info
+Modified 12/18/23: displays crv||*|
+|"OrderDetail__Product__Requested":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Product__Requested.html
+Modified 12/18/23: displays crv|12/9/19|*|
 |"OrderDetail__Product__VirtualGiftCardRecipient.html":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Product__VirtualGiftCardRecipient.html|9/5/23||
 |"OrderDetail__TrackingInfo":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__TrackingInfo.html|||
 |"OrderPay":https://cdn.ecellar-rw.com/1/docs/account/OrderPay.html|4/19/21||
-|"OrderPay__CartItem":https://cdn.ecellar-rw.com/1/docs/account/OrderPay__CartItem.html|4/19/21||
+|"OrderPay__CartItem":https://cdn.ecellar-rw.com/1/docs/account/OrderPay__CartItem.html
+Modified 12/18/23: displays crv|4/19/21||
 |"OrderPay__PaymentMethodOption":https://cdn.ecellar-rw.com/1/docs/account/OrderPay__PaymentMethodOption.html|4/19/21||
 |"OrderPayThankYou":https://cdn.ecellar-rw.com/1/docs/account/OrderPayThankYou.html|4/19/21||
 |"Orders":https://cdn.ecellar-rw.com/1/docs/account/Orders.html||*|
@@ -131,7 +134,8 @@ Modified 6/27/22: now shows discount names
 Modified 10/19/22: added support for order fees|3/3/19|*|
 |"RemixReview__CartItem":https://cdn.ecellar-rw.com/1/docs/account/RemixReview__CartItem.html
 Modified 6/27/22: support for product custom css class
-Modified 9/12/22: added support for Variants|3/3/19|*|
+Modified 9/12/22: added support for Variants
+Modified 12/18/23: displays crv|3/3/19|*|
 |"RemixReview__Fee":https://cdn.ecellar-rw.com/1/docs/account/RemixReview__Fee.html|10/19/22||
 |"RemixReview__ShipMethodOption":https://cdn.ecellar-rw.com/1/docs/account/RemixReview__ShipMethodOption.html|3/3/19||
 |"RemixThankYou":https://cdn.ecellar-rw.com/1/docs/account/RemixThankYou.html|3/3/19|*|
@@ -236,10 +240,12 @@ Modified 10/19/22: added support for order fees
 Modified 9/5/23: new giftcard payment section||*|
 |"OrderReview__CartItem":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem.html
 Modified 9/12/22: added support for Variants
-Modified 9/5/23: shows virtual giftcard info||*|
+Modified 9/5/23: shows virtual giftcard info
+Modified 12/18/23: displays crv||*|
 |"OrderReview__CartItem__Allocated":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem__Allocated.html
 Modified 9/12/22: added support for Variants
-Modified 10/10/23: added support for hiding request quantity when allocation event does not allow requests|12/9/19|*|
+Modified 10/10/23: added support for hiding request quantity when allocation event does not allow requests
+Modified 12/18/23: displays crv|12/9/19|*|
 |"OrderReview__CartItem__VirtualGiftCardRecipient.html":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem__VirtualGiftCardRecipient.html|9/5/23||
 |"OrderReview__Fee":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__Fee.html|10/19/22||
 |"OrderReview__ShipMethodOption":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__ShipMethodOption.html|||
@@ -336,14 +342,21 @@ Modified 9/5/23: new sections for creating an order|11/18/19|*|
 |"ReservationBook__Contact":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__Contact.html|11/18/19|*|
 |"ReservationBook__DiscountName.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__DiscountName.html|9/5/23||
 |"ReservationBook__Fee.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__Fee.html|9/5/23||
-|"ReservationBook__OptionalProduct.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__OptionalProduct.html|9/5/23||
-|"ReservationBook__OptionalProduct__Variant.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__OptionalProduct__Variant.html|9/5/23||
+|"ReservationBook__OptionalProduct.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__OptionalProduct.html
+Modified 12/18/23: displays crv|9/5/23||
+|"ReservationBook__OptionalProduct__Variant.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__OptionalProduct__Variant.html
+Modified 12/18/23: displays crv|9/5/23||
 |"ReservationBook__PayMethod":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__PayMethod.html|11/18/19|*|
-|"ReservationBook__Product.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__Product.html|9/5/23||
-|"ReservationBook__Product__Option.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__Product__Option.html|9/5/23||
-|"ReservationBook__Product__Variant.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__Product__Variant.html|9/5/23||
-|"ReservationBook__ReservationProduct.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__ReservationProduct.html|9/5/23||
-|"ReservationBook__ReservationProduct__Variant.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__ReservationProduct__Variant.html|9/5/23||
+|"ReservationBook__Product.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__Product.html
+Modified 12/18/23: displays crv|9/5/23||
+|"ReservationBook__Product__Option.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__Product__Option.html
+Modified 12/18/23: displays crv|9/5/23||
+|"ReservationBook__Product__Variant.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__Product__Variant.html
+Modified 12/18/23: displays crv|9/5/23||
+|"ReservationBook__ReservationProduct.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__ReservationProduct.html
+Modified 12/18/23: displays crv|9/5/23||
+|"ReservationBook__ReservationProduct__Variant.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__ReservationProduct__Variant.html
+Modified 12/18/23: displays crv|9/5/23||
 |"ReservationBook__SelectPayMethod":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__SelectPayMethod.html|11/18/19|*|
 |"ReservationBook__Summary.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__Summary.html|9/5/23||
 |"ReservationList":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationList.html|11/18/19|*|

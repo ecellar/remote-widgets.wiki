@@ -1,3 +1,38 @@
+h2. CRV Support, View load notifications, Consumer login state notifications, Consumer profile notifications
+
+__Released 12/18/23__
+
+We have added new functionality:
+
+1. CRV (bottle bill) support in club remix, web, allocation, reservation booking, push pay, and order detail.
+2. Add epubOptions parameter to listen for view load notifications.
+3. Add epubOptions parameter to listen for consumer login state notifications.
+4. Add epubOptions parameter to listen for consumer profile notifications.
+
+Documentation for new epubOptions available here: [[Initialization-Options#subscribetodata-object]]
+
+h3. Updated templates
+
+*Account*
+"OrderDetail__Product.html":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Product.html
+"OrderDetail__Product__Requested.html":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Product__Requested.html
+"OrderPay__CartItem.html":https://cdn.ecellar-rw.com/1/docs/account/OrderPay__CartItem.html
+"RemixReview__CartItem.html":https://cdn.ecellar-rw.com/1/docs/account/RemixReview__CartItem.html
+
+*Checkout*
+"OrderReview__CartItem.html":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem.html
+"OrderReview__CartItem__Allocated.html":https://cdn.ecellar-rw.com/1/docs/checkout/OrderReview__CartItem__Allocated.html
+
+*Reservation*
+"ReservationBook__OptionalProduct.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__OptionalProduct.html
+"ReservationBook__OptionalProduct__Variant.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__OptionalProduct__Variant.html
+"ReservationBook__Product.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__Product.html
+"ReservationBook__Product__Variant.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__Product__Variant.html
+"ReservationBook__ReservationProduct.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__ReservationProduct.html
+"ReservationBook__ReservationProduct__Variant.html":https://cdn.ecellar-rw.com/1/docs/reservation/ReservationBook__ReservationProduct__Variant.html
+
+IMPORTANT: Our default set of templates will automatically display the new enhancements. If you have forked any of the templates listed above, and you wish to display these enhancements, you will need to compare your forked templates to our updated templates and add all of the new enhancement-related HTML elements to your forked templates.
+
 h2. Miscellaneous enhancements
 
 __Released 10/10/23__
