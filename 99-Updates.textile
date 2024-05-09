@@ -2,15 +2,15 @@ h2. Club Tier Slug Support
 
 __Released 5/13/24__
 
-You may now use a club tier slug to create a deep link to bypass steps 1 and 2 of the Join Club workflow. Formerly, you could only use the tier's public name.
+We have introduced Club Tier slugs. They are now used instead of @Public Tier Name@ for deep links that bypass steps 1 and 2 of the Join Club workflow (thus pre-selecting the tier). Prior public tier names have been copied into the new club tier slug field, to prevent breakage for sites already using Public Tier Name. You and your client may now change the slugs as you see fit.
 
-For example, if the club tier's slug is @premier-reds@ you can create a deep link like:
+For example, if a club tier's slug is @Premier Reds@ your client could change it to @premier-red-wine-club@ and you could use it in URLS like this:
 
-bq. https://&lt;yoursite.com&gt;/&lt;spa-path&gt;/?view=joinclub&club-tier-name=premier-reds
+bq. https://&lt;yoursite.com&gt;/&lt;spa-path&gt;/?view=joinclub&club-tier-name=premier-red-wine-club
 
 If you are using URL Rewrites, it would look like this:
 
-bq. https://&lt;yoursite.com&gt;/&lt;spa-path&gt;/joinclub/premier-reds/
+bq. https://&lt;yoursite.com&gt;/&lt;spa-path&gt;/joinclub/premier-red-wine-club/
 
 Please note: the slug is case-sensitive.
 
