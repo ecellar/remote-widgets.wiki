@@ -146,7 +146,7 @@ These values can be used with the @view@ parameter:
 |checkout|Displays the first step of the checkout process. Prompts user to login if not already logged in.|
 |forgotpassword|Displays a form for requesting a password reset email.|
 |giftcardsearch|Displays a form for checking gift card balance.|
-|joinclub|Displays the first step (intro page) of the Join Club workflow. Club tiers that are marked "Public" in the ACP will be available for selecting in step 2 (the tier list). If you would like to create a deep link to bypass steps 1 and 2 for joining a specific club, you may do so by using this URL format: @https://<www.yoursite.com>/store/?view=joinclub&club_tier_name=<public tier name>@, where @<public tier name>@ is the tier's Public Tier Name from the ACP (case-sensitive).|
+|joinclub|Displays the first step (intro page) of the Join Club workflow. Club tiers that are marked "Public" in the ACP will be available for selecting in step 2 (the tier list). <br/><br/>If you would like to create a deep link to bypass steps 1 and 2 for joining a specific club, you may do so by using this URL format: @https://<www.yoursite.com>/store/?view=joinclub&club_tier_name=<slug>@, where @<slug>@ is the tier's Slug from the ACP (case-sensitive).|
 |joinlist|Displays a form for joining the mailing list.|
 |product|Displays data for a single product. A product @slug@ parameter must also be used in the query string. For example: @?view=product&slug=2015-cabernet@|
 |products|Displays a list of products in a category. A category @slug@ parameter must also be used in the query string. For example: ?view=products&slug=current-releases|

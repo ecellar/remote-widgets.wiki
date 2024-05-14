@@ -1,3 +1,21 @@
+h2. Club Tier Slug Support
+
+__Released 5/13/24__
+
+We have introduced Club Tier slugs. They are now used instead of @Public Tier Name@ for deep links that bypass steps 1 and 2 of the Join Club workflow (thus pre-selecting the tier). Prior public tier names have been copied into the new club tier slug field, to prevent breakage for sites already using Public Tier Name. You and your client may now change the slugs as you see fit.
+
+For example, if a club tier's slug is @Premier Reds@ your client could change it to @premier-red-wine-club@ and you could use it in URLS like this:
+
+bq. https://&lt;yoursite.com&gt;/&lt;spa-path&gt;/?view=joinclub&club-tier-name=premier-red-wine-club
+
+If you are using URL Rewrites, it would look like this:
+
+bq. https://&lt;yoursite.com&gt;/&lt;spa-path&gt;/joinclub/premier-red-wine-club/
+
+Please note: the slug is case-sensitive.
+
+More info about deep links is available "here":https://github.com/ecellar/remote-widgets/wiki/01-Getting-Started#use-deep-linking
+
 h2. CRV Support, View load notifications, Consumer login state notifications, Consumer profile notifications
 
 __Released 12/18/23__
