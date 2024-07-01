@@ -19,7 +19,8 @@ h3. Updated Templates
 
 IMPORTANT: Our default set of templates will automatically display the new enhancements. If you have forked any of the templates listed above, and you wish to display these enhancements, you will need to compare your forked templates to our updated templates and add all of the new enhancement-related HTML elements to your forked templates.
 
-Corresponding new messages have been added to the "Login":https://cdn.ecellar-rw.com/1/docs/messages/messages-login.json.html and "Signup":https://cdn.ecellar-rw.com/1/docs/messages/messages-signup.json.html message sets. Look for this message key:
+*New Messages*
+New messages have been added to the "Login":https://cdn.ecellar-rw.com/1/docs/messages/messages-login.json.html and "Signup":https://cdn.ecellar-rw.com/1/docs/messages/messages-signup.json.html message sets. Look for this message key:
 
 @OKToEmail@
 
