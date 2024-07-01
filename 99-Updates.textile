@@ -5,7 +5,7 @@ __Released 7/1/2024__
 We have made changes to how email consent is handled. Customers creating new accounts will be given the option to opt-in to email marketing messages. 
 
 For enterprise clients:
-- a new customer's opt-in decision will apply only to the site's brand
+- a new customer's opt-in decision will only apply to the site's brand
 - the opt-in/out setting in the customer's profile in My Account will only affect the site's brand
 
 h3. Updated Templates
