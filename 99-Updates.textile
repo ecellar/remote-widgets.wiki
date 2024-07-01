@@ -21,7 +21,9 @@ IMPORTANT: Our default set of templates will automatically display the new enhan
 
 *New Messages*
 
-Corresponding new messages have been added to the "Login":https://cdn.ecellar-rw.com/1/docs/messages/messages-login.json.html and "Signup":https://cdn.ecellar-rw.com/1/docs/messages/messages-signup.json.html message sets. Look for the @OKToEmail@ message key.
+Corresponding new messages have been added to the "Login":https://cdn.ecellar-rw.com/1/docs/messages/messages-login.json.html and "Signup":https://cdn.ecellar-rw.com/1/docs/messages/messages-signup.json.html message sets. Look for this message key:
+
+@OKToEmail@
 
 h3. GA4 __________
 
