@@ -24,11 +24,9 @@ New messages have been added to the "Login":https://cdn.ecellar-rw.com/1/docs/me
 
 @OKToEmail@
 
-h3. GA4 __________
+h3. GA4 Purchase Complete Event
 
-Need text blurb...
-
-Refer to [[Reporting Analytical Statistics]] documentation for additional details.
+The order id is now included in the event data as 'transaction_id' which may need to be mapped as a user defined variable for a site using Google Tag Manager. Refer to [[Reporting Analytical Statistics]] documentation for additional details.
 
 h2. Club Tier Slug Support
 
