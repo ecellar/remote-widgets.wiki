@@ -13,7 +13,7 @@ h3. Updated Templates
 *Login*
 "CreateAccount.html":https://cdn.ecellar-rw.com/1/docs/login/CreateAccount.html
 
-Signup
+*Signup*
 "CreateCustomer.html":https://cdn.ecellar-rw.com/1/docs/signup/CreateCustomer.html
 "JoinClubCreateCustomer.html": https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateCustomer.html
 
