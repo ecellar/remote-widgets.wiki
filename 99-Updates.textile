@@ -15,7 +15,7 @@ h3. Updated Templates
 
 *Signup*
 "CreateCustomer.html":https://cdn.ecellar-rw.com/1/docs/signup/CreateCustomer.html
-"JoinClubCreateCustomer.html": https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateCustomer.html
+"JoinClubCreateCustomer.html":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateCustomer.html
 
 IMPORTANT: Our default set of templates will automatically display the new enhancements. If you have forked any of the templates listed above, and you wish to display these enhancements, you will need to compare your forked templates to our updated templates and add all of the new enhancement-related HTML elements to your forked templates.
 
