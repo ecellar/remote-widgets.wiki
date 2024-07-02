@@ -113,6 +113,7 @@ You'll need to create a Variable for each piece of data in the Google Analytics 
 * item_list_name
 * shipping
 * tax
+* transaction_id
 * method
 * group_id
 
@@ -144,6 +145,9 @@ Repeat for the "shipping" variable.
 
 Repeat for the "tax" variable.
 !uploads/ga4/009_-_GTM_-_Variables_-_Tax.png(Google Tag Manager Variables - Tax Variable)!
+
+Repeat for the "transaction_id" variable.
+!uploads/ga4/009a_-_GTM_-_Variables_-_Transaction_ID.png(Google Tag Manager Variables - Transaction ID Variable)!
 
 Repeat for the "method" variable.
 !uploads/ga4/010_-_GTM_-_Variables_-_Method.png(Google Tag Manager Variables - Method Variable)!
@@ -254,7 +258,7 @@ Repeat for "add_shipping_info" using no parameters and no ecommerce data with th
 Repeat for "add_payment_info" using no parameters and no ecommerce data with the appropriate Trigger.
 !uploads/ga4/034_-_GTM_-_Tags_-_Add_Payment_Info.png(Google Tag Manager Tags - Add Payment Info)!
 
-Repeat for "purchase" using "items", "currency", "shipping", "tax", and "value" parameters and appropriate Trigger.
+Repeat for "purchase" using "items", "currency", "shipping", "tax", "transaction_id", and "value" parameters and appropriate Trigger.
 !uploads/ga4/035_-_GTM_-_Tags_-_Purchase.png(Google Tag Manager Tags - Purchase)!
 
 Repeat for "sign_up" using "method" parameter and appropriate Trigger.
