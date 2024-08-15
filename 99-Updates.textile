@@ -36,7 +36,7 @@ We have introduced Club Tier slugs. They are now used instead of @Public Tier Na
 
 For example, if a club tier's slug is @Premier Reds@ your client could change it to @premier-red-wine-club@ and you could use it in URLS like this:
 
-bq. https://&lt;yoursite.com&gt;/&lt;spa-path&gt;/?view=joinclub&club-tier-name=premier-red-wine-club
+bq. https://&lt;yoursite.com&gt;/&lt;spa-path&gt;/?view=joinclub&club_tier_name=premier-red-wine-club
 
 If you are using URL Rewrites, it would look like this:
 
