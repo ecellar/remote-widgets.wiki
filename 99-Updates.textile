@@ -32,8 +32,39 @@ The new Cart editor includes *all* of the features of the new Side Cart, plus:
 
 Note: the coupon code will be removed if the user continues shopping and adds more items to their cart.
 
+h3. Template Information
 
+We have added these templates:
 
+Cart.html
+Cart__AllocatedProduct.html
+Cart__DiscountName.html
+Cart__Product__Option.html
+Cart__Product_A.html
+Cart__Product_B.html
+
+SideCart.html
+SideCart__AllocatedProduct.html
+SideCart__DiscountName.html
+SideCart__Product__Option.html
+SideCart__Product_A.html
+SideCart__Product_B.html
+SideCart__SuggestedProduct_A.html
+SideCart__SuggestedProduct_B.html
+
+We have removed these templates:
+
+GeneralCart.html
+GeneralCart__AllocatedProduct.html
+GeneralCart__Product_Option.html
+GeneralCart__Product_A.html
+GeneralCart__Product_B.html
+GeneralCartRemove.html
+GeneralCartRemoveAllocated.html
+
+We have made a minor addition to this template (used by Side Kick):
+
+AddedToCart.html (new data-ecp-x-limit="2" for suggestions)
 
 
 h2. New Email Consent Functionality, GA4 Enhancement
