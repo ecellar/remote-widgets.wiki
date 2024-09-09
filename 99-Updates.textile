@@ -66,6 +66,15 @@ We have made a minor addition to this template (used by Side Kick):
 
 AddedToCart.html (new data-ecp-x-limit="2" for suggestions)
 
+Updated and New templates are marked with the 9/16/24 date in the [[]]12 Template Directory]].
+
+h3. New CSS
+
+New CSS classes have been added to our default theme. The new classes can be seen in multiple places in our "source file":https://cdn.ecellar-rw.com/1/docs/css/ecp-theme.css, labeled with:
+
+pre. /* === CART UPDATES RELEASE === */
+
+IMPORTANT: if you are not loading our default theme in your site, you will need the new classes to format the enhanced functionality.
 
 h2. New Email Consent Functionality, GA4 Enhancement
 
