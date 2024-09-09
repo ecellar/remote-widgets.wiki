@@ -16,7 +16,11 @@ The functionality includes:
 * Summary Section: a detailed, dynamically updated section showing cart subtotal, discounts, ship rate, estimated taxes, any applicable bottle deposits or fees, and the current cart total, along with the name of applied discounts.
 * Allocated Items Section: appears if any allocated items are in the cart (linked to the My Account > Allocation view).
 
-Note: The Side Cart slides into view in a similar manner as the Side Kick (older feature). If your HTML includes BOTH the Side Kick element and the Side Cart element, the Side Cart will be used.
+Notes:
+
+* The Product Suggestions carousel uses the same Auto-Suggest settings that the Side Kick did. Your client can enable suggestions for their site via the ACP.
+
+* The Side Cart slides into view in a similar manner as the Side Kick (older feature). If your HTML includes BOTH the Side Kick element and the Side Cart element, the Side Cart will be used.
 
 
 
