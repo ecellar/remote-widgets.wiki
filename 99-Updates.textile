@@ -66,7 +66,7 @@ We have made a minor addition to this template (used by Side Kick):
 
 AddedToCart.html (new data-ecp-x-limit="2" for suggestions)
 
-Updated and New templates are marked with the 9/16/24 date in the [[]]12 Template Directory]].
+Updated and New templates are marked with the 9/16/24 date in the [[12 Template Directory]].
 
 h3. New CSS
 
