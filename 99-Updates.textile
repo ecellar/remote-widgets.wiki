@@ -1,3 +1,34 @@
+h2. New Side Cart and Cart Functionality
+
+__Released 9/16/2024__
+
+h3. Side Cart
+
+You may now enable a full-featured Side Cart that will dynamically slide into view when General Store products are added to the cart. To do so, include this HTML element on your relevant SPA-enabled pages:
+
+bc. <div data-ecp-sidecart></div>
+
+The functionality includes:
+
+* Product Suggestions: a carousel displaying up to 4 suggested products, each with an Add To Cart button.
+* Cart Item Info: product name, thumbnail image (if present), price, dynamically updatable quantity, subtotal and option to remove the product. Thumbnails are coerced to a desirable size via CSS.
+* Zip-based Shipping/Tax Estimates: users may enter a US Zip Code to obtain estimated tax and shipping. For shipping, the default ship rate for the zip's state is used.
+* Summary Section: a detailed, dynamically updated section showing cart subtotal, discounts, ship rate, estimated taxes, any applicable bottle deposits or fees, and the current cart total, along with the name of applied discounts.
+* Allocated Items Section: appears if any allocated items are in the cart (linked to the My Account > Allocation view).
+
+Note: The Side Cart slides into view in a similar manner as the Side Kick (older feature). If your HTML includes BOTH the Side Kick element and the Side Cart element, the Side Cart will be used.
+
+
+
+
+
+
+
+
+
+
+
+
 h2. New Email Consent Functionality, GA4 Enhancement
 
 __Released 7/1/2024__
