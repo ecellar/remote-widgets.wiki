@@ -34,25 +34,25 @@ Note: the coupon code will be removed if the user continues shopping and adds mo
 
 h3. Template Information
 
-We have added these templates:
+*We have added these templates:*
 
-Cart.html
-Cart__AllocatedProduct.html
-Cart__DiscountName.html
-Cart__Product__Option.html
-Cart__Product_A.html
-Cart__Product_B.html
+"Cart.html":https://cdn.ecellar-rw.com/1/docs/cart/Cart.html
+"Cart__AllocatedProduct.html":https://cdn.ecellar-rw.com/1/docs/cart/Cart__AllocatedProduct.html
+"Cart__DiscountName.html":https://cdn.ecellar-rw.com/1/docs/cart/Cart__DiscountName.html
+"Cart__Product__Option.html":https://cdn.ecellar-rw.com/1/docs/cart/Cart__Product__Option.html
+"Cart__Product_A.html":https://cdn.ecellar-rw.com/1/docs/cart/Cart__Product_A.html
+"Cart__Product_B.html":https://cdn.ecellar-rw.com/1/docs/cart/Cart__Product_B.html
 
-SideCart.html
-SideCart__AllocatedProduct.html
-SideCart__DiscountName.html
-SideCart__Product__Option.html
-SideCart__Product_A.html
-SideCart__Product_B.html
-SideCart__SuggestedProduct_A.html
-SideCart__SuggestedProduct_B.html
+"SideCart.html":https://cdn.ecellar-rw.com/1/docs/cart/SideCart.html
+"SideCart__AllocatedProduct.html":https://cdn.ecellar-rw.com/1/docs/cart/SideCart__AllocatedProduct.html
+"SideCart__DiscountName.html":https://cdn.ecellar-rw.com/1/docs/cart/SideCart__DiscountName.html
+"SideCart__Product__Option.html":https://cdn.ecellar-rw.com/1/docs/cart/SideCart__Product__Option.html
+"SideCart__Product_A.html":https://cdn.ecellar-rw.com/1/docs/cart/SideCart__Product_A.html
+"SideCart__Product_B.html":https://cdn.ecellar-rw.com/1/docs/cart/SideCart__Product_B.html
+"SideCart__SuggestedProduct_A.html":https://cdn.ecellar-rw.com/1/docs/cart/SideCart__SuggestedProduct_A.html
+"SideCart__SuggestedProduct_B.html":https://cdn.ecellar-rw.com/1/docs/cart/SideCart__SuggestedProduct_B.html
 
-We have removed these templates:
+*We have removed these templates:*
 
 GeneralCart.html
 GeneralCart__AllocatedProduct.html
@@ -62,11 +62,11 @@ GeneralCart__Product_B.html
 GeneralCartRemove.html
 GeneralCartRemoveAllocated.html
 
-We have made a minor addition to this template (used by Side Kick):
+*We have made a minor addition to this template (used by Side Kick):*
 
-AddedToCart.html (new data-ecp-x-limit="2" for suggestions)
+"AddedToCart.html":https://cdn.ecellar-rw.com/1/docs/cart/AddedToCart.html (new data-ecp-x-limit="2" for suggestions)
 
-Updated and New templates are marked with the 9/16/24 date in the [[12 Template Directory]].
+New and Updated templates are marked with the 9/16/24 date in the [[12 Template Directory]].
 
 h3. New CSS
 
