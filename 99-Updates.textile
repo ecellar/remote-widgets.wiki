@@ -18,7 +18,7 @@ The functionality includes:
 
 Notes:
 
-* The Product Suggestions carousel uses the same Auto-Suggest settings that the Side Kick did. Your client can enable suggestions for their site via the ACP.
+* The Product Suggestions carousel uses the same Auto-Suggest settings that the Side Kick does. Your client can enable suggestions for their site via the ACP.
 * The Side Cart slides into view in a similar manner as the Side Kick (older feature). If your HTML includes BOTH the Side Kick element and the Side Cart element, the Side Cart will be used.
 
 h3. Cart Editor
