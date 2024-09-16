@@ -22,6 +22,10 @@ Notes:
 * The Product Suggestions carousel uses the same Auto-Suggest settings that the Side Kick does. Your client can enable suggestions for their site via the ACP.
 * The Side Cart slides into view in a similar manner as the Side Kick (older feature). If your HTML includes BOTH the Side Kick element and the Side Cart element, the Side Cart will be used.
 
+*Example:*
+
+!uploads/99-Updates/SideCart.png(99 Updates - Side Cart)!
+
 h3. Cart Editor
 
 We have replaced the main Cart Editor with a new design. You do not have to do anything to enable the new functionality.
@@ -33,7 +37,7 @@ The new Cart Editor includes all of the features of the new Side Cart (except su
 
 Note: the coupon code will be removed if the user continues shopping and adds more items to their cart.
 
-Example:
+*Example:*
 
 !uploads/99-Updates/CartEditor.png(99 Updates - Cart Editor)!
 
