@@ -1,6 +1,4 @@
-bq{color:red;}. ATTENTION: This includes information for the planned 9/23/24 evening release.
-Links to the new/updated templates and CSS will be available then.
-For additional information, see our [[99-Updates]] page.
+bq{color:red;}. ATTENTION: This includes information for the planned 9/23/24 evening release. Links to the new/updated templates will be available then. For additional information, see our [[99-Updates]] page.
 
 The Designer Widgets SPA uses HTML templates to render everything that your site visitor sees.
 
@@ -200,7 +198,7 @@ Modified 9/12/22: added support for Variants|3/24/20||
 |SideCart__Product_B.html|||
 |SideCart__SuggestedProduct_A.html|||
 |SideCart__SuggestedProduct_B.html|||
-|\3. *Being Removed 9/23/24*|
+|\3. *{color:red}Being Removed 9/23/24*|
 |"GeneralCart":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart.html
 Modified 12/9/19: new allocation section
 Modified 2/25/20: new allocation link href value
