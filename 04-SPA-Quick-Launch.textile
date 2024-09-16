@@ -50,7 +50,6 @@ bc. https://<www.yoursite.com>/store/index.html?view=joinlist
 If the SPA is working, you will see:
 
 - a small bit of cart information
-- a link for signing in
 - a form for joining the mailing list
 
 *If you don't see those...*
