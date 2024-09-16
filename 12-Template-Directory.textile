@@ -1,3 +1,5 @@
+bq{color:red;}. ATTENTION: This includes information for the planned 9/23/24 evening release. Links to the new/updated templates will be available then. For additional information, see our [[99-Updates]] page.
+
 The Designer Widgets SPA uses HTML templates to render everything that your site visitor sees.
 
 For general information about how templates work, see our [[08 HTML Templates]] page.
@@ -174,12 +176,29 @@ h2. Cart
 
 These are used for shopping cart management.
 
-|_. Template|_.Date Added|_.ADA|
+|_.Template|_.Date Added|_. ADA|
 |"AddedToCart":https://cdn.ecellar-rw.com/1/docs/cart/AddedToCart.html
 Modified 6/30/22: accessibility enhancement
 Modified 9/12/22: added support for Variants|3/24/20||
 |"AddedToCart__Suggestion":https://cdn.ecellar-rw.com/1/docs/cart/AddedToCart__Suggestion.html
 Modified 9/12/22: added support for Variants|3/24/20||
+|"MiniCart":https://cdn.ecellar-rw.com/1/docs/cart/MiniCart.html||*|
+|\3. *Being Added 9/23/24*|
+|Cart.html|||
+|Cart__AllocatedProduct.html|||
+|Cart__DiscountName.html|||
+|Cart__Product__Option.html|||
+|Cart__Product_A.html|||
+|Cart__Product_B.html|||
+|SideCart.html|||
+|SideCart__AllocatedProduct.html|||
+|SideCart__DiscountName.html|||
+|SideCart__Product__Option.html|||
+|SideCart__Product_A.html|||
+|SideCart__Product_B.html|||
+|SideCart__SuggestedProduct_A.html|||
+|SideCart__SuggestedProduct_B.html|||
+|\3. *{color:red}Being Removed 9/23/24*|
 |"GeneralCart":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart.html
 Modified 12/9/19: new allocation section
 Modified 2/25/20: new allocation link href value
@@ -200,7 +219,6 @@ Modified 9/12/22: added support for Variants||*|
 Modified 9/12/22: added support for Variants|||
 |"GeneralCartRemoveAllocated":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCartRemoveAllocated.html
 Modified 9/12/22: added support for Variants|||
-|"MiniCart":https://cdn.ecellar-rw.com/1/docs/cart/MiniCart.html||*|
 
 h2. Checkout
 

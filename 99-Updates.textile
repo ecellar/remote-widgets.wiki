@@ -1,3 +1,90 @@
+h2. New Side Cart and Cart Editor Functionality
+
+bq{color:red;}. ATTENTION: This information is for the planned 9/23/24 evening release.
+Links to the new/updated templates and CSS will be available then.
+
+h3. Side Cart
+
+You may now enable a full-featured Side Cart that will dynamically slide into view when General Store products are added to the cart. To do so, include this HTML element on your relevant SPA-enabled pages:
+
+bc. <div data-ecp-sidecart></div>
+
+The functionality includes:
+
+* Product Suggestions: a carousel displaying up to 4 suggested products, each with an Add To Cart button.
+* Cart Item Info: product name, thumbnail image (if present), price, dynamically updatable quantity, subtotal and option to remove the product. Thumbnails are coerced to a desirable size via CSS.
+* Zip-based Shipping/Tax Estimates: users may enter a US Zip Code to obtain estimated tax and shipping. For shipping, the default ship rate for the zip's state is used.
+* Summary Section: a detailed, dynamically updated section showing cart subtotal, discounts, ship rate, estimated taxes, any applicable bottle deposits or fees, and the current cart total, along with the name of applied discounts.
+* Allocated Items Section: appears if any allocated items are in the cart (linked to the My Account > Allocation view).
+
+Notes:
+
+* The Product Suggestions carousel uses the same Auto-Suggest settings that the Side Kick does. Your client can enable suggestions for their site via the ACP.
+* The Side Cart slides into view in a similar manner as the Side Kick (older feature). If your HTML includes BOTH the Side Kick element and the Side Cart element, the Side Cart will be used.
+
+*Example:*
+
+!uploads/99-Updates/SideCart.png(99 Updates - Side Cart)!
+
+h3. Cart Editor
+
+We have replaced the main Cart Editor with a new design. You do not have to do anything to enable the new functionality.
+
+The new Cart Editor includes all of the features of the new Side Cart (except suggested items), plus:
+
+* Coupon Code Entry: users may enter a coupon code to apply to their cart. Valid coupon codes will be persisted into the checkout workflow and will be shown in the Order Review step.
+* Two-Column Design: when viewed in a desktop browser (or other wide-enough browser), cart items will be shown in a column on the left and the summary section will be shown in a column on the right. On mobile, the summary will appear below the cart items.
+
+Note: the coupon code will be removed if the user continues shopping and adds more items to their cart.
+
+*Example:*
+
+!uploads/99-Updates/CartEditor.png(99 Updates - Cart Editor)!
+
+h3. Template Information
+
+*We have added these templates:*
+
+Cart.html
+Cart__AllocatedProduct.html
+Cart__DiscountName.html
+Cart__Product__Option.html
+Cart__Product_A.html
+Cart__Product_B.html
+
+SideCart.html
+SideCart__AllocatedProduct.html
+SideCart__DiscountName.html
+SideCart__Product__Option.html
+SideCart__Product_A.html
+SideCart__Product_B.html
+SideCart__SuggestedProduct_A.html
+SideCart__SuggestedProduct_B.html
+
+*We have removed these templates:*
+
+GeneralCart.html
+GeneralCart__AllocatedProduct.html
+GeneralCart__Product_Option.html
+GeneralCart__Product_A.html
+GeneralCart__Product_B.html
+GeneralCartRemove.html
+GeneralCartRemoveAllocated.html
+
+*We have made a minor addition to this template (used by Side Kick):*
+
+AddedToCart.html
+
+New and Updated templates are marked with the 9/23/24 date in the [[12 Template Directory]].
+
+h3. New CSS
+
+New CSS classes have been added to our default theme. The new classes can be seen in multiple places in our source file, labeled with:
+
+pre. /* === CART UPDATES RELEASE === */
+
+IMPORTANT: if you are not loading our default theme in your site, you will need the new classes to format the enhanced functionality.
+
 h2. New Email Consent Functionality, GA4 Enhancement
 
 __Released 7/1/2024__
