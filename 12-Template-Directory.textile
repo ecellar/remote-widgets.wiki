@@ -174,12 +174,28 @@ h2. Cart
 
 These are used for shopping cart management.
 
-|_. Template|_.Date Added|_.ADA|
+|_.Template|_.Date Added|_. ADA|
 |"AddedToCart":https://cdn.ecellar-rw.com/1/docs/cart/AddedToCart.html
 Modified 6/30/22: accessibility enhancement
 Modified 9/12/22: added support for Variants|3/24/20||
 |"AddedToCart__Suggestion":https://cdn.ecellar-rw.com/1/docs/cart/AddedToCart__Suggestion.html
 Modified 9/12/22: added support for Variants|3/24/20||
+|Cart.html|9/23/24||
+|Cart__AllocatedProduct.html|9/23/24||
+|Cart__DiscountName.html|9/23/24||
+|Cart__Product__Option.html|9/23/24||
+|Cart__Product_A.html|9/23/24||
+|Cart__Product_B.html|9/23/24||
+|"MiniCart":https://cdn.ecellar-rw.com/1/docs/cart/MiniCart.html||*|
+|SideCart.html|9/23/24||
+|SideCart__AllocatedProduct.html|9/23/24||
+|SideCart__DiscountName.html|9/23/24||
+|SideCart__Product__Option.html|9/23/24||
+|SideCart__Product_A.html|9/23/24||
+|SideCart__Product_B.html|9/23/24||
+|SideCart__SuggestedProduct_A.html|9/23/24||
+|SideCart__SuggestedProduct_B.html|9/23/24||
+|\3. *Being Removed 9/23/24*|
 |"GeneralCart":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCart.html
 Modified 12/9/19: new allocation section
 Modified 2/25/20: new allocation link href value
@@ -200,7 +216,6 @@ Modified 9/12/22: added support for Variants||*|
 Modified 9/12/22: added support for Variants|||
 |"GeneralCartRemoveAllocated":https://cdn.ecellar-rw.com/1/docs/cart/GeneralCartRemoveAllocated.html
 Modified 9/12/22: added support for Variants|||
-|"MiniCart":https://cdn.ecellar-rw.com/1/docs/cart/MiniCart.html||*|
 
 h2. Checkout
 
