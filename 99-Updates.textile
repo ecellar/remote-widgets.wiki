@@ -33,6 +33,10 @@ The new Cart Editor includes all of the features of the new Side Cart (except su
 
 Note: the coupon code will be removed if the user continues shopping and adds more items to their cart.
 
+Example:
+
+!uploads/99-Updates/CartEditor.png(99 Updates - Cart Editor)!
+
 h3. Template Information
 
 *We have added these templates:*
