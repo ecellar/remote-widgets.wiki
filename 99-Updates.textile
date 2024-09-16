@@ -1,6 +1,7 @@
 h2. New Side Cart and Cart Editor Functionality
 
-__Released 9/16/2024__
+bq{color:red;}. ATTENTION: This information is for the planned 9/23/24 evening release.
+Links to the new/updated templates and CSS will be available then.
 
 h3. Side Cart
 
@@ -36,21 +37,21 @@ h3. Template Information
 
 *We have added these templates:*
 
-"Cart.html":https://cdn.ecellar-rw.com/1/docs/cart/Cart.html
-"Cart__AllocatedProduct.html":https://cdn.ecellar-rw.com/1/docs/cart/Cart__AllocatedProduct.html
-"Cart__DiscountName.html":https://cdn.ecellar-rw.com/1/docs/cart/Cart__DiscountName.html
-"Cart__Product__Option.html":https://cdn.ecellar-rw.com/1/docs/cart/Cart__Product__Option.html
-"Cart__Product_A.html":https://cdn.ecellar-rw.com/1/docs/cart/Cart__Product_A.html
-"Cart__Product_B.html":https://cdn.ecellar-rw.com/1/docs/cart/Cart__Product_B.html
+Cart.html
+Cart__AllocatedProduct.html
+Cart__DiscountName.html
+Cart__Product__Option.html
+Cart__Product_A.html
+Cart__Product_B.html
 
-"SideCart.html":https://cdn.ecellar-rw.com/1/docs/cart/SideCart.html
-"SideCart__AllocatedProduct.html":https://cdn.ecellar-rw.com/1/docs/cart/SideCart__AllocatedProduct.html
-"SideCart__DiscountName.html":https://cdn.ecellar-rw.com/1/docs/cart/SideCart__DiscountName.html
-"SideCart__Product__Option.html":https://cdn.ecellar-rw.com/1/docs/cart/SideCart__Product__Option.html
-"SideCart__Product_A.html":https://cdn.ecellar-rw.com/1/docs/cart/SideCart__Product_A.html
-"SideCart__Product_B.html":https://cdn.ecellar-rw.com/1/docs/cart/SideCart__Product_B.html
-"SideCart__SuggestedProduct_A.html":https://cdn.ecellar-rw.com/1/docs/cart/SideCart__SuggestedProduct_A.html
-"SideCart__SuggestedProduct_B.html":https://cdn.ecellar-rw.com/1/docs/cart/SideCart__SuggestedProduct_B.html
+SideCart.html
+SideCart__AllocatedProduct.html
+SideCart__DiscountName.html
+SideCart__Product__Option.html
+SideCart__Product_A.html
+SideCart__Product_B.html
+SideCart__SuggestedProduct_A.html
+SideCart__SuggestedProduct_B.html
 
 *We have removed these templates:*
 
@@ -64,13 +65,13 @@ GeneralCartRemoveAllocated.html
 
 *We have made a minor addition to this template (used by Side Kick):*
 
-"AddedToCart.html":https://cdn.ecellar-rw.com/1/docs/cart/AddedToCart.html (new data-ecp-x-limit="2" for suggestions)
+AddedToCart.html
 
-New and Updated templates are marked with the 9/16/24 date in the [[12 Template Directory]].
+New and Updated templates are marked with the 9/23/24 date in the [[12 Template Directory]].
 
 h3. New CSS
 
-New CSS classes have been added to our default theme. The new classes can be seen in multiple places in our "source file":https://cdn.ecellar-rw.com/1/docs/css/ecp-theme.css, labeled with:
+New CSS classes have been added to our default theme. The new classes can be seen in multiple places in our source file, labeled with:
 
 pre. /* === CART UPDATES RELEASE === */
 
