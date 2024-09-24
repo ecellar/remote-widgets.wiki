@@ -44,7 +44,7 @@ h3. Template Information
 
 *We have added these templates:*
 
-"Cart.html:https://cdn.ecellar-rw.com/1/docs/cart/Cart.html
+"Cart.html":https://cdn.ecellar-rw.com/1/docs/cart/Cart.html
 "Cart__AllocatedProduct.html":https://cdn.ecellar-rw.com/1/docs/cart/Cart__AllocatedProduct.html
 "Cart__DiscountName.html":https://cdn.ecellar-rw.com/1/docs/cart/Cart__DiscountName.html
 "Cart__Product__Option.html":https://cdn.ecellar-rw.com/1/docs/cart/Cart__Product__Option.html
