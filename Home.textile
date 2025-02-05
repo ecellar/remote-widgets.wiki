@@ -15,7 +15,7 @@ Designer Widgets are designed to fit nicely into your site, inheriting the site'
 
 You may optionally change the styling, HTML markup and wording for every component. We've tried to make it as simple as possible for you to create something that you love.
 
-To sign up for Designer Widgets access, "request an API Key":https://www.ecellar1.com/tools-for-designers or call us at 866-575-4500.
+To sign up for Designer Widgets access, "request an API Key":https://www.ecellar1.com/request-api-key/ or call us at 866-575-4500.
 
 To begin using Designer Widgets, go to our [[01 Getting Started]] page or browse the [[00 Table of Contents]].
 
