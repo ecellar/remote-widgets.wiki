@@ -246,10 +246,11 @@ Repeat for "sign_up" trigger.
 Repeat for "join_group" trigger.
 !uploads/ga4/022a_-_GTM_-_Triggers_-_Join_Group.png(Google Tag Manager Triggers - join_group)!
 
+Repeat for "reservation" trigger.
+!uploads/ga4/022b_-_GTM_-_Triggers_-_Reservation.png(Google Tag Manager Triggers - reservation)!
 
-
-
-
+Repeat for "reservation_with_purchase" trigger.
+!uploads/ga4/022c_-_GTM_-_Triggers_-_Reservation_With_Purchase.png(Google Tag Manager Triggers - reservation_with_purchase)!
 
 You should now have the following Triggers:
 !uploads/ga4/023_-_GTM_-_Triggers_-_List_of_all_Triggers.png(Google Tag Manager Triggers - List of all Triggers)!
@@ -311,6 +312,12 @@ Repeat for "sign_up" using "method" parameter and appropriate Trigger.
 Repeat for "join_group" using "group_id" parameter and appropriate Trigger.
 !uploads/ga4/036a_-_GTM_-_Tags_-_Join_Group.png(Google Tag Manager Tags - Join Group)!
 
+Repeat for "reservation" using new "ReservationData" parameter and appropriate Trigger.
+!uploads/ga4/036b_-_GTM_-_Tags_-_Reservation_Requested.png(Google Tag Manager Tags - Reservation Requested)!
+
+Include the reservation data by creating a new variable with all the data layer variables
+!uploads/ga4/036c_-_GTM_-_Tags_-_Reservation_Request_Data_Variables.png(Google Tag Manager Tags - Reservation Requested)!
+
 You should now have the following Tags:
 !uploads/ga4/037_-_GTM_-_Tags_-_List_of_all_Tags.png(Google Tag Manager Tags - List of all Tags)!
 
@@ -359,4 +366,3 @@ Designer Widgets will now report the following information via pixel standard ev
 * Join List Completed
 * Wine Club Join Completed
 * Dynamic "page" view changes
-
