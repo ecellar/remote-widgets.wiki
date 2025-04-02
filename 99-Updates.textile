@@ -6,7 +6,7 @@ Reservation request data is now sent to Google Analytics when stats are enabled.
 
 Sites using Google Tag Manager (ga4gtm) will need to configure additional variables, triggers and tags to forward the data to Google Analytics. 
 
-h2. New Data Layer Variables:
+h3. New Data Layer Variables:
 
 * location
 * number_tasting
@@ -17,12 +17,12 @@ h2. New Data Layer Variables:
 * reservation_type
 * station
 
-h2. New Trigger Events
+h3. New Trigger Events
 
 * reservation
 * reservation_with_purchase
 
-h2. New/Updated Tags
+h3. New/Updated Tags
 
 * Reservation Requested (assign both new triggers and use all the new data variables)
 * Purchase (assign new trigger reservation_with_purchase)
