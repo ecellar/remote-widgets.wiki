@@ -1,3 +1,80 @@
+h2. Replaced Credit Card Tokenization Forms
+
+__Released 5/13/2025__
+
+The new forms allow for each field to be independently located in the HTML markup and provide much more control over the CSS applied to the form fields. We inspect the cardholder_name input field as well as the cancel button to pass your CSS styles to render the hosted PayFields. We also apply the following CSS rules:
+
+bc.				"button": {
+					"background-color": "#808080",
+					"border-color": "#696969",
+					"color": "#fff"
+				},
+				"input.card-number":{
+					"border-bottom":"none"
+				},
+				"input.card-expiration":{
+					"border-right":"none"
+				},
+				".card-number.card-type-visa":{
+					background:"rgba(0,0,0,0) url(https://client-assets.ecellar1.com/dw/img/logo-visa@2x.png) no-repeat right",
+					"background-position-y":"4px",
+					"background-size":"70px 72px"
+				},
+				".card-number.card-type-mastercard":{
+					background:"rgba(0,0,0,0) url(https://client-assets.ecellar1.com/dw/img/logo-mastercard@2x.png) no-repeat right",
+					"background-position-y":"4px",
+					"background-size":"70px 72px"
+				},
+				".card-number.card-type-discover":{
+					background:"rgba(0,0,0,0) url(https://client-assets.ecellar1.com/dw/img/logo-discover@2x.png) no-repeat right",
+					"background-position-y":"4px",
+					"background-size":"70px 72px"
+				},
+				".card-number.card-type-jcb":{
+					background:"rgba(0,0,0,0) url(https://client-assets.ecellar1.com/dw/img/logo-jcb@2x.png) no-repeat right",
+					"background-position-y":"4px",
+					"background-size":"70px 72px"
+				},
+				".card-number.card-type-amex":{
+					background:"rgba(0,0,0,0) url(https://client-assets.ecellar1.com/dw/img/logo-amex@2x.png) no-repeat right",
+					"background-position-y":"4px",
+					"background-size":"70px 72px"
+				}
+
+You can replace all of those rules by including your own default PayFields rules in your epubOptions like this:
+
+bc. epubOptions = {
+	payFieldStyles: {
+		"button": {
+			"background-color": "#333333",
+			"border-color": "#777777",
+			"color": "#dddddd"
+		},
+		"input":{
+			"font-weight":"bold"
+		}
+	}
+}
+
+h3. Template Information
+
+*We have added these templates:*
+
+"GPPayFields.html":https://cdn.ecellar-rw.com/1/docs/core/GPPayFields.html
+
+*We have removed these templates:*
+
+OEPayform.html
+oehandler.html
+
+h3. New CSS
+
+New CSS classes have been added to our default theme. The new classes can be seen in our "source file":https://cdn.ecellar-rw.com/1/docs/css/ecp-theme.css, labeled with:
+
+pre. /* === GLOBAL PAYMENTS PAYFIELDS RELEASE === */
+
+IMPORTANT: if you are not loading our default theme in your site, you will need the new classes to format the enhanced functionality.
+
 h2. New Side Cart and Cart Editor Functionality
 
 __Released 9/23/2024__
