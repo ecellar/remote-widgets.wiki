@@ -4,7 +4,7 @@ __Released 5/13/2025__
 
 The new forms allow for each field to be independently located in the HTML markup and provide much more control over the CSS applied to the form fields. We inspect the cardholder_name input field as well as the cancel button to pass your CSS styles to render the hosted PayFields. We also apply the following CSS rules:
 
-bc.				"button": {
+bc. 			"button": {
 					"background-color": "#808080",
 					"border-color": "#696969",
 					"color": "#fff"
