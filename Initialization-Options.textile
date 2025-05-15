@@ -238,6 +238,23 @@ bc. {
   has_orders: true
 }
 
+h3. PayFields Custom CSS
+
+Replace the default CSS styles with your own custom CSS rules for all PayFields:
+
+bc. epubOptions = {
+  payFieldStyles: {
+    "button": {
+      "background-color": "#333333",
+      "border-color": "#777777",
+      "color": "#dddddd"
+    },
+    "input":{
+      "font-weight":"bold"
+    }
+  }
+}
+
 h2. Development settings
 
 h3. disableCache: @<boolean>@

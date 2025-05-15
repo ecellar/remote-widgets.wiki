@@ -280,7 +280,7 @@ h2. Core
 This is a core template and should generally not be customized.
 
 |_. Template|_.Date Added|_.ADA|
-|"OEPayform":https://cdn.ecellar-rw.com/1/docs/core/OEPayform.html||*|
+|"GPPayFields":https://cdn.ecellar-rw.com/1/docs/core/GPPayFields.html|5/13/25|*|
 
 h2. Login
 
