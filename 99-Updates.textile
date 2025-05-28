@@ -1,4 +1,4 @@
-h2. Newsletter Signup Form, Expanded Support for Customer Tags, Google Analytics Reservation Event and more...
+h2. Newsletter Signup Form, More Support for Customer Tags, Google Analytics Reservation Event and more...
 
 __Released 5/28/25__
 
@@ -15,7 +15,7 @@ Notes:
 1. Container-based CSS is used to stack the inputs as needed, so this should work nicely for a variety of uses.
 2. For Google Analytics users, a new @epubJoinNewsletter@ event is fired, emitting the same properties as the existing @epubJoinList@ event.
 
-h3. Expanded Support for Customer Tags
+h3. More Support for Customer Tags
 
 Clients may now use the ACP to select Customer Tags to appear in these Designer Widget forms:
 
