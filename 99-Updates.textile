@@ -1,9 +1,32 @@
-h2. New Newsletter Signup Form
+h2. New Newsletter Signup Form, Expanded Support for Customer Tags, Google Analytics Reservation Event and more...
 
-New omni div:
-- <div data-ecp-newsletter-signup></div>
+__Released 5/28/25__
 
-- and new customer tags display
+h3. Newsletter Signup Form
+
+You may now add a lightweight Newsletter Signup form to any SPA-enabled page on your client's website. To do so, include this HTML element where you want the form to appear (typically in a site footer):
+
+bc. <div data-ecp-newsletter-signup></div>
+
+It will render a small form with 3 required inputs: first name, last name and email address. Upon submission, a new customer account will be created, with a fabricated password. The new customer will NOT automatically be logged in.
+
+Notes:
+
+1. Container-based CSS is used to stack the inputs as needed, so this should work nicely for a variety of uses.
+2. For Google Analytics users, a new @epubJoinNewsletter@ event is fired, emitting the same properties as the existing @epubJoinList@ event.
+
+h3. Expanded Support for Customer Tags
+
+Clients may now use the ACP to select Customer Tags to appear in these Designer Widget forms:
+
+- Create Account
+- Sign In > Email Not Found > Create Account
+- Join List
+- My Account > Edit Profile
+
+See below for the templates that have been updated to support this functionality.
+
+
 
 h3. New Templates
 
@@ -32,12 +55,15 @@ IMPORTANT: Our default set of templates will automatically display the new enhan
 
 h3. Removed Templates
 
+These templates have been removed from the system. The new *Base* templates listed above are used instead.
+
 *Signup*
 
 JoinList__TagMultiple.html
 JoinList__TagMultiple__Choice.html
 JoinList__TagSingle.html
 JoinList__TagSingle__Choice.html
+
 
 h3. New CSS
 
@@ -46,10 +72,6 @@ New CSS classes have been added to our default theme. The new classes can be see
 pre. /* === CUSTOMER TAGS RELEASE === */
 
 IMPORTANT: if you are not loading our default theme in your site, you will need the new classes to format the enhanced functionality.
-
-h3. New stats action
-
-- epubJoinNewsletter
 
 h2. Google Analytics Reservation Event
 
