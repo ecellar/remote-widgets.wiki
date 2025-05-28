@@ -1,3 +1,34 @@
+h2. Google Analytics Reservation Event
+
+__Released 4/14/2025__
+
+Reservation request data is now sent to Google Analytics when stats are enabled. Reservations that create orders will also submit purchase event data to the data layer. 
+
+Sites using Google Tag Manager (ga4gtm) will need to configure additional variables, triggers and tags to forward the data to Google Analytics. 
+
+h3. New Data Layer Variables:
+
+* location
+* number_tasting
+* party_size
+* reservation_start
+* reservation_end
+* reservation_id
+* reservation_type
+* station
+
+h3. New Trigger Events
+
+* reservation
+* reservation_with_purchase
+
+h3. New/Updated Tags
+
+* Reservation Requested (assign both new triggers and use all the new data variables)
+* Purchase (assign new trigger reservation_with_purchase)
+
+Documentation for configuring Google Analytics and Google Tag Manager have been updated: [[Reporting Analytical Statistics]]. 
+
 h2. Replaced Credit Card Tokenization Forms
 
 __Released 5/13/2025__

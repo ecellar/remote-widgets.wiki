@@ -8,7 +8,7 @@ bc. epubOptions = {
   stats: {ga4gtag: true}
 }
 
-bq. The example above instructs Designer Widgets to provide data to Google Analytics 4 using a simple Google Tag (not Google Tag Manager). This is the modern, simple, way of implementing Google Analytics 4. We also support passing data through Google Tag Manager with *ga4gtm: true*. You should only use ONE of these for sending data to Google Analytics 4. Facebook pixel is enabled with *fbq: true*. While it may be possible to map data from Google Tag Manager into Facebook Pixel, we are not able to help you configure GTM for that. The legacy Google Analytics integrations remain with documentation below, please note these are now *deprecated and no longer supported*.
+bq. The example above instructs Designer Widgets to provide data to Google Analytics 4 using a simple Google Tag (not Google Tag Manager). This is the modern, simple, way of implementing Google Analytics 4. We also support passing data through Google Tag Manager with *ga4gtm: true*. You should only use ONE of these for sending data to Google Analytics 4. Facebook pixel is enabled with *fbq: true*. While it may be possible to map data from Google Tag Manager into Facebook Pixel, we are not able to help you configure GTM for that. 
 
 
 h2. Prerequisites 
@@ -21,8 +21,6 @@ h2. Section Links
 * "Google Analytics 4 stand alone":#google-analytics-4-stand-alone
 * "Google Analytics 4 via Google Tag Manager":#google-analytics-4-via-google-tag-manager
 * "Facebook Pixel":#facebook-pixel
-* "&#40;Deprecated&#41; Google Analytics via Google Tag Manager":#deprecated-google-analytics-via-google-tag-manager
-* "&#40;Deprecated&#41; Google Analytics stand alone":#deprecated-google-analytics
 
 
 h2. Google Analytics 4 Stand Alone
@@ -55,6 +53,9 @@ To track "Create Account", "Join List" and "Join Club" events as "Conversions", 
 To track "Create Subscription" events for existing customers as "Conversions", find or create an Event named "join_group" and toggle that to enable it as a Conversion metric.
 !uploads/ga4/002a_-_GA4_Admin_-_Events_-_Mark_join_group_as_Conversion.png(Google Analytics 4 Setup - join_group Event)!
 
+To track "Reservation Requested" events as "Conversions", find or create Events named "reservation" and "reservation_with_purchase" and toggle that to enable it as a Conversion metric.
+!uploads/ga4/002b_-_GA4_Admin_-_Events_-_Mark_reservation_as_Conversion.png(Google Analytics 4 Setup - reservation Event)!
+
 Designer Widgets will now report the following information via recommended GA4 events:
 
 * Cart Add / Remove / Update (with product sku, quantity and name)
@@ -68,6 +69,7 @@ Designer Widgets will now report the following information via recommended GA4 e
 * Join List Completed
 * Wine Club Join Completed (with tier name)
 * Customer Create Club Subscription (with tier name)
+* Reservation Requested (with purchase data)
 
 You may see some of the statistics immediately in the real time reporting, though some things are delayed (in Google Analytics) by up to 24 hours. 
 
@@ -102,6 +104,8 @@ To track "Create Account", "Join List" and "Join Club" events as "Conversions", 
 To track "Create Subscription" events for existing customers as "Conversions", find or create an Event named "join_group" and toggle that to enable it as a Conversion metric.
 !uploads/ga4/002a_-_GA4_Admin_-_Events_-_Mark_join_group_as_Conversion.png(Google Analytics 4 Setup - join_group Event)!
 
+To track "Reservation Requested" events as "Conversions", find or create Events named "reservation" and "reservation_with_purchase" and toggle that to enable it as a Conversion metric.
+!uploads/ga4/002b_-_GA4_Admin_-_Events_-_Mark_reservation_as_Conversion.png(Google Analytics 4 Setup - reservation Event)!
 
 *Create the Variables, Triggers and Tags in Google Tag Manager*
 
@@ -116,6 +120,14 @@ You'll need to create a Variable for each piece of data in the Google Analytics 
 * transaction_id
 * method
 * group_id
+* location
+* number_tasting
+* party_size
+* reservation_start
+* reservation_end
+* reservation_id
+* reservation_type
+* station
 
 You'll also want to create a Variable with your GA4 tag id so you don't have to enter it manually for every tag later, we'll start with that:
 
@@ -155,6 +167,30 @@ Repeat for the "method" variable.
 Repeat for the "group_id" variable.
 !uploads/ga4/010a_-_GTM_-_Variables_-_group_id.png(Google Tag Manager Variables - Group ID Variable)!
 
+Repeat for the "location" variable.
+!uploads/ga4/010b_-_GTM_-_Variables_-_location.png(Google Tag Manager Variables - Location Variable)!
+
+Repeat for the "number_tasting" variable.
+!uploads/ga4/010c_-_GTM_-_Variables_-_number_tasting.png(Google Tag Manager Variables - Number Tasting Variable)!
+
+Repeat for the "party_size" variable.
+!uploads/ga4/010d_-_GTM_-_Variables_-_party_size.png(Google Tag Manager Variables - Party Size Variable)!
+
+Repeat for the "reservation_start" variable.
+!uploads/ga4/010e_-_GTM_-_Variables_-_reservation_start.png(Google Tag Manager Variables - Reservation Start Time Variable)!
+
+Repeat for the "reservation_end" variable.
+!uploads/ga4/010f_-_GTM_-_Variables_-_reservation_end.png(Google Tag Manager Variables - Reservation End Time Variable)!
+
+Repeat for the "reservation_id" variable.
+!uploads/ga4/010g_-_GTM_-_Variables_-_reservation_id.png(Google Tag Manager Variables - Reservation ID Variable)!
+
+Repeat for the "reservation_type" variable.
+!uploads/ga4/010h_-_GTM_-_Variables_-_reservation_type.png(Google Tag Manager Variables - Reservation Type Variable)!
+
+Repeat for the "station" variable.
+!uploads/ga4/010i_-_GTM_-_Variables_-_station.png(Google Tag Manager Variables - Station Variable)!
+
 You should now have the following User-Defined Variables:
 !uploads/ga4/011_-_GTM_-_Variables_-_List_of_all_Variables.png(Google Tag Manager Variables - List of all Variables)!
 
@@ -171,6 +207,8 @@ Next, you'll create Triggers for all the events you want to pass along to Google
 * purchase
 * sign_up
 * join_group
+* reservation
+* reservation_with_purchase
 
 Navigate to "Triggers" and click the "New" button.
 !uploads/ga4/012_-_GTM_-_Triggers_-_Create_New_Trigger.png(Google Tag Manager Triggers - Create New)!
@@ -208,6 +246,12 @@ Repeat for "sign_up" trigger.
 Repeat for "join_group" trigger.
 !uploads/ga4/022a_-_GTM_-_Triggers_-_Join_Group.png(Google Tag Manager Triggers - join_group)!
 
+Repeat for "reservation" trigger.
+!uploads/ga4/022b_-_GTM_-_Triggers_-_Reservation.png(Google Tag Manager Triggers - reservation)!
+
+Repeat for "reservation_with_purchase" trigger.
+!uploads/ga4/022c_-_GTM_-_Triggers_-_Reservation_With_Purchase.png(Google Tag Manager Triggers - reservation_with_purchase)!
+
 You should now have the following Triggers:
 !uploads/ga4/023_-_GTM_-_Triggers_-_List_of_all_Triggers.png(Google Tag Manager Triggers - List of all Triggers)!
 
@@ -224,6 +268,7 @@ Using the Variables and Triggers created above, you'll create Tags for each even
 * purchase
 * sign_up
 * join_group
+* reservation
 
 Navigate to "Tags" and click the "New" button.
 !uploads/ga4/024_-_GTM_-_Tags_-_Create_New_Tag.png(Google Tag Manager Tags - Create New)!
@@ -267,6 +312,12 @@ Repeat for "sign_up" using "method" parameter and appropriate Trigger.
 Repeat for "join_group" using "group_id" parameter and appropriate Trigger.
 !uploads/ga4/036a_-_GTM_-_Tags_-_Join_Group.png(Google Tag Manager Tags - Join Group)!
 
+Repeat for "reservation" using new "ReservationData" parameter and appropriate Trigger.
+!uploads/ga4/036b_-_GTM_-_Tags_-_Reservation_Requested.png(Google Tag Manager Tags - Reservation Requested)!
+
+Include the reservation data by creating a new variable with all the data layer variables
+!uploads/ga4/036c_-_GTM_-_Tags_-_Reservation_Request_Data_Variables.png(Google Tag Manager Tags - Reservation Requested)!
+
 You should now have the following Tags:
 !uploads/ga4/037_-_GTM_-_Tags_-_List_of_all_Tags.png(Google Tag Manager Tags - List of all Tags)!
 
@@ -291,6 +342,7 @@ Designer Widgets will now report the following information via recommended GA4 e
 * Account Created
 * Join List Completed
 * Wine Club Join Completed (with tier name)
+* Reservation Requested (with purchase data)
 
 You may see some of the statistics immediately in the real time reporting, though some things are delayed (in Google Analytics) by up to 24 hours. 
 
@@ -314,221 +366,3 @@ Designer Widgets will now report the following information via pixel standard ev
 * Join List Completed
 * Wine Club Join Completed
 * Dynamic "page" view changes
-
-
-h2. DEPRECATED Google Analytics via Google Tag Manager
-
-*This is deprecated and no longer supported.* You should already have page view statistics showing in Google Analytics. To get even more information from your DW installation enable additional events by adjusting the DW config to include *{stats: gtm: true}*.
-
-bc. epubOptions = {
-  APIKey: 'XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX',
-  pathRoot: '/shop/',
-  stats: {gtm: true}
-}
-
-The default settings in Google Analytics and Google Tag Manager are to ignore ecommerce data. *It's critical to enable enhanced ecommerce statistics in BOTH Google Analytics and Google Tag Manager.*  
-
-In Google Analytics select the correct account and view, then click _"Admin"_ (the cog menu icon) and open *"Ecommerce Settings"*. Enable both ecommerce and enhanced ecommerce reporting. While you're in here, configure the _checkout funnel steps_ as: *1 Delivery*, *2 Billing*, *3 Payment*, *4 Review*. 
-
-*Enable enhanced ecommerce in Google Analytics* (setup the checkout funnel too)
-!uploads/GA_Setup_-_Ecommerce.png(Google Analytics Setup - enhanced ecommerce)!
-
-In Google Tag Manager select the correct account and workspace, then click to view your *Variables*. Find your _"Google Analytics Settings"_ variable and click to edit, check to enable enhanced ecommerce features and check the box to use the data layer.
-
-*Enable enhanced ecommerce in Google Tag Manager - Variables - Google Analytics Settings* (don't worry about the "fields to set", we'll get to those below)
-!uploads/GTM_Setup_-_Variables_-_GA_Settings.png(GTM Setup - Variables - GA Settings)!
-
-Designer Widgets will report 4 different Goals: *Create Account*, *Join List*, *Join Club* (new customer), and *Complete Checkout*. Let's configure the goals in Google Analytics by selecting the correct account and view, then click _"Admin"_ and open *"Goals"*. 
-
-*Create Account*
-Click to create a _New Goal_, use a Template -> Acquisition -> _Create an Account_ and click continue. Give the goal a description like _"Create an Account"_ and choose type _"Event"_ and click continue. The event conditions should have the *Category* set to *"epubEvent"*, the *Action* set to *"epubCreateAccount"* and Yes to using the event value as the goal value, click Save. 
-
-*Create Account - Step 1*
-!uploads/GA_Setup_-_Goal_1_Create_Account_-_Step_1.png(GA - Create Goal - Create Account - Step 1)!
-
-*Create Account - Step 2*
-!uploads/GA_Setup_-_Goal_1_Create_Account_-_Step_2.png(GA - Create Goal - Create Account - Step 2)!
-
-*Create Account - Step 3*
-!uploads/GA_Setup_-_Goal_1_Create_Account_-_Step_3.png(GA - Create Goal - Create Account - Step 3)!
-
-*Join List*
-Click to create a _New Goal_, use a Template -> Acquisition -> _Create an Account_ and click continue. Give the goal a description like _"Join List"_ and choose type _"Event"_ and click continue. The event conditions should have the *Category* set to *"epubEvent"*, the *Action* set to *"epubJoinList"* and Yes to using the event value as the goal value, click Save. 
-
-*Join List - Step 3*
-!uploads/GA_Setup_-_Goal_2_Join_List.png(GA - Create Goal - Join List - Step 3)!
-
-*Join Club*
-Click to create a _New Goal_, use a Template -> Revenue -> _Register Online_ and click continue. Give the goal a description like _"Join Club"_ and choose type _"Event"_ and click continue. The event conditions should have the *Category* set to *"epubEvent"*, the *Action* set to *"epubJoinClub"* and Yes to using the event value as the goal value, click Save. Note: you can create separate goals for each club tier by setting the "Label" to your club tier's public name.
-
-*Join Club - Step 3*
-!uploads/GA_Setup_-_Goal_3_Join_Club.png(GA - Create Goal - Join Club - Step 3)!
-
-*Complete Checkout*
-Click to create a _New Goal_, use a Template -> Revenue -> _Buy Tickets_ and click continue. Give the goal a description like _"Complete Purchase"_ and choose type _"Event"_ and click continue. The event conditions should have the *Category* set to *"epubEvent"*, the *Action* set to *"epubCheckoutComplete"* and Yes to using the event value as the goal value, click Save. 
-
-*Complete Checkout - Step 3*
-!uploads/GA_Setup_-_Goal_4_Complete_Checkout.png(GA - Create Goal - Checkout Complete - Step 3)!
-
-Now that Google Analytics is configured to track all this new data we need to *configure Google Tag Manager* to send it all through from your website. There are three main components we'll be using in Google Tag Manager: *Variables* (maps the DW data into GTM), *Triggers* (maps the DW events), and *Tags* (sends data to GA).
-
-We'll start by configuring the Variables in Google Tag Manager, select the correct account and workspace then open *Variables*. We have five variables to define: *pageTitle*, *pagePath*, *action*, *label* and *value*.
-
-*pageTitle* 
-Under _"User-Defined Variables"_ click to add a _"New"_ variable, replace *"Untitled Variable"* with *"dlv - pageTitle"*. Click the pencil icon to choose a variable type, under *"Page Variables"* choose *"Data Layer Variable"* and set the *Data Layer Variable Name* to *"pageTitle"* then click Save.
-
-*pageTitle*
-!uploads/GTM_Setup_-_Variables_-_PageTitle.png(User Defined Variable  - dlv - pageTitle)!
-
-*pagePath* 
-Under _"User-Defined Variables"_ click to add a _"New"_ variable, replace *"Untitled Variable"* with *"dlv - pagePath"*. Click the pencil icon to choose a variable type, under *"Page Variables"* choose *"Data Layer Variable"* and set the *Data Layer Variable Name* to *"pagePath"* then click Save.
-
-*pagePath*
-!uploads/GTM_Setup_-_Variables_-_PagePath.png(User Defined Variable  - dlv - pagePath)!
-
-*action* 
-Under _"User-Defined Variables"_ click to add a _"New"_ variable, replace *"Untitled Variable"* with *"dlv - action"*. Click the pencil icon to choose a variable type, under *"Page Variables"* choose *"Data Layer Variable"* and set the *Data Layer Variable Name* to *"action"* then click Save.
-
-*action*
-!uploads/GTM_Setup_-_Variables_-_action.png(User Defined Variable  - dlv - action)!
-
-*label* 
-Under _"User-Defined Variables"_ click to add a _"New"_ variable, replace *"Untitled Variable"* with *"dlv - label"*. Click the pencil icon to choose a variable type, under *"Page Variables"* choose *"Data Layer Variable"* and set the *Data Layer Variable Name* to *"label"* then click Save.
-
-*label*
-!uploads/GTM_Setup_-_Variables_-_label.png(User Defined Variable  - dlv - label)!
-
-*value* 
-Under _"User-Defined Variables"_ click to add a _"New"_ variable, replace *"Untitled Variable"* with *"dlv - value"*. Click the pencil icon to choose a variable type, under *"Page Variables"* choose *"Data Layer Variable"* and set the *Data Layer Variable Name* to *"value"* then click Save.
-
-*value*
-!uploads/GTM_Setup_-_Variables_-_value.png(User Defined Variable  - dlv - value)!
-
-With the variables mapped from the data layer, and while we're still here at the variables, let's edit your _Google Analytics Settings_ variable to include the _pageTitle_ and _pagePath_ for dynamically loaded DW "pages". Click your GA Settings variable and then click the pencil to edit. Under *"Fields to Set"* click *"Add Field"* and enter *"title"* as the *"Field Name"* and *"{{dlv - pageTitle}}"* as the *"Value"*. Click *"Add Field"* again to add *"page"* with the *Value* *"{{dlv - pagePath}}"*. Click Save.
-
-*Map Page Path and Title - Google Analytics Settings*
-!uploads/GTM_Setup_-_Variables_-_GA_Settings.png(GTM Setup - Variables - GA Settings)!
-
-Next up we'll configure two *Triggers*: *epubEvent* and *epubPageView*. 
-
-*epubEvent*
-Click into *Triggers*, click _"New"_ and replace *"Untitled Trigger"* with *"epubEvent"*. Next, click the pencil to configure the trigger and scroll down to _"Other"_ and choose *"Custom Event"*, enter *"epubEvent"* as the *"Event Name"* and click Save.
-
-*epubEvent*
-!uploads/GTM_Setup_-_Trigger_Event.png(GTM - Trigger - epubEvent)!
-
-*epubPageView*
-Click into *Triggers*, click _"New"_ and replace *"Untitled Trigger"* with *"epubPageView"*. Next, click the pencil to configure the trigger and scroll down to _"Other"_ and choose *"Custom Event"*, enter *"epubPageView"* as the *"Event Name"* and click Save.
-
-*epubPageView*
-!uploads/GTM_Setup_-_Trigger_Page_View.png(GTM - Trigger - epubPageView)!
-
-_*We're on to the home-stretch*_, let's assign these new triggers to some *Tags*. Click to open your existing *GA Universal Analytics Tag*, click to edit _"firing triggers"_ and add *"epubPageView"*, then Save.
-
-*Existing GA Tag*
-!uploads/GTM_Setup_-_Tag_GA_Page_View_add_new_Trigger.png(GTM - Tag - GA add epubPageView Trigger)!
-
-Now we need to create a *NEW Tag* named *"epub Events Tag"*, it is also a *"Google Analytics Universal Analytics"* type with the trigger *"epubEvents"*. The *"Track Type"* is *"Event"*, the *"Category"* is *"epubEvent"*, the *"Action"* is *"{{dlv - action}}"*, the *"Label"* is *"{{dlv - label}}"*, and the *"Value"* is *"{{dlv - value}}"*
-
-*New GA Event Tag*
-!uploads/GTM_Setup_-_Tag_GA_Event.png(GTM - New GA Event Tag epubEvent)!
-
-h3. FINALLY, we can Preview, Submit, and PUBLISH the changes to our GTM Workspace.
-
-*Save*
-!uploads/GTM_Setup_-_Complete_-_SAVE.png(GTM - Save workspace changes)!
-
-*Publish*
-!uploads/GTM_Setup_-_Complete_-_PUBLISH.png(GTM - Publish workspace changes)!
-
-Designer Widgets will now report the following information via enhanced ecommerce:
-
-* Cart Add / Remove / Update (with product sku, quantity and name)
-* Product Impressions (with product category, sku, name, price and position)
-* Product Detail Impressions (with product sku, name and price)
-* Checkout Start (with product sku, quantity, name and price)
-* Checkout Step Start/Complete (Delivery, Billing, Payment Method, Review)
-* Checkout Complete (with total, tax, shipping, and product sku, quantity, name and price)
-* Dynamic "page" view changes
-
-Additionally, the following will be reported via custom events
-
-* Account Created
-* Join List Completed
-* Wine Club Join Completed (with tier name)
-
-
-h2. DEPRECATED Google Analytics
-
-*This is deprecated and no longer supported.* You should already have page view statistics showing in Google Analytics, to get even more information from your DW installation enable additional events by adjusting the config for DW to include *{stats: ga: true}*.
-
-bc. epubOptions = {
-  APIKey: 'XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX',
-  pathRoot: '/shop/',
-  stats: { ga: true}
-}
-
-The default tracking code does not enable the enhanced ecommerce statistics plugin, it's vital that your tracking code include *ga('require', 'ec')* like this example:
-
-bc. <script>
-  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
-  ga('create', 'UA-XXXXXXXX-Y', 'auto');
-  ga('require', 'ec');
-  ga('send', 'pageview');
-</script>
-
-Additionally, the default settings in Google Analytics are to ignore ecommerce data. *It's critical to enable enhanced ecommerce statistics in Google Analytics.*  In Google Analytics select the correct account and view, then click _"Admin"_ (the cog menu icon) and open *"Ecommerce Settings"*. Enable both ecommerce and enhanced ecommerce reporting. While you're in here, configure the _checkout funnel steps_ as: *1 Delivery*, *2 Billing*, *3 Payment*, *4 Review*. 
-
-*Enable enhanced ecommerce in Google Analytics* (setup the checkout funnel too)
-!uploads/GA_Setup_-_Ecommerce.png(Google Analytics Setup - enhanced ecommerce)!
-
-Designer Widgets will report 4 different Goals: *Create Account*, *Join List*, *Join Club* (new customer), and *Complete Checkout*. Let's configure the goals in Google Analytics by selecting the correct account and view, then click _"Admin"_ and open *"Goals"*. 
-
-*Create Account*
-Click to create a _New Goal_, use a Template -> Acquisition -> _Create an Account_ and click continue. Give the goal a description like _"Create an Account"_ and choose type _"Event"_ and click continue. The event conditions should have the *Category* set to *"epubEvent"*, the *Action* set to *"epubCreateAccount"* and Yes to using the event value as the goal value, click Save. 
-
-*Create Account - Step 1*
-!uploads/GA_Setup_-_Goal_1_Create_Account_-_Step_1.png(GA - Create Goal - Create Account - Step 1)!
-
-*Create Account - Step 2*
-!uploads/GA_Setup_-_Goal_1_Create_Account_-_Step_2.png(GA - Create Goal - Create Account - Step 2)!
-
-*Create Account - Step 3*
-!uploads/GA_Setup_-_Goal_1_Create_Account_-_Step_3.png(GA - Create Goal - Create Account - Step 3)!
-
-*Join List*
-Click to create a _New Goal_, use a Template -> Acquisition -> _Create an Account_ and click continue. Give the goal a description like _"Join List"_ and choose type _"Event"_ and click continue. The event conditions should have the *Category* set to *"epubEvent"*, the *Action* set to *"epubJoinList"* and Yes to using the event value as the goal value, click Save. 
-
-*Join List - Step 3*
-!uploads/GA_Setup_-_Goal_2_Join_List.png(GA - Create Goal - Join List - Step 3)!
-
-*Join Club*
-Click to create a _New Goal_, use a Template -> Revenue -> _Register Online_ and click continue. Give the goal a description like _"Join Club"_ and choose type _"Event"_ and click continue. The event conditions should have the *Category* set to *"epubEvent"*, the *Action* set to *"epubJoinClub"* and Yes to using the event value as the goal value, click Save. Note: you can create separate goals for each club tier by setting the "Label" to your club tier's public name.
-
-*Join Club - Step 3*
-!uploads/GA_Setup_-_Goal_3_Join_Club.png(GA - Create Goal - Join Club - Step 3)!
-
-*Complete Checkout*
-Click to create a _New Goal_, use a Template -> Revenue -> _Buy Tickets_ and click continue. Give the goal a description like _"Complete Purchase"_ and choose type _"Event"_ and click continue. The event conditions should have the *Category* set to *"epubEvent"*, the *Action* set to *"epubCheckoutComplete"* and Yes to using the event value as the goal value, click Save. 
-
-*Complete Checkout - Step 3*
-!uploads/GA_Setup_-_Goal_4_Complete_Checkout.png(GA - Create Goal - Checkout Complete - Step 3)!
-
-Designer Widgets will now report the following information via enhanced ecommerce:
-
-* Cart Add / Remove / Update (with product sku, quantity and name)
-* Product Impressions (with product category, sku, name, price and position)
-* Product Detail Impressions (with product sku, name and price)
-* Checkout Start (with product sku, quantity, name and price)
-* Checkout Step Start/Complete (Delivery, Billing, Payment Method, Review)
-* Checkout Complete (with total, tax, shipping, and product sku, quantity, name and price)
-* Dynamic "page" view changes
-
-Additionally, the following will be reported via custom events
-
-* Account Created
-* Join List Completed
-* Wine Club Join Completed (with tier name)
