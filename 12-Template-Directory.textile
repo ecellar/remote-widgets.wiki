@@ -79,7 +79,8 @@ Modified 3/24/21: removed invalid country message||*|
 |"EditClubSubscription__PaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/EditClubSubscription__PaymentMethod.html||*|
 |"EditClubSubscription__Product":https://cdn.ecellar-rw.com/1/docs/account/EditClubSubscription__Product.html|3/16/20||
 |"EditClubSubscription__Product__MinSpend":https://cdn.ecellar-rw.com/1/docs/account/EditClubSubscription__Product__MinSpend.html|3/16/20||
-|"EditProfile":https://cdn.ecellar-rw.com/1/docs/account/EditProfile.html||*|
+|"EditProfile":https://cdn.ecellar-rw.com/1/docs/account/EditProfile.html
+Modified 5/23/25: added Customer Tags||*|
 |"EditShippingAddress":https://cdn.ecellar-rw.com/1/docs/account/EditShippingAddress.html
 Modified 3/24/21: removed invalid country and invalid state messages||*|
 |"GiftCardSearch.html":https://cdn.ecellar-rw.com/1/docs/account/GiftCardSearch.html|9/5/23||
@@ -292,7 +293,8 @@ These are used for customer sign in, sign out and other authentication related f
 
 |_. Template|_.Date Added|_.ADA|
 |"AccountFound":https://cdn.ecellar-rw.com/1/docs/login/AccountFound.html||*|
-|"CreateAccount":https://cdn.ecellar-rw.com/1/docs/login/CreateAccount.html||*|
+|"CreateAccount":https://cdn.ecellar-rw.com/1/docs/login/CreateAccount.html
+Modified 5/23/25: added Customer Tags||*|
 |"ForgotPassword":https://cdn.ecellar-rw.com/1/docs/login/ForgotPassword.html||*|
 |"ForgotPasswordComplete":https://cdn.ecellar-rw.com/1/docs/login/ForgotPasswordComplete.html|||
 |"LocateAccount":https://cdn.ecellar-rw.com/1/docs/login/LocateAccount.html||*|
@@ -399,7 +401,8 @@ These are used for various ways of creating a new customer account.
 Note: the templates used for joining a club are part of a workflow and work together to lead a user through the process. If you customize any of them, be sure to fully test the signup process.
 
 |_. Template|_.Date Added|_.ADA|
-|"CreateCustomer":https://cdn.ecellar-rw.com/1/docs/signup/CreateCustomer.html||*|
+|"CreateCustomer":https://cdn.ecellar-rw.com/1/docs/signup/CreateCustomer.html
+Modified 5/23/25: added Customer Tags||*|
 |"CreateCustomerThankYou":https://cdn.ecellar-rw.com/1/docs/signup/CreateCustomerThankYou.html
 Modified 2/25/20: new manage account link href value|||
 |"JoinClub":https://cdn.ecellar-rw.com/1/docs/signup/JoinClub.html|||
@@ -422,10 +425,16 @@ Modified 3/31/22: changed a message var name|||
 |"JoinClubSelectTier__Tier":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubSelectTier__Tier.html||*|
 |"JoinClubThankYou":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubThankYou.html
 Modified 2/25/20: new manage account link href value|||
-|"JoinList":https://cdn.ecellar-rw.com/1/docs/signup/JoinList.html||*|
-|"JoinList__TagMultiple":https://cdn.ecellar-rw.com/1/docs/signup/JoinList__TagMultiple.html||*|
-|"JoinList__TagMultiple__Choice":https://cdn.ecellar-rw.com/1/docs/signup/JoinList__TagMultiple__Choice.html||*|
-|"JoinList__TagSingle":https://cdn.ecellar-rw.com/1/docs/signup/JoinList__TagSingle.html||*|
-|"JoinList__TagSingle__Choice":https://cdn.ecellar-rw.com/1/docs/signup/JoinList__TagSingle__Choice.html|||
+|"JoinList":https://cdn.ecellar-rw.com/1/docs/signup/JoinList.html
+Modified 5/23/25: improved Customer Tags||*|
+|"JoinList__TagMultiple":https://cdn.ecellar-rw.com/1/docs/signup/JoinList__TagMultiple.html
+Removed 5/23/25||*|
+|"JoinList__TagMultiple__Choice":https://cdn.ecellar-rw.com/1/docs/signup/JoinList__TagMultiple__Choice.html
+Removed 5/23/25||*|
+|"JoinList__TagSingle":https://cdn.ecellar-rw.com/1/docs/signup/JoinList__TagSingle.html
+Removed 5/23/25||*|
+|"JoinList__TagSingle__Choice":https://cdn.ecellar-rw.com/1/docs/signup/JoinList__TagSingle__Choice.html
+Removed 5/23/25|||
 |"JoinListThankYou":https://cdn.ecellar-rw.com/1/docs/signup/JoinListThankYou.html
 Modified 2/25/20: new manage account link href value|||
+|"JoinNewsletter.html":https://cdn.ecellar-rw.com/1/docs/signup/JoinNewsletter.html|5/23/25||
