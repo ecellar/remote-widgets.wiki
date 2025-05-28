@@ -26,7 +26,34 @@ Clients may now use the ACP to select Customer Tags to appear in these Designer 
 
 See below for the templates that have been updated to support this functionality.
 
+h3. Google Analytics Reservation Event
 
+Reservation request data is now sent to Google Analytics when stats are enabled. Reservations that create orders will also submit purchase event data to the data layer. 
+
+Sites using Google Tag Manager (ga4gtm) will need to configure additional variables, triggers and tags to forward the data to Google Analytics. 
+
+*New Data Layer Variables*
+
+* location
+* number_tasting
+* party_size
+* reservation_start
+* reservation_end
+* reservation_id
+* reservation_type
+* station
+
+*New Trigger Events*
+
+* reservation
+* reservation_with_purchase
+
+*New/Updated Tags*
+
+* Reservation Requested (assign both new triggers and use all the new data variables)
+* Purchase (assign new trigger reservation_with_purchase)
+
+Documentation for configuring Google Analytics and Google Tag Manager have been updated: [[Reporting Analytical Statistics]]. 
 
 h3. New Templates
 
@@ -64,6 +91,7 @@ JoinList__TagMultiple__Choice.html
 JoinList__TagSingle.html
 JoinList__TagSingle__Choice.html
 
+Note: these are used as sub-templates and it is unlikely that you have forked them, but please be aware that they have been removed.
 
 h3. New CSS
 
@@ -72,37 +100,6 @@ New CSS classes have been added to our default theme. The new classes can be see
 pre. /* === CUSTOMER TAGS RELEASE === */
 
 IMPORTANT: if you are not loading our default theme in your site, you will need the new classes to format the enhanced functionality.
-
-h2. Google Analytics Reservation Event
-
-__Released 5/28/2025__
-
-Reservation request data is now sent to Google Analytics when stats are enabled. Reservations that create orders will also submit purchase event data to the data layer. 
-
-Sites using Google Tag Manager (ga4gtm) will need to configure additional variables, triggers and tags to forward the data to Google Analytics. 
-
-h3. New Data Layer Variables:
-
-* location
-* number_tasting
-* party_size
-* reservation_start
-* reservation_end
-* reservation_id
-* reservation_type
-* station
-
-h3. New Trigger Events
-
-* reservation
-* reservation_with_purchase
-
-h3. New/Updated Tags
-
-* Reservation Requested (assign both new triggers and use all the new data variables)
-* Purchase (assign new trigger reservation_with_purchase)
-
-Documentation for configuring Google Analytics and Google Tag Manager have been updated: [[Reporting Analytical Statistics]]. 
 
 h2. Replaced Credit Card Tokenization Forms
 
