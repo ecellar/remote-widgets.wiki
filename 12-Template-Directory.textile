@@ -156,6 +156,10 @@ Note: typically there would be no reason to create custom versions of these.
 |_. Template|_.Date Added|_.ADA|
 |"Address__CountryOption":https://cdn.ecellar-rw.com/1/docs/base/Address__CountryOption.html|||
 |"Address__StateOption":https://cdn.ecellar-rw.com/1/docs/base/Address__StateOption.html|||
+|"CustomerTag__Multiple.html":https://cdn.ecellar-rw.com/1/docs/base/CustomerTag__Multiple.html|5/23/25||
+|"CustomerTag__Multiple__Choice.html":https://cdn.ecellar-rw.com/1/docs/base/CustomerTag__Multiple__Choice.html|5/23/25||
+|"CustomerTag__Single.html":https://cdn.ecellar-rw.com/1/docs/base/CustomerTag__Single.html|5/23/25||
+|"CustomerTag__Single__Choice.html":https://cdn.ecellar-rw.com/1/docs/base/CustomerTag__Single__Choice.html|5/23/25||
 |"wrapper":https://cdn.ecellar-rw.com/1/docs/base/wrapper.html|||
 
 h2. Campaign
