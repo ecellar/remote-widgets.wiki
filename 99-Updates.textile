@@ -119,27 +119,27 @@ bc. "button": {
 	"border-right":"none"
 },
 ".card-number.card-type-visa":{
-	background:"rgba(0,0,0,0) url(https://client-assets.ecellar1.com/dw/img/logo-visa@2x.png) no-repeat right",
+	"background":"rgba(0,0,0,0) url(https://client-assets.ecellar1.com/dw/img/logo-visa@2x.png) no-repeat right",
 	"background-position-y":"4px",
 	"background-size":"70px 72px"
 },
 ".card-number.card-type-mastercard":{
-	background:"rgba(0,0,0,0) url(https://client-assets.ecellar1.com/dw/img/logo-mastercard@2x.png) no-repeat right",
+	"background":"rgba(0,0,0,0) url(https://client-assets.ecellar1.com/dw/img/logo-mastercard@2x.png) no-repeat right",
 	"background-position-y":"4px",
 	"background-size":"70px 72px"
 },
 ".card-number.card-type-discover":{
-	background:"rgba(0,0,0,0) url(https://client-assets.ecellar1.com/dw/img/logo-discover@2x.png) no-repeat right",
+	"background":"rgba(0,0,0,0) url(https://client-assets.ecellar1.com/dw/img/logo-discover@2x.png) no-repeat right",
 	"background-position-y":"4px",
 	"background-size":"70px 72px"
 },
 ".card-number.card-type-jcb":{
-	background:"rgba(0,0,0,0) url(https://client-assets.ecellar1.com/dw/img/logo-jcb@2x.png) no-repeat right",
+	"background":"rgba(0,0,0,0) url(https://client-assets.ecellar1.com/dw/img/logo-jcb@2x.png) no-repeat right",
 	"background-position-y":"4px",
 	"background-size":"70px 72px"
 },
 ".card-number.card-type-amex":{
-	background:"rgba(0,0,0,0) url(https://client-assets.ecellar1.com/dw/img/logo-amex@2x.png) no-repeat right",
+	"background":"rgba(0,0,0,0) url(https://client-assets.ecellar1.com/dw/img/logo-amex@2x.png) no-repeat right",
 	"background-position-y":"4px",
 	"background-size":"70px 72px"
 }
