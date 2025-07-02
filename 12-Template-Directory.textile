@@ -29,6 +29,9 @@ Modified 2/17/22: improved Sold Out support
 Modified 9/12/22: added support for Variants|12/9/19|*|
 |"AllocationCart__Product__Variant":https://cdn.ecellar-rw.com/1/docs/account/AllocationCart__Product__Variant.html|9/12/22||
 |"AllocationUnavailable":https://cdn.ecellar-rw.com/1/docs/account/AllocationUnavailable.html|12/9/19||
+|"CancelClubSubscription":https://cdn.ecellar-rw.com/1/docs/account/CancelClubSubscription.html|6/30/25||
+|"CancelClubSubscription__ReasonOption":https://cdn.ecellar-rw.com/1/docs/account/CancelClubSubscription__ReasonOption.html|6/30/25||
+|"CancelClubSubscriptionComplete":https://cdn.ecellar-rw.com/1/docs/account/CancelClubSubscriptionComplete.html|6/30/25||
 |"CancelReservation":https://cdn.ecellar-rw.com/1/docs/account/CancelReservation.html|8/3/21||
 |"CancelReservationComplete":https://cdn.ecellar-rw.com/1/docs/account/CancelReservationComplete.html|8/3/21||
 |"ChangePassword":https://cdn.ecellar-rw.com/1/docs/account/ChangePassword.html||*|
@@ -38,12 +41,15 @@ Modified 2/25/20: new account home link href value|||
 |"ClubSubscriptionThankYou":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptionThankYou.html
 Modified 2/25/20: new manage account link href value|11/4/19||
 |"ClubSubscriptions":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions.html||*|
-|"ClubSubscriptions__Subscription__Pickup":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions__Subscription__Pickup.html||*|
-|"ClubSubscriptions__Subscription__Shipment":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions__Subscription__Shipment.html||*|
+|"ClubSubscriptions__Subscription__Pickup":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions__Subscription__Pickup.html
+Modified 6/30/25: new Suspend/Cancel links, new Terms section||*|
+|"ClubSubscriptions__Subscription__Shipment":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions__Subscription__Shipment.html
+Modified 6/30/25: new Suspend/Cancel links, new Terms section||*|
 |"ClubSubscriptions__Tier":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions__Tier.html||*|
 |"CreateClubSubscription":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription.html
 Modified 2/25/20: added fee confirmation
-Modified 3/16/20: added custom club support|11/4/19|*|
+Modified 3/16/20: added custom club support
+Modified 6/30/25: show Tier-specific Terms|11/4/19|*|
 |"CreateClubSubscription__Address":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription__Address.html
 Modified 3/24/21: removed invalid country message|11/4/19|*|
 |"CreateClubSubscription__CustomTier":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription__CustomTier.html|3/16/20||
@@ -147,6 +153,8 @@ Modified 11/18/19: removed a comment
 Modified 8/3/21: added Cancel feature||*|
 |"ShippingAddresses":https://cdn.ecellar-rw.com/1/docs/account/ShippingAddresses.html||*|
 |"ShippingAddresses__Address":https://cdn.ecellar-rw.com/1/docs/account/ShippingAddresses__Address.html||*|
+|"SuspendClubSubscription":https://cdn.ecellar-rw.com/1/docs/account/SuspendClubSubscription.html|6/30/25||
+|"SuspendClubSubscriptionComplete":https://cdn.ecellar-rw.com/1/docs/account/SuspendClubSubscriptionComplete.html|6/30/25||
 
 h2. Base
 
@@ -415,7 +423,8 @@ Modified 3/31/22: changed a form field name||*|
 |"JoinClubCreatePaymentMethod":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreatePaymentMethod.html||*|
 |"JoinClubCreateShippingAddress":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateShippingAddress.html||*|
 |"JoinClubReview":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview.html
-Modified 2/25/20: added fee confirmation||*|
+Modified 2/25/20: added fee confirmation
+Modified 6/30/25: show Tier-specific Terms||*|
 |"JoinClubReview__AccountInfo":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview__AccountInfo.html
 Modified 3/31/22: changed a message var name|||
 |"JoinClubReview__BillingAddress":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview__BillingAddress.html|||

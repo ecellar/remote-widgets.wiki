@@ -1,3 +1,56 @@
+h2. New functionality for California Automatical Renewal Law
+
+__Released 6/30/25__
+
+We have released new features to suppport CA ARL requirements.
+
+h3. My Account:
+
+# Club Subscriptions list: now shows Suspend/Cancel links and new "Terms and Conditions" section
+# Club Subscriptions list > Suspend functionality: for suspending an eligible Club Subscription
+# Club Subscriptions list > Cancel functionality: for cancelling a Club Subscription
+# Join Club: now shows Tier-specific Terms and Conditions
+
+h3. Signup:
+
+# Join Club > Review step: now shows Tier-specific Terms and Conditions
+
+h3. Updated Templates
+
+*Account*
+
+"ClubSubscriptions__Subscription__Pickup":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions__Subscription__Pickup.html
+"ClubSubscriptions__Subscription__Shipment":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions__Subscription__Shipment.html
+"CreateClubSubscription":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription.html
+
+*Signup*
+
+"JoinClubReview":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubReview.html
+
+IMPORTANT: Our default set of templates will automatically display the new enhancements. If you have forked any of the templates listed above, and you wish to display these enhancements, you will need to compare your forked templates to our updated templates and add all of the new enhancement-related HTML elements to your forked templates.
+
+h3. New Templates
+
+*Account*
+
+"CancelClubSubscription":https://cdn.ecellar-rw.com/1/docs/account/CancelClubSubscription.html
+"CancelClubSubscription__ReasonOption":https://cdn.ecellar-rw.com/1/docs/account/CancelClubSubscription__ReasonOption.html
+"CancelClubSubscriptionComplete":https://cdn.ecellar-rw.com/1/docs/account/CancelClubSubscriptionComplete.html
+"SuspendClubSubscription":https://cdn.ecellar-rw.com/1/docs/account/SuspendClubSubscription.html
+"SuspendClubSubscriptionComplete":https://cdn.ecellar-rw.com/1/docs/account/SuspendClubSubscriptionComplete.html
+
+h3. New Messages
+
+Messages have been added to the "Account":https://cdn.ecellar-rw.com/1/docs/messages/messages-account.json.html message set.
+
+h3. New CSS
+
+New CSS classes have been added to our default theme. The new classes can be seen in our "source file":https://cdn.ecellar-rw.com/1/docs/css/ecp-theme.css, labeled with:
+
+pre. /* === CA ARL RELEASE === */
+
+IMPORTANT: if you are not loading our default theme in your site, you will need the new classes to format the new functionality.
+
 h2. Newsletter Signup Form, More Support for Customer Tags, Google Analytics Reservation Event and more...
 
 __Released 5/28/25__
