@@ -2,6 +2,8 @@ h2. New functionality for California Automatical Renewal Law
 
 __Released 6/30/25__
 
+We have released new features to suppport CA ARL requirements.
+
 h3. My Account:
 
 # Club Subscriptions list: now shows Suspend/Cancel links and new "Terms and Conditions" section
