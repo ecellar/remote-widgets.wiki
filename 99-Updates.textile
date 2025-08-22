@@ -14,26 +14,26 @@ Includes:
 
 new templates:
 
-account\AccountNav.html
-account\AccountNav__Wrapper.html
-account\ChangeUsernameComplete.html
-account\CreateBillingAddressComplete.html
-account\EditBillingAddressComplete.html
-account\EditProfileComplete.html
+"AccountNav.html":https://cdn.ecellar-rw.com/1/docs/account/AccountNav.html
+"AccountNav__Wrapper":https://cdn.ecellar-rw.com/1/docs/account/AccountNav__Wrapper.html
+"ChangeUsernameComplete":https://cdn.ecellar-rw.com/1/docs/account/ChangeUsernameComplete.html
+"CreateBillingAddressComplete":https://cdn.ecellar-rw.com/1/docs/account/CreateBillingAddressComplete.html
+"EditBillingAddressComplete":https://cdn.ecellar-rw.com/1/docs/account/EditBillingAddressComplete.html
+"EditProfileComplete":https://cdn.ecellar-rw.com/1/docs/account/EditProfileComplete.html
 
 updated templates:
 
-account\CancelReservationComplete.html
+"CancelReservationComplete":https://cdn.ecellar-rw.com/1/docs/account/CancelReservationComplete.html
 - Set href attribute for Reservations link
-account\Dashboard.html
+"Dashboard":https://cdn.ecellar-rw.com/1/docs/account/Dashboard.html
 - Complete revamp
-account\DeletePaymentMethod.html
+"DeletePaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/DeletePaymentMethod.html
 - Removed "modal" styling, added section wrappers
-account\DeleteShippingAddress.html
+"DeleteShippingAddress":https://cdn.ecellar-rw.com/1/docs/account/DeleteShippingAddress.html
 - Removed "modal" styling, added section wrappers
-account\OrderPay.html
+"OrderPay":https://cdn.ecellar-rw.com/1/docs/account/OrderPay.html
 - Improved tipping section layout
-account\ResetPassword.html
+"ResetPassword":https://cdn.ecellar-rw.com/1/docs/account/ResetPassword.html
 - Removed "modal" styling, added section wrappers
 
 new messages: for new templates and DocumentTitle merge fields
