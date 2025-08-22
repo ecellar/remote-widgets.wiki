@@ -1,3 +1,62 @@
+h2. My Account Navigation Improvements
+
+__Released TODO__
+
+Includes:
+- updated dashboard
+- side bar navigation (dropdown for mobile)
+
+- new <div data-ecp-wrapper="true" class="ecp-wrapper epub-locale-en" data-ecp-showing="products.categorywithproducts">
+
+- assorted cleanups:
+-- removed dotted lines from around fake modals
+-- layout improvements for Push Pay tipping section
+
+new templates:
+
+account\AccountNav.html
+account\AccountNav__Wrapper.html
+account\ChangeUsernameComplete.html
+account\CreateBillingAddressComplete.html
+account\EditBillingAddressComplete.html
+account\EditProfileComplete.html
+
+updated templates:
+
+account\CancelReservationComplete.html
+- Set href attribute for Reservations link
+account\Dashboard.html
+- Complete revamp
+account\DeletePaymentMethod.html
+- Removed "modal" styling, added section wrappers
+account\DeleteShippingAddress.html
+- Removed "modal" styling, added section wrappers
+account\OrderPay.html
+- Improved tipping section layout
+account\ResetPassword.html
+- Removed "modal" styling, added section wrappers
+
+new messages: for new templates and DocumentTitle merge fields
+
+account
+campaign
+cart
+checkout
+login
+products
+reservation
+signup
+
+Kept for backwards compatibility with forked Dashboard templates (not used for updated Dashboard)
+
+AllocationAlert
+RemixAlert
+ReservationAlert
+DeclinedOrdersAlert
+
+/* === MY ACCOUNT RELEASE === */
+
+
 h2. New functionality for California Automatical Renewal Law
 
 __Released 6/30/25__
