@@ -11,12 +11,7 @@ Included:
 # A dropdown navigation component that appears on phones.
 # More thorough support for browser back/forward and history.
 # Context-specific browser document titles that include the client name.
-
-- new <div data-ecp-wrapper="true" class="ecp-wrapper epub-locale-en" data-ecp-showing="products.categorywithproducts">
-
-- assorted cleanups:
--- removed dotted lines from around fake modals
--- layout improvements for Push Pay tipping section
+# Layout improvements for Push Pay tipping.
 
 h3. New Account Templates
 
@@ -38,9 +33,7 @@ Note that the Dashboard template has been completely revamped, but backwards com
 "OrderPay":https://cdn.ecellar-rw.com/1/docs/account/OrderPay.html
 "ResetPassword":https://cdn.ecellar-rw.com/1/docs/account/ResetPassword.html
 
-If you have forked any of these templates, you should compare your forked version to the updated version and merge in changes where appropriate.
-
-New and modified templates are also itemized in the [[12 Template Directory]], marked with the date @9/1/25@.
+If you have forked any of these templates, you should compare your forked version to the updated version and merge in changes where appropriate. Changes are itemized in the [[12 Template Directory]], marked with the date @9/1/25@.
 
 h3. New Messages
 
