@@ -1,6 +1,6 @@
 h2. My Account Navigation Improvements
 
-__Released TODO__
+__Released 9/1/25__
 
 Includes:
 - updated dashboard
@@ -12,7 +12,7 @@ Includes:
 -- removed dotted lines from around fake modals
 -- layout improvements for Push Pay tipping section
 
-new templates:
+h3. New Templates
 
 "AccountNav.html":https://cdn.ecellar-rw.com/1/docs/account/AccountNav.html
 "AccountNav__Wrapper":https://cdn.ecellar-rw.com/1/docs/account/AccountNav__Wrapper.html
@@ -21,41 +21,48 @@ new templates:
 "EditBillingAddressComplete":https://cdn.ecellar-rw.com/1/docs/account/EditBillingAddressComplete.html
 "EditProfileComplete":https://cdn.ecellar-rw.com/1/docs/account/EditProfileComplete.html
 
-updated templates:
+h3. Updated Account Templates
+
+Note that the Dashboard template has been completely revamped, but backwards compatibility has been maintained. If you have forked the Dashboard template, you should consider using the updated template to take advantage of the improvements.
 
 "CancelReservationComplete":https://cdn.ecellar-rw.com/1/docs/account/CancelReservationComplete.html
-- Set href attribute for Reservations link
 "Dashboard":https://cdn.ecellar-rw.com/1/docs/account/Dashboard.html
-- Complete revamp
 "DeletePaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/DeletePaymentMethod.html
-- Removed "modal" styling, added section wrappers
 "DeleteShippingAddress":https://cdn.ecellar-rw.com/1/docs/account/DeleteShippingAddress.html
-- Removed "modal" styling, added section wrappers
 "OrderPay":https://cdn.ecellar-rw.com/1/docs/account/OrderPay.html
-- Improved tipping section layout
 "ResetPassword":https://cdn.ecellar-rw.com/1/docs/account/ResetPassword.html
-- Removed "modal" styling, added section wrappers
 
-new messages: for new templates and DocumentTitle merge fields
+If you have forked any of these templates, you should compare your forked version to the updated version and merge in changes where appropriate.
 
-account
-campaign
-cart
-checkout
-login
-products
-reservation
-signup
+Note: new and modified templates are also itemized in the [[12 Template Directory]], marked with the date @9/1/25@.
 
-Kept for backwards compatibility with forked Dashboard templates (not used for updated Dashboard)
+h3. New Messages
 
-AllocationAlert
-RemixAlert
-ReservationAlert
-DeclinedOrdersAlert
+New Messages have been added to these message sets to support the new templates and DocumentTitle merge fields:
 
-/* === MY ACCOUNT RELEASE === */
+* "Account":https://cdn.ecellar-rw.com/1/docs/messages/messages-account.json.html
+* "Campaign":https://cdn.ecellar-rw.com/1/docs/messages/messages-campaign.json.html
+* "Cart":https://cdn.ecellar-rw.com/1/docs/messages/messages-cart.json.html
+* "Checkout":https://cdn.ecellar-rw.com/1/docs/messages/messages-checkout.json.html
+* "Login":https://cdn.ecellar-rw.com/1/docs/messages/messages-login.json.html
+* "Products":https://cdn.ecellar-rw.com/1/docs/messages/messages-products.json.html
+* "Reservation":https://cdn.ecellar-rw.com/1/docs/messages/messages-reservation.json.html
+* "Signup":https://cdn.ecellar-rw.com/1/docs/messages/messages-signup.json.html
 
+Note: These Account messages have been kept for backwards compatibility with previously forked Dashboard templates, but are not used in the updated Dashboard template. Consider these retired.
+
+- AllocationAlert
+- RemixAlert
+- ReservationAlert
+- DeclinedOrdersAlert
+
+h3. New CSS
+
+New CSS classes have been added to our default theme. The new classes can be seen at the bottom of our "source file":https://cdn.ecellar-rw.com/1/docs/css/ecp-theme.css, labeled with:
+
+pre. /* === MY ACCOUNT RELEASE === */
+
+Note: if you are not loading our default theme in your site, you will need the new classes to format new functionality, including the revamped Dashboard and Top/Side Navigation bars. It is best practice to ALWAYS include our default theme, and then override it as you see fit.
 
 h2. New functionality for California Automatical Renewal Law
 
