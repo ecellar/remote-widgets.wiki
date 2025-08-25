@@ -61,7 +61,7 @@ New CSS classes have been added to our default theme. The new classes can be see
 
 pre. /* === MY ACCOUNT RELEASE === */
 
-Note: if you are not loading our default theme in your site, you will need the new classes to format new functionality, including the revamped Dashboard and Top/Side Navigation bars. It is best practice to ALWAYS include our default theme, and then override it as you see fit.
+Note: if you are not loading our default theme in your site, you will need the new classes to format new functionality, including the revamped Dashboard and Mobile/Side Navigation bars. It is best practice to ALWAYS include our default theme, and then override it as you see fit.
 
 h2. New functionality for California Automatical Renewal Law
 
