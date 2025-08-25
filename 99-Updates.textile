@@ -16,7 +16,7 @@ We have redesigned the My Account Dashboard and improved navigation in the My Ac
 -- removed dotted lines from around fake modals
 -- layout improvements for Push Pay tipping section
 
-h3. New Templates
+h3. New Account Templates
 
 "AccountNav.html":https://cdn.ecellar-rw.com/1/docs/account/AccountNav.html
 "AccountNav__Wrapper":https://cdn.ecellar-rw.com/1/docs/account/AccountNav__Wrapper.html
@@ -44,14 +44,14 @@ h3. New Messages
 
 New Messages have been added to these message sets to support new templates and DocumentTitle merge fields:
 
-* "Account":https://cdn.ecellar-rw.com/1/docs/messages/messages-account.json.html
-* "Campaign":https://cdn.ecellar-rw.com/1/docs/messages/messages-campaign.json.html
-* "Cart":https://cdn.ecellar-rw.com/1/docs/messages/messages-cart.json.html
-* "Checkout":https://cdn.ecellar-rw.com/1/docs/messages/messages-checkout.json.html
-* "Login":https://cdn.ecellar-rw.com/1/docs/messages/messages-login.json.html
-* "Products":https://cdn.ecellar-rw.com/1/docs/messages/messages-products.json.html
-* "Reservation":https://cdn.ecellar-rw.com/1/docs/messages/messages-reservation.json.html
-* "Signup":https://cdn.ecellar-rw.com/1/docs/messages/messages-signup.json.html
+"Account":https://cdn.ecellar-rw.com/1/docs/messages/messages-account.json.html
+"Campaign":https://cdn.ecellar-rw.com/1/docs/messages/messages-campaign.json.html
+"Cart":https://cdn.ecellar-rw.com/1/docs/messages/messages-cart.json.html
+"Checkout":https://cdn.ecellar-rw.com/1/docs/messages/messages-checkout.json.html
+"Login":https://cdn.ecellar-rw.com/1/docs/messages/messages-login.json.html
+"Products":https://cdn.ecellar-rw.com/1/docs/messages/messages-products.json.html
+"Reservation":https://cdn.ecellar-rw.com/1/docs/messages/messages-reservation.json.html
+"Signup":https://cdn.ecellar-rw.com/1/docs/messages/messages-signup.json.html
 
 Note: These Account Dashboard messages have been kept for backwards compatibility with previously forked Dashboard templates, but are not used in the updated Dashboard template. Consider these retired:
 
