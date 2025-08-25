@@ -2,9 +2,13 @@ h2. My Account Navigation Improvements
 
 __Released 9/1/25__
 
-Includes:
-- updated dashboard
-- side bar navigation (dropdown for mobile)
+We have redesigned the My Account Dashboard and improved navigation in the My Account area. Included:
+
+# A revamped Dashboard, featuring updated messages, links grouped into categories and icons for each link.
+# A sidebar navigation component that appears in desktop browsers.
+# A dropdown navigation component that appears on phones.
+# More complete support for browser back/forward and history.
+# Context-specific browser document titles that include the client name.
 
 - new <div data-ecp-wrapper="true" class="ecp-wrapper epub-locale-en" data-ecp-showing="products.categorywithproducts">
 
@@ -38,7 +42,7 @@ Note: new and modified templates are also itemized in the [[12 Template Director
 
 h3. New Messages
 
-New Messages have been added to these message sets to support the new templates and DocumentTitle merge fields:
+New Messages have been added to these message sets to support new templates and DocumentTitle merge fields:
 
 * "Account":https://cdn.ecellar-rw.com/1/docs/messages/messages-account.json.html
 * "Campaign":https://cdn.ecellar-rw.com/1/docs/messages/messages-campaign.json.html
@@ -49,7 +53,7 @@ New Messages have been added to these message sets to support the new templates 
 * "Reservation":https://cdn.ecellar-rw.com/1/docs/messages/messages-reservation.json.html
 * "Signup":https://cdn.ecellar-rw.com/1/docs/messages/messages-signup.json.html
 
-Note: These Account messages have been kept for backwards compatibility with previously forked Dashboard templates, but are not used in the updated Dashboard template. Consider these retired.
+Note: These Account Dashboard messages have been kept for backwards compatibility with previously forked Dashboard templates, but are not used in the updated Dashboard template. Consider these retired:
 
 - AllocationAlert
 - RemixAlert
@@ -58,7 +62,7 @@ Note: These Account messages have been kept for backwards compatibility with pre
 
 h3. New CSS
 
-New CSS classes have been added to our default theme. The new classes can be seen at the bottom of our "source file":https://cdn.ecellar-rw.com/1/docs/css/ecp-theme.css, labeled with:
+New CSS classes have been added to our default theme. The new classes can be seen in our "source file":https://cdn.ecellar-rw.com/1/docs/css/ecp-theme.css, labeled with:
 
 pre. /* === MY ACCOUNT RELEASE === */
 
