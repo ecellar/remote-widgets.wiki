@@ -38,7 +38,7 @@ Note that the Dashboard template has been completely revamped, but backwards com
 
 If you have forked any of these templates, you should compare your forked version to the updated version and merge in changes where appropriate.
 
-Note: new and modified templates are also itemized in the [[12 Template Directory]], marked with the date @9/1/25@.
+New and modified templates are also itemized in the [[12 Template Directory]], marked with the date @9/1/25@.
 
 h3. New Messages
 
