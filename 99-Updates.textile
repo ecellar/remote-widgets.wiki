@@ -6,7 +6,7 @@ We have redesigned the My Account Dashboard and improved navigation in the My Ac
 
 Included:
 
-# A revamped Dashboard, featuring links grouped into categories, icons for each link and updated dynamic messages.
+# A revamped Dashboard, featuring links grouped into categories, icons for each link and updating messaging.
 # A sidebar navigation component that appears in desktop browsers.
 # A dropdown navigation component that appears on phones.
 # More complete support for browser back/forward and history.
