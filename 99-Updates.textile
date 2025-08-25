@@ -9,7 +9,7 @@ Included:
 # A revamped Dashboard, featuring links grouped into categories, icons for each link and updated dynamical messaging.
 # A sidebar navigation component that appears in desktop browsers.
 # A dropdown navigation component that appears on phones.
-# More complete support for browser back/forward and history.
+# More thorough support for browser back/forward and history.
 # Context-specific browser document titles that include the client name.
 
 - new <div data-ecp-wrapper="true" class="ecp-wrapper epub-locale-en" data-ecp-showing="products.categorywithproducts">
