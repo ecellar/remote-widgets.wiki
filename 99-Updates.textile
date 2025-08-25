@@ -2,9 +2,11 @@ h2. My Account Navigation Improvements
 
 __Released 9/1/25__
 
-We have redesigned the My Account Dashboard and improved navigation in the My Account area. Included:
+We have redesigned the My Account Dashboard and improved navigation in the My Account area.
 
-# A revamped Dashboard, featuring updated messages, links grouped into categories and icons for each link.
+Included:
+
+# A revamped Dashboard, featuring links grouped into categories, icons for each link and updated dynamic messages.
 # A sidebar navigation component that appears in desktop browsers.
 # A dropdown navigation component that appears on phones.
 # More complete support for browser back/forward and history.
