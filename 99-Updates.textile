@@ -33,7 +33,7 @@ Note that the Dashboard template has been completely revamped, but backwards com
 "OrderPay":https://cdn.ecellar-rw.com/1/docs/account/OrderPay.html
 "ResetPassword":https://cdn.ecellar-rw.com/1/docs/account/ResetPassword.html
 
-If you have forked any of these templates, you should compare your forked version to the updated version and merge in changes where appropriate. Changes are itemized in the [[12 Template Directory]], marked with the date @9/1/25@.
+If you have forked any of these templates, you should compare your forked version to the updated version and merge in changes where appropriate. Changes are itemized in the [[12 Template Directory]], marked with the date @9/10/25@.
 
 h3. New Messages
 
