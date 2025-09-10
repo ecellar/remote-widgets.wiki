@@ -21,8 +21,8 @@ h2. Account
 These are used in the customer account management area of the SPA.
 
 |_.Template|_.Date Added|_.ADA|
-|"AccountNav.html":https://cdn.ecellar-rw.com/1/docs/account/AccountNav.html|9/1/25||
-|"AccountNav__Wrapper":https://cdn.ecellar-rw.com/1/docs/account/AccountNav__Wrapper.html|9/1/25||
+|"AccountNav.html":https://cdn.ecellar-rw.com/1/docs/account/AccountNav.html|9/10/25||
+|"AccountNav__Wrapper":https://cdn.ecellar-rw.com/1/docs/account/AccountNav__Wrapper.html|9/10/25||
 |"AllocationCart":https://cdn.ecellar-rw.com/1/docs/account/AllocationCart.html
 Modified 2/25/20: new cancel link href value|12/9/19|*|
 |"AllocationCart__Option":https://cdn.ecellar-rw.com/1/docs/account/AllocationCart__Option.html|12/9/19||
@@ -36,12 +36,12 @@ Modified 9/12/22: added support for Variants|12/9/19|*|
 |"CancelClubSubscriptionComplete":https://cdn.ecellar-rw.com/1/docs/account/CancelClubSubscriptionComplete.html|6/30/25||
 |"CancelReservation":https://cdn.ecellar-rw.com/1/docs/account/CancelReservation.html|8/3/21||
 |"CancelReservationComplete":https://cdn.ecellar-rw.com/1/docs/account/CancelReservationComplete.html
-Modified 9/1/25: set href attribute for Reservations link|8/3/21||
+Modified 9/10/25: set href attribute for Reservations link|8/3/21||
 |"ChangePassword":https://cdn.ecellar-rw.com/1/docs/account/ChangePassword.html||*|
 |"ChangePasswordComplete":https://cdn.ecellar-rw.com/1/docs/account/ChangePasswordComplete.html
 Modified 2/25/20: new account home link href value|||
 |"ChangeUsername":https://cdn.ecellar-rw.com/1/docs/account/ChangeUsername.html|11/18/19|*|
-|"ChangeUsernameComplete":https://cdn.ecellar-rw.com/1/docs/account/ChangeUsernameComplete.html|9/1/25||
+|"ChangeUsernameComplete":https://cdn.ecellar-rw.com/1/docs/account/ChangeUsernameComplete.html|9/10/25||
 |"ClubSubscriptionThankYou":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptionThankYou.html
 Modified 2/25/20: new manage account link href value|11/4/19||
 |"ClubSubscriptions":https://cdn.ecellar-rw.com/1/docs/account/ClubSubscriptions.html||*|
@@ -64,7 +64,7 @@ Modified 3/24/21: removed invalid country message|11/4/19|*|
 Modified 3/16/20: added custom club support|11/4/19|*|
 |"CreateClubSubscription__TierInfo":https://cdn.ecellar-rw.com/1/docs/account/CreateClubSubscription__TierInfo.html|3/16/20||
 |"CreateBillingAddress":https://cdn.ecellar-rw.com/1/docs/account/CreateBillingAddress.html||*|
-|"CreateBillingAddressComplete":https://cdn.ecellar-rw.com/1/docs/account/CreateBillingAddressComplete.html|9/1/25||
+|"CreateBillingAddressComplete":https://cdn.ecellar-rw.com/1/docs/account/CreateBillingAddressComplete.html|9/10/25||
 |"CreatePaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/CreatePaymentMethod.html||*|
 |"CreateShippingAddress":https://cdn.ecellar-rw.com/1/docs/account/CreateShippingAddress.html||*|
 |"Dashboard":https://cdn.ecellar-rw.com/1/docs/account/Dashboard.html
@@ -74,7 +74,7 @@ Modified 2/25/20: new allocation link href value
 Modified 4/27/20: new declined orders message and link
 Modified 6/7/22: new link to change email address
 Modified 9/5/23: new link to check giftcard balance
-Modified 9/1/25: complete revamp|||
+Modified 9/10/25: complete revamp|||
 |"DeclinedOrders":https://cdn.ecellar-rw.com/1/docs/account/DeclinedOrders.html|4/27/20||
 |"DeclinedOrders__Order":https://cdn.ecellar-rw.com/1/docs/account/DeclinedOrders__Order.html
 Modified 9/5/23: displays declined giftcard info|4/27/20||
@@ -82,11 +82,11 @@ Modified 9/5/23: displays declined giftcard info|4/27/20||
 |"DeclinedOrdersThankYou":https://cdn.ecellar-rw.com/1/docs/account/DeclinedOrdersThankYou.html|4/27/20||
 |"DeepLink":https://cdn.ecellar-rw.com/1/docs/account/DeepLink.html|2/10/20||
 |"DeletePaymentMethod":https://cdn.ecellar-rw.com/1/docs/account/DeletePaymentMethod.html
-Modified 9/1/25: removed "modal" styling, added section wrappers|||
+Modified 9/10/25: removed "modal" styling, added section wrappers|||
 |"DeleteShippingAddress":https://cdn.ecellar-rw.com/1/docs/account/DeleteShippingAddress.html
-Modified 9/1/25: removed "modal" styling, added section wrappers|||
+Modified 9/10/25: removed "modal" styling, added section wrappers|||
 |"EditBillingAddress":https://cdn.ecellar-rw.com/1/docs/account/EditBillingAddress.html||*|
-|"EditBillingAddressComplete":https://cdn.ecellar-rw.com/1/docs/account/EditBillingAddressComplete.html|9/1/25||
+|"EditBillingAddressComplete":https://cdn.ecellar-rw.com/1/docs/account/EditBillingAddressComplete.html|9/10/25||
 |"EditClubSubscription":https://cdn.ecellar-rw.com/1/docs/account/EditClubSubscription.html
 Modified 3/16/20: added custom club support||*|
 |"EditClubSubscription__Address":https://cdn.ecellar-rw.com/1/docs/account/EditClubSubscription__Address.html
@@ -96,7 +96,7 @@ Modified 3/24/21: removed invalid country message||*|
 |"EditClubSubscription__Product__MinSpend":https://cdn.ecellar-rw.com/1/docs/account/EditClubSubscription__Product__MinSpend.html|3/16/20||
 |"EditProfile":https://cdn.ecellar-rw.com/1/docs/account/EditProfile.html
 Modified 5/28/25: added Customer Tags||*|
-|"EditProfileComplete":https://cdn.ecellar-rw.com/1/docs/account/EditProfileComplete.html|9/1/25||
+|"EditProfileComplete":https://cdn.ecellar-rw.com/1/docs/account/EditProfileComplete.html|9/10/25||
 |"EditShippingAddress":https://cdn.ecellar-rw.com/1/docs/account/EditShippingAddress.html
 Modified 3/24/21: removed invalid country and invalid state messages||*|
 |"GiftCardSearch.html":https://cdn.ecellar-rw.com/1/docs/account/GiftCardSearch.html|9/5/23||
@@ -122,7 +122,7 @@ Modified 12/18/23: displays crv|12/9/19|*|
 |"OrderDetail__Product__VirtualGiftCardRecipient.html":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__Product__VirtualGiftCardRecipient.html|9/5/23||
 |"OrderDetail__TrackingInfo":https://cdn.ecellar-rw.com/1/docs/account/OrderDetail__TrackingInfo.html|||
 |"OrderPay":https://cdn.ecellar-rw.com/1/docs/account/OrderPay.html
-Modified 9/1/25: improved tipping section layout|4/19/21||
+Modified 9/10/25: improved tipping section layout|4/19/21||
 |"OrderPay__CartItem":https://cdn.ecellar-rw.com/1/docs/account/OrderPay__CartItem.html
 Modified 12/18/23: displays crv|4/19/21||
 |"OrderPay__PaymentMethodOption":https://cdn.ecellar-rw.com/1/docs/account/OrderPay__PaymentMethodOption.html|4/19/21||
@@ -322,7 +322,7 @@ Modified 5/28/25: added Customer Tags||*|
 Deprecated|||
 |"ResetPassword":https://cdn.ecellar-rw.com/1/docs/login/ResetPassword.html
 Modified 6/1/21
-Modified 9/1/25: removed "modal" styling, added section wrappers||*|
+Modified 9/10/25: removed "modal" styling, added section wrappers||*|
 |"ResetPasswordComplete":https://cdn.ecellar-rw.com/1/docs/login/ResetPasswordComplete.html
 Modified 6/1/21|||
 
