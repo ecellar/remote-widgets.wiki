@@ -1,6 +1,6 @@
 h2. My Account Navigation Improvements
 
-__Released 9/1/25__
+__Released 9/10/25__
 
 We have redesigned the My Account Dashboard and improved navigation in the My Account area.
 
