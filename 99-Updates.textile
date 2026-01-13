@@ -12,13 +12,15 @@ h3. New Checkout Templates
 
 h3. Replaced Checkout Template
 
-"CheckoutThankYou2":https://cdn.ecellar-rw.com/1/docs/checkout/CheckoutThankYou.html
+"CheckoutThankYou2":https://cdn.ecellar-rw.com/1/docs/checkout/CheckoutThankYou.html has replaced CheckoutThankYou.
 
-Note: if you have forked "CheckoutThankYou" and are loading the forked file it will no longer load, because critical updates are included in the new version of the file. If necessary, you may fork the new file and load it using the "CheckoutThankYou2" key.
+If you forked "CheckoutThankYou" and are loading the forked file, it will no longer load. Critical updates are included in the new version of the file. If necessary, you may fork the new file and load it using the "CheckoutThankYou2" key.
 
 h3. New Signup Template
 
 "CreateGuestCustomer":https://cdn.ecellar-rw.com/1/docs/signup/CreateGuestCustomer.html
+
+All new templates are itemized in the [[12 Template Directory]], marked with the date @1/12/26@.
 
 h3. New Messages
 
@@ -27,7 +29,13 @@ New Messages have been added to these message sets to support new templates and 
 "Checkout":https://cdn.ecellar-rw.com/1/docs/messages/messages-checkout.json.html
 "Signup":https://cdn.ecellar-rw.com/1/docs/messages/messages-signup.json.html
 
+h3. New CSS
 
+New CSS classes have been added to our default theme. The new classes can be seen in our "source file":https://cdn.ecellar-rw.com/1/docs/css/ecp-theme.css, labeled with:
+
+pre. /* ===  GUEST CHECKOUT RELEASE === */
+
+Note: if you are not loading our default theme in your site, you will need the new classes to format new functionality, including the revamped Dashboard and Mobile/Side Navigation bars. It is best practice to ALWAYS include our default theme, and then override it as you see fit.
 
 h2. My Account Navigation Improvements
 
@@ -90,7 +98,7 @@ h3. New CSS
 
 New CSS classes have been added to our default theme. The new classes can be seen in our "source file":https://cdn.ecellar-rw.com/1/docs/css/ecp-theme.css, labeled with:
 
-pre. /* ===  GUEST CHECKOUT RELEASE === */
+pre. /* === MY ACCOUNT RELEASE === */
 
 Note: if you are not loading our default theme in your site, you will need the new classes to format new functionality, including the revamped Dashboard and Mobile/Side Navigation bars. It is best practice to ALWAYS include our default theme, and then override it as you see fit.
 
