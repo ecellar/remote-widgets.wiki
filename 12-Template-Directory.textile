@@ -247,7 +247,10 @@ These are used for the checkout process. If you customize any of these, be sure 
 
 |_. Template|_.Date Added|_.ADA|
 |"Checkout__ProgressBar":https://cdn.ecellar-rw.com/1/docs/checkout/Checkout__ProgressBar.html|||
-|"CheckoutThankYou":https://cdn.ecellar-rw.com/1/docs/checkout/CheckoutThankYou.html||*|
+|"CheckoutBegin":https://cdn.ecellar-rw.com/1/docs/checkout/CheckoutBegin.html|1/12/26||
+|"CheckoutThankYou2":https://cdn.ecellar-rw.com/1/docs/checkout/CheckoutThankYou.html|1/12/26||
+|CheckoutThankYou
+Replaced 1/12/26 by CheckoutThankYou2||*|
 |"CreateBillingAddress":https://cdn.ecellar-rw.com/1/docs/checkout/CreateBillingAddress.html
 Modified 3/24/21: new copy shipping feature||*|
 |"CreatePaymentMethod":https://cdn.ecellar-rw.com/1/docs/checkout/CreatePaymentMethod.html||*|
@@ -425,6 +428,7 @@ Note: the templates used for joining a club are part of a workflow and work toge
 Modified 5/28/25: added Customer Tags||*|
 |"CreateCustomerThankYou":https://cdn.ecellar-rw.com/1/docs/signup/CreateCustomerThankYou.html
 Modified 2/25/20: new manage account link href value|||
+|"CreateGuestCustomer":https://cdn.ecellar-rw.com/1/docs/signup/CreateGuestCustomer.html|1/12/26||
 |"JoinClub":https://cdn.ecellar-rw.com/1/docs/signup/JoinClub.html|||
 |"JoinClub__ProgressBar":https://cdn.ecellar-rw.com/1/docs/signup/JoinClub__ProgressBar.html|||
 |"JoinClubCreateBillingAddress":https://cdn.ecellar-rw.com/1/docs/signup/JoinClubCreateBillingAddress.html||*|
