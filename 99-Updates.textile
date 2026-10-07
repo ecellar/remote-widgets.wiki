@@ -1,3 +1,25 @@
+h2. Stripe Payment Gateway Support
+
+__Released 8/31/26__
+
+We have added functionality to support Stripe as a payment processor.
+
+h3. New Core Templates
+
+"StripePaymentElement.html":https://cdn.ecellar-rw.com/1/docs/core/StripePaymentElement.html
+
+h3. Updated Account Templates
+
+"CreatePaymentMethod.html":https://cdn.ecellar-rw.com/1/docs/account/CreatePaymentMethod.html
+
+"OrderPay.html":https://cdn.ecellar-rw.com/1/docs/account/OrderPay.html
+
+h3. New Messages
+
+New Messages have been added to the core message set to support Stripe:
+
+"core":https://cdn.ecellar-rw.com/1/docs/messages/messages.json.html
+
 h2. Guest Checkout
 
 __Released 1/12/26__
