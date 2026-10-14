@@ -308,6 +308,7 @@ This is a core template and should generally not be customized.
 
 |_. Template|_.Date Added|_.ADA|
 |"GPPayFields":https://cdn.ecellar-rw.com/1/docs/core/GPPayFields.html|5/13/25|*|
+|"StripePaymentElement":https://cdn.ecellar-rw.com/1/docs/core/StripePaymentElement.html|8/31/26||
 
 h2. Login
 
